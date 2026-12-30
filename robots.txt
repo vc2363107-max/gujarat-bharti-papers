@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gujarat-bharti-papers.pages.dev/sitemap.xml

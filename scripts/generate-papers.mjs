@@ -6,7 +6,7 @@ import path from "node:path";
 
 const API_KEY = process.env.GEMINI_API_KEY;
 if (!API_KEY) { console.error("GEMINI_API_KEY secret is missing"); process.exit(1); }
-const MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+const MODEL = process.env.GEMINI_MODEL ||  "gemini-3.5-flash-lite";
 
 const EXAMS = {
   constable: { name: "Police Constable (LRD)", count: 200, marks: 200, minutes: 180, negative: -0.25, subjects: "Gujarati, English, Maths, Reasoning, GK, Current Affairs, Constitution, Computer" },

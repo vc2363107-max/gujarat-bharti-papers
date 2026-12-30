@@ -1,1 +1,40 @@
-{  "updatedAt": null,  "papers": []}
+{
+  "updatedAt": "2026-12-30T20:26:01.590Z",
+  "papers": [
+    {
+      "examId": "cce",
+      "date": "2026-12-31",
+      "shift": "morning",
+      "file": "data/cce/2026-12-31-morning.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "gsssb",
+      "date": "2026-12-31",
+      "shift": "morning",
+      "file": "data/gsssb/2026-12-31-morning.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "jr_clerk",
+      "date": "2026-12-31",
+      "shift": "morning",
+      "file": "data/jr_clerk/2026-12-31-morning.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "other",
+      "date": "2026-12-31",
+      "shift": "morning",
+      "file": "data/other/2026-12-31-morning.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "psi",
+      "date": "2026-12-31",
+      "shift": "morning",
+      "file": "data/psi/2026-12-31-morning.json",
+      "totalQuestions": 200
+    }
+  ]
+}

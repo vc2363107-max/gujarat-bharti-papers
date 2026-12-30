@@ -1,0 +1,73 @@
+{
+  "examId": "constable",
+  "examName": "Police Constable (LRD)",
+  "date": "2026-12-30",
+  "shift": "morning",
+  "generatedAt": "2026-12-30T08:03:41.109Z",
+  "totalQuestions": 5,
+  "totalMarks": 200,
+  "durationMinutes": 180,
+  "negativeMarking": -0.25,
+  "questions": [
+    {
+      "question": "ભારતીય બંધારણના કયા આર્ટિકલ હેઠળ 'રાષ્ટ્રપતિ શાસન' (વાર્ષિક કટોકટી સિવાયનું રાજ્યમાં બંધારણીય તંત્ર નિષ્ફળ જવા પર) લાદવામાં આવે છે?",
+      "options": [
+        "આર્ટિકલ ૩૫૨",
+        "આર્ટિકલ ૩૫૬",
+        "આર્ટિકલ ૩૬૦",
+        "આર્ટિકલ ૩૭૦"
+      ],
+      "correctIndex": 1,
+      "explanation": "ભારતીય બંધારણના આર્ટિકલ ૩૫૬ મુજબ રાજ્યમાં બંધારણીય તંત્ર નિષ્ફળ જવા પર રાષ્ટ્રપતિ શાસન લાદવામાં આવે છે.",
+      "subject": "બંધારણ"
+    },
+    {
+      "question": "નીચે આપેલા શબ્દનો સાચો સમાનાર્થી શબ્દ શોધો: 'કલાનિધિ'",
+      "options": [
+        "સૂર્ય",
+        "ચંદ્ર",
+        "સમુદ્ર",
+        "પવન"
+      ],
+      "correctIndex": 1,
+      "explanation": "'કલાનિધિ' એ ચંદ્રનો સમાનાર્થી શબ્દ છે.",
+      "subject": "ગુજરાતી વ્યાકરણ"
+    },
+    {
+      "question": "Fill in the blank with the correct preposition: 'He is proficient ________ mathematics.'",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Proficient સાથે સામાન્ય રીતે 'in' પ્રીપોઝિશન વપરાય છે.",
+      "subject": "અંગ્રેજી વ્યાકરણ"
+    },
+    {
+      "question": "એક વસ્તુની મૂળ કિંમત પર 20% નફો થાય છે, જો તેની વેચાણ કિંમત રૂ. 300 હોય, તો મૂળ કિંમત કેટલી થાય?",
+      "options": [
+        "રૂ. ૨૪૦",
+        "રૂ. ૨૫૦",
+        "રૂ. ૨૬૦",
+        "રૂ. ૨૭૦"
+      ],
+      "correctIndex": 1,
+      "explanation": "મૂળ કિંમત x હોય તો x + 20% of x = 300 => 1.2x = 300 => x = 250.",
+      "subject": "ગણિત"
+    },
+    {
+      "question": "MS-Excel માં કઈ શોર્ટકટ કી દ્વારા વર્કબુક સેવ (Save) કરી શકાય છે?",
+      "options": [
+        "Ctrl + C",
+        "Ctrl + V",
+        "Ctrl + S",
+        "Ctrl + P"
+      ],
+      "correctIndex": 2,
+      "explanation": "કોઈપણ ડોક્યુમેન્ટ કે ફાઇલને સેવ કરવા માટે Ctrl + S શોર્ટકટ કીનો ઉપયોગ થાય છે.",
+      "subject": "કમ્પ્યુટર"
+    }
+  ]
+}

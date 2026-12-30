@@ -445,12 +445,169 @@
     .modal-box h3 { font-size: 1.1rem; color: var(--primary); margin-bottom: 10px; }
     .modal-box p { font-size: 0.9rem; color: var(--muted); margin-bottom: 10px; }
     .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+    .btn-google {
+      background: #ffffff; color: #1e293b; border: 1px solid rgba(255,255,255,0.6);
+      padding: 6px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+    }
+    .btn-google:hover { background: #f8fafc; }
+    .user-chip {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+      padding: 3px 10px 3px 4px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; color: #ffffff;
+    }
+    .user-avatar {
+      width: 26px; height: 26px; border-radius: 50%; object-fit: cover;
+      background: #ffffff; color: var(--primary); display: inline-flex;
+      align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 800; flex-shrink: 0;
+    }
+    .btn-header-ghost {
+      background: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3);
+      padding: 5px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; cursor: pointer;
+    }
+    .btn-header-ghost:hover { background: rgba(255,255,255,0.25); }
+    .auth-toast {
+      max-width: 1220px; margin: 12px auto 0; padding: 0 16px;
+    }
+    .auth-toast-inner {
+      background: #fef3c7; border: 1px solid #f59e0b; color: #92400e;
+      border-radius: 10px; padding: 10px 14px; font-size: 0.84rem; font-weight: 600;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .auth-toast-inner.info { background: #eff6ff; border-color: #60a5fa; color: #1e40af; }
+    .auth-toast-inner.error { background: #fee2e2; border-color: #ef4444; color: #991b1b; }
+    .results-table-wrap { overflow-x: auto; margin-top: 10px; }
+    .results-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+    .results-table th, .results-table td {
+      padding: 8px 6px; border-bottom: 1px solid var(--border); text-align: left;
+    }
+    .results-table th { background: #f8fafc; color: var(--muted); font-weight: 700; }
   </style>
 </head>
 <body>
   <div id="app"></div>
 
-  <script>
+  <script type="module">
+    /* =========================================================================
+       FIREBASE AUTHENTICATION & FIRESTORE SETUP (SPARK FREE PLAN)
+       =========================================================================
+       HOW TO ENABLE GOOGLE LOGIN + CLOUD SCORE HISTORY:
+       1. Go to https://console.firebase.google.com -> Create Project (Spark Free)
+       2. Register a Web App (</>) named "gujarat-bharti-papers"
+       3. Paste your real firebaseConfig values below (replace the placeholders).
+       4. Enable Authentication -> Google provider & add gujarat-bharti-papers.pages.dev
+          under Authentication -> Settings -> Authorized domains.
+       NOTE: If left as placeholders, the site works 100% in Guest mode with zero errors.
+       ========================================================================= */
+    const firebaseConfig = {
+      apiKey: "YOUR_FIREBASE_API_KEY",
+      authDomain: "YOUR_PROJECT.firebaseapp.com",
+      projectId: "YOUR_PROJECT_ID",
+      appId: "YOUR_APP_ID"
+    };
+
+    function isFirebaseConfigured() {
+      return Boolean(
+        firebaseConfig &&
+        firebaseConfig.apiKey && !firebaseConfig.apiKey.includes('YOUR_') &&
+        firebaseConfig.authDomain && !firebaseConfig.authDomain.includes('YOUR_') &&
+        firebaseConfig.projectId && !firebaseConfig.projectId.includes('YOUR_') &&
+        firebaseConfig.appId && !firebaseConfig.appId.includes('YOUR_')
+      );
+    }
+
+    const fb = {
+      ready: false,
+      auth: null,
+      db: null,
+      mods: null
+    };
+
+    async function initFirebaseIfConfigured() {
+      if (!isFirebaseConfigured()) return;
+      try {
+        const [appMod, authMod, fsMod] = await Promise.all([
+          import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),
+          import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js'),
+          import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js')
+        ]);
+        const app = appMod.initializeApp(firebaseConfig);
+        fb.auth = authMod.getAuth(app);
+        fb.db = fsMod.getFirestore(app);
+        fb.mods = { authMod, fsMod };
+        fb.ready = true;
+
+        authMod.onAuthStateChanged(fb.auth, async (user) => {
+          if (user) {
+            state.user = {
+              uid: user.uid,
+              displayName: user.displayName || 'વિદ્યાર્થી',
+              email: user.email || '',
+              photoURL: user.photoURL || ''
+            };
+            await loadCloudAttempts(user.uid);
+          } else {
+            state.user = null;
+            state.attemptHistory = loadLocalAttempts();
+          }
+          render();
+        });
+      } catch (err) {
+        console.warn('Firebase init fallback to guest mode:', err?.message || err);
+        fb.ready = false;
+      }
+    }
+
+    function showToast(message, tone = 'warn') {
+      state.toast = { message, tone };
+      render();
+    }
+
+    async function handleGoogleLogin() {
+      if (!isFirebaseConfigured()) {
+        showToast('⚙️ Login setup pending — Firebase config હજી સેટ થયું નથી. તમે Guest તરીકે બધા પૂર્ણ પેપર મફત આપી શકો છો.', 'warn');
+        return;
+      }
+      if (!fb.ready) {
+        await initFirebaseIfConfigured();
+      }
+      if (!fb.ready || !fb.auth || !fb.mods) {
+        showToast('⚠️ Firebase લોડ થઈ શક્યું નથી (ઇન્ટરનેટ તપાસો). તમે Guest તરીકે પેપર ચાલુ રાખી શકો છો.', 'error');
+        return;
+      }
+      try {
+        const provider = new fb.mods.authMod.GoogleAuthProvider();
+        await fb.mods.authMod.signInWithPopup(fb.auth, provider);
+        showToast('✅ Google થી સફળતાપૂર્વક Login થયું! હવે તમારા પરિણામો ક્લાઉડમાં સચવાશે.', 'info');
+      } catch (err) {
+        const code = err?.code || '';
+        if (code === 'auth/popup-blocked') {
+          showToast('⚠️ બ્રાઉઝરે Login પૉપ-અપ બ્લોક કર્યું છે (popup-blocked). કૃપા કરીને પૉપ-અપ Allow કરો અને ફરી પ્રયાસ કરો.', 'error');
+        } else if (code === 'auth/unauthorized-domain') {
+          showToast('⚠️ આ ડોમેન Firebase માં Authorized નથી (unauthorized-domain). Firebase Console > Authentication > Settings > Authorized domains માં ડોમેન ઉમેરો.', 'error');
+        } else if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
+          showToast('ℹ️ Google Login રદ કરવામાં આવ્યું. તમે Guest તરીકે પેપર આપી શકો છો.', 'info');
+        } else {
+          showToast(`⚠️ Login માં ભૂલ આવી (${code || 'unknown'}). તમે Guest તરીકે પેપર ચાલુ રાખી શકો છો.`, 'error');
+        }
+      }
+    }
+
+    async function handleLogout() {
+      if (fb.ready && fb.auth && fb.mods) {
+        try {
+          await fb.mods.authMod.signOut(fb.auth);
+          showToast('👋 સફળતાપૂર્વક Logout થયું. હવે તમે Guest મોડમાં છો.', 'info');
+        } catch (err) {
+          showToast('⚠️ Logout કરવામાં મુશ્કેલી આવી.', 'error');
+        }
+      } else {
+        state.user = null;
+        render();
+      }
+    }
+
     /* =========================================================================
        PHASE 2 DAILY JSON LOADER & GEMINI API AUTOMATION HOOK
        =========================================================================
@@ -1166,8 +1323,10 @@
           `કુલ સરવાળો = ${n * avg} + ${added} = ${n * avg + added}. નવી સરેરાશ = ${n * avg + added} ÷ ${n + 1} = ${newAvg}.`, rng);
       }
       if (type === 8) {
-        const pairs = [[6, 12, 4], [10, 15, 6], [12, 24, 8], [15, 30, 10], [20, 30, 12], [12, 36, 9], [18, 36, 12], [8, 24, 6]];
-        const [a, b, ans] = pairs[ri(0, pairs.length - 1)];
+        const allPairs = [[6, 12, 4], [10, 15, 6], [12, 24, 8], [15, 30, 10], [20, 30, 12], [12, 36, 9], [18, 36, 12], [8, 24, 6], [14, 42, 10.5], [30, 60, 20], [24, 48, 16], [9, 18, 6]];
+        const validPairs = allPairs.filter(x => Number.isInteger(x[2]));
+        const shiftPairs = validPairs.filter((_, i) => i % 2 === (variantIdx >= 1000 ? 1 : 0));
+        const [a, b, ans] = shiftPairs[ri(0, shiftPairs.length - 1)];
         return makeShuffledMCQ('ગણિત', `જો A કોઈ કામ ${a} દિવસમાં અને B તે જ કામ ${b} દિવસમાં પૂરું કરે, તો બંને સાથે મળીને કેટલા દિવસમાં પૂરું કરશે?`,
           `${ans} દિવસ`, [`${ans + 2} દિવસ`, `${Math.max(2, ans - 1)} દિવસ`, `${ans + 4} દિવસ`],
           `સાથેનો સમય = (${a} × ${b}) / (${a} + ${b}) = ${a * b} / ${a + b} = ${ans} દિવસ.`, rng);
@@ -1217,8 +1376,9 @@
           `દરેક સંખ્યાને 2 વડે ગુણી ${add} ઉમેરતા: ${s[3]} × 2 + ${add} = ${s[4]}.`, rng);
       }
       if (type === 2) {
-        const words = ['BOOK','PEN','SUN','STAR','GOLD','MIND','ROAD','WORK','TIME','HAND','LAND','FIRE','WIND','HOME','CITY','BANK','TEST','EXAM','GOAL','PLAN','LAMP','DESK','NOTE','FILE','CODE','DATA','MATH','KING','LION','DEER','TREE','RAIN'];
-        const w = words[variantIdx % words.length];
+        const allWords = ['BOOK','PEN','SUN','STAR','GOLD','MIND','ROAD','WORK','TIME','HAND','LAND','FIRE','WIND','HOME','CITY','BANK','TEST','EXAM','GOAL','PLAN','LAMP','DESK','NOTE','FILE','CODE','DATA','MATH','KING','LION','DEER','TREE','RAIN','LAKE','HILL','MOON','SHIP','PORT','FORT','BIRD','FISH','LEAF','SEED','SOIL','CROP','FARM','MILK','SALT','IRON'];
+        const shiftWords = allWords.filter((_, i) => i % 2 === (variantIdx >= 1000 ? 1 : 0));
+        const w = shiftWords[variantIdx % shiftWords.length];
         const sum = [...w].reduce((acc, ch) => acc + (ch.charCodeAt(0) - 64), 0);
         return makeShuffledMCQ('રીઝનીંગ', `જો A=1, B=2, ..., Z=26 હોય, તો ‘${w}’ શબ્દનો સરવાળો કેટલો થાય?`,
           `${sum}`, [`${sum + 2}`, `${sum - 2}`, `${sum + 4}`],
@@ -1361,6 +1521,23 @@
 
     // 7. APPLICATION STATE
     const STORAGE_KEY = 'gbp_saved_scores_v2';
+    const ATTEMPTS_KEY = 'gbp_attempts_v3';
+
+    function loadScores() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch (e) { return {}; }
+    }
+
+    function loadLocalAttempts() {
+      try {
+        const raw = localStorage.getItem(ATTEMPTS_KEY);
+        const arr = raw ? JSON.parse(raw) : [];
+        return Array.isArray(arr) ? arr : [];
+      } catch (e) { return []; }
+    }
+
     const state = {
       view: 'home', // 'home' | 'exam' | 'result'
       searchQuery: '',
@@ -1375,25 +1552,78 @@
       currentIndex: 0,
       paletteChunk: 0, // 0 = 1-50, 1 = 51-100, ...
       timeLeftSec: 3600,
+      examStartTimeMs: 0,
       timerId: null,
       autoSubmitted: false,
       reviewFilter: 'all',
       reviewPage: 0,
       modal: null,
       syllabusExamId: null,
-      savedScores: loadScores()
+      user: null, // Firebase logged-in user or null (Guest)
+      toast: null,
+      savedScores: loadScores(),
+      attemptHistory: loadLocalAttempts()
     };
-
-    function loadScores() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        return raw ? JSON.parse(raw) : {};
-      } catch (e) { return {}; }
-    }
 
     function saveScore(key, scoreObj) {
       state.savedScores[key] = scoreObj;
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.savedScores)); } catch (e) {}
+    }
+
+    function saveLocalAttempt(attempt) {
+      state.attemptHistory = [attempt, ...state.attemptHistory].slice(0, 100);
+      try { localStorage.setItem(ATTEMPTS_KEY, JSON.stringify(state.attemptHistory)); } catch (e) {}
+    }
+
+    async function loadCloudAttempts(uid) {
+      if (!fb.ready || !fb.db || !fb.mods) return;
+      try {
+        const { collection, getDocs, query, orderBy, limit } = fb.mods.fsMod;
+        const qRef = query(collection(fb.db, 'users', uid, 'attempts'), orderBy('timestamp', 'desc'), limit(50));
+        const snap = await getDocs(qRef);
+        const list = [];
+        snap.forEach(doc => list.push({ id: doc.id, ...doc.data() }));
+        state.attemptHistory = list;
+        // Also populate latest card badges from cloud attempts
+        const cloudMap = {};
+        for (const a of list) {
+          const k = `${a.examId}_${a.shift}`;
+          if (!cloudMap[k]) {
+            const pct = a.totalMarks > 0 ? Math.max(0, (a.score / a.totalMarks) * 100).toFixed(1) : '0.0';
+            cloudMap[k] = { score: a.score, max: a.totalMarks, pct };
+          }
+        }
+        state.savedScores = { ...loadScores(), ...cloudMap };
+      } catch (err) {
+        console.warn('Firestore read fallback:', err?.message || err);
+      }
+    }
+
+    async function persistAttempt(attempt) {
+      if (state.user && fb.ready && fb.db && fb.mods) {
+        try {
+          const { collection, addDoc, serverTimestamp } = fb.mods.fsMod;
+          await addDoc(collection(fb.db, 'users', state.user.uid, 'attempts'), {
+            examId: attempt.examId,
+            shift: attempt.shift,
+            date: attempt.date,
+            score: attempt.score,
+            totalMarks: attempt.totalMarks,
+            correct: attempt.correct,
+            wrong: attempt.wrong,
+            skipped: attempt.skipped,
+            timeTaken: attempt.timeTaken,
+            timestamp: serverTimestamp()
+          });
+          await loadCloudAttempts(state.user.uid);
+          render();
+          return;
+        } catch (err) {
+          console.warn('Firestore write fallback to localStorage:', err?.message || err);
+          showToast('⚠️ ક્લાઉડમાં સ્કોર સેવ કરવામાં ભૂલ આવી; સ્કોર લોકલ બ્રાઉઝરમાં સાચવેલ છે.', 'warn');
+        }
+      }
+      saveLocalAttempt(attempt);
     }
 
     function clearExamTimer() {
@@ -1438,7 +1668,30 @@
       return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
     }
 
-    // 8. PHASE 2 DAILY JSON LOADER (Safe fallback to built-in full-length generator)
+    // 8. PHASE 2 DAILY JSON LOADER (Supports both {question, options[4], correctIndex, explanation, subject} and {q, options:{A-D}, ans, exp, subject})
+    function normalizeLoadedQuestions(rawList) {
+      const keys = ['A', 'B', 'C', 'D'];
+      const out = [];
+      for (const item of rawList || []) {
+        if (!item || typeof item !== 'object') continue;
+        // Schema A: {question, options: [4], correctIndex, explanation, subject}
+        if (item.question && Array.isArray(item.options) && item.options.length >= 4 && typeof item.correctIndex === 'number') {
+          const norm = {
+            subject: item.subject || 'સામાન્ય જ્ઞાન',
+            q: String(item.question).trim(),
+            options: { A: item.options[0], B: item.options[1], C: item.options[2], D: item.options[3] },
+            ans: keys[item.correctIndex] || 'A',
+            exp: String(item.explanation || '').trim()
+          };
+          if (isValidMCQ(norm)) out.push(norm);
+        } else if (isValidMCQ(item)) {
+          // Schema B: {q, options: {A,B,C,D}, ans, exp, subject}
+          out.push(item);
+        }
+      }
+      return out;
+    }
+
     async function fetchDailyPaperJSON(examId, shift, istDate) {
       if (typeof window === 'undefined' || window.location.protocol === 'file:' || window.location.protocol === 'about:' || window.location.protocol === 'data:') {
         return null;
@@ -1447,7 +1700,8 @@
         const res = await fetch(`./data/${examId}/${istDate}-${shift}.json`, { cache: 'no-store' });
         if (res.ok) {
           const json = await res.json();
-          if (Array.isArray(json.questions) && json.questions.length >= 50) return json;
+          const qs = normalizeLoadedQuestions(json.questions);
+          if (qs.length >= 50) return { ...json, questions: qs };
         }
       } catch (e) { /* Offline or not yet generated */ }
 
@@ -1461,7 +1715,8 @@
             const pRes = await fetch(`./${latestPath}`, { cache: 'no-store' });
             if (pRes.ok) {
               const json = await pRes.json();
-              if (Array.isArray(json.questions) && json.questions.length >= 50) return json;
+              const qs = normalizeLoadedQuestions(json.questions);
+              if (qs.length >= 50) return { ...json, questions: qs };
             }
           }
         }
@@ -1474,13 +1729,21 @@
       clearExamTimer();
       const baseExam = getExamById(examId);
       const subModeKey = baseExam.hasSubModes ? state.tetTatMode : null;
-      const effectiveExam = getEffectiveExam(baseExam);
+      let effectiveExam = getEffectiveExam(baseExam);
       const istDate = getISTDateString();
 
       const liveJson = await fetchDailyPaperJSON(examId, shift, istDate);
       if (liveJson && liveJson.questions.length >= effectiveExam.fullQuestions) {
         state.questions = liveJson.questions.slice(0, effectiveExam.fullQuestions);
-        state.timeLeftSec = (liveJson.durationMinutes || effectiveExam.fullTimeMin) * 60;
+        const durMin = Number(liveJson.durationMinutes) || effectiveExam.fullTimeMin;
+        const neg = typeof liveJson.negativeMarking === 'number' ? liveJson.negativeMarking : effectiveExam.negMark;
+        effectiveExam = {
+          ...effectiveExam,
+          fullMarks: Number(liveJson.totalMarks) || effectiveExam.fullMarks,
+          fullTimeMin: durMin,
+          negMark: neg
+        };
+        state.timeLeftSec = durMin * 60;
         state.paperSource = 'live_json';
       } else {
         const built = buildFullOfflinePaper(baseExam, shift, istDate, subModeKey);
@@ -1495,6 +1758,7 @@
       state.answers = {};
       state.currentIndex = 0;
       state.paletteChunk = 0;
+      state.examStartTimeMs = Date.now();
       state.autoSubmitted = false;
       state.reviewFilter = 'all';
       state.reviewPage = 0;
@@ -1542,8 +1806,23 @@
       state.view = 'result';
       state.reviewPage = 0;
       const res = computeResult();
+      const elapsedSec = state.examStartTimeMs
+        ? Math.max(1, Math.min(res.exam.fullTimeMin * 60, Math.round((Date.now() - state.examStartTimeMs) / 1000)))
+        : 0;
       saveScore(`${state.activeExamId}_${state.activeShift}`, {
         score: res.finalScore, max: res.maxScore, pct: res.percentage
+      });
+      persistAttempt({
+        examId: state.activeExamId,
+        shift: state.activeShift,
+        date: getISTDateString(),
+        score: res.finalScore,
+        totalMarks: res.maxScore,
+        correct: res.correct,
+        wrong: res.wrong,
+        skipped: res.unattempted,
+        timeTaken: elapsedSec,
+        timestamp: Date.now()
       });
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1656,7 +1935,32 @@
         });
       }
 
-      const completedCount = Object.keys(state.savedScores).length;
+      const completedCount = state.attemptHistory.length || Object.keys(state.savedScores).length;
+      const authHeaderHtml = state.user ? `
+        <span class="user-chip">
+          ${state.user.photoURL
+            ? `<img class="user-avatar" src="${escapeHtml(state.user.photoURL)}" alt="User" referrerpolicy="no-referrer" />`
+            : `<span class="user-avatar">${escapeHtml((state.user.displayName || 'U').charAt(0).toUpperCase())}</span>`}
+          <span>${escapeHtml(state.user.displayName)}</span>
+        </span>
+        <button type="button" class="btn-header-ghost" data-action="open-results">📊 મારા પરિણામો (${completedCount})</button>
+        <button type="button" class="btn-header-ghost" data-action="logout">Logout</button>
+      ` : `
+        <button type="button" class="btn-header-ghost" data-action="open-results">📊 મારા પરિણામો (${completedCount})</button>
+        <button type="button" class="btn-google" data-action="google-login">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.09A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.28 14.29a7.2 7.2 0 0 1 0-4.58V6.62H1.29a12 12 0 0 0 0 10.76l3.99-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.29 6.62l3.99 3.09c.95-2.85 3.6-4.96 6.72-4.96z"/></svg>
+          Google થી Login કરો
+        </button>
+      `;
+
+      const toastHtml = state.toast ? `
+        <div class="auth-toast">
+          <div class="auth-toast-inner ${state.toast.tone || ''}">
+            <span>${escapeHtml(state.toast.message)}</span>
+            <button type="button" class="btn btn-outline btn-sm" data-action="dismiss-toast">✕</button>
+          </div>
+        </div>
+      ` : '';
 
       return `
         <header class="site-header">
@@ -1670,10 +1974,11 @@
             </button>
             <div class="header-badges">
               <span class="date-pill">📅 ${getTodayGujaratiDate()}</span>
-              <span class="date-pill">✅ પૂર્ણ ટેસ્ટ: ${completedCount}</span>
+              ${authHeaderHtml}
             </div>
           </div>
         </header>
+        ${toastHtml}
 
         <main class="container">
           <!-- ADSENSE HEADER BANNER CODE GOES HERE (HOME PAGE ONLY) -->
@@ -2082,6 +2387,47 @@
         `;
       }
 
+      if (state.modal === 'results') {
+        const list = state.attemptHistory || [];
+        const modeNote = state.user
+          ? `☁️ <strong>${escapeHtml(state.user.displayName)}</strong> ના ક્લાઉડ (Firestore) પરિણામો • કુલ પૂર્ણ ટેસ્ટ: <strong>${list.length}</strong>`
+          : `💾 <strong>Guest મોડ (Local Browser)</strong> પરિણામો • કુલ પૂર્ણ ટેસ્ટ: <strong>${list.length}</strong> (Google થી Login કરવાથી પરિણામો ક્લાઉડમાં સુરક્ષિત રહેશે — Login વૈકલ્પિક છે).`;
+        const rowsHtml = list.length === 0
+          ? `<p style="text-align:center; padding:18px 0; color:#64748b;">હજી સુધી કોઈ પેપર સબમિટ થયું નથી. કોઈપણ ભરતીનું પેપર આપીને અહીં તમારો ઇતિહાસ જુઓ!</p>`
+          : `<div class="results-table-wrap"><table class="results-table">
+              <thead><tr><th>તારીખ</th><th>પરીક્ષા</th><th>શિફ્ટ</th><th>સ્કોર</th><th>સાચા/ખોટા/છોડેલા</th><th>સમય</th></tr></thead>
+              <tbody>
+                ${list.map(a => {
+                  const ex = getExamById(a.examId);
+                  const sh = a.shift === 'morning' ? '☀️ સવાર' : '🌙 સાંજ';
+                  const tMin = a.timeTaken ? `${Math.floor(a.timeTaken / 60)}m ${a.timeTaken % 60}s` : '—';
+                  return `<tr>
+                    <td>${escapeHtml(a.date || '—')}</td>
+                    <td><strong>${escapeHtml(ex ? ex.guName : a.examId)}</strong></td>
+                    <td>${sh}</td>
+                    <td><strong>${a.score} / ${a.totalMarks}</strong></td>
+                    <td>✅${a.correct} / ❌${a.wrong} / ⚪${a.skipped ?? 0}</td>
+                    <td>${tMin}</td>
+                  </tr>`;
+                }).join('')}
+              </tbody>
+            </table></div>`;
+        return `
+          <div class="modal-backdrop" data-action="close-modal-bg">
+            <div class="modal-box" style="max-width:660px;">
+              <h3>📊 મારા પરિણામો (My Results)</h3>
+              <p style="font-size:0.84rem;">${modeNote}</p>
+              ${rowsHtml}
+              <p style="font-size:0.75rem; color:#64748b; margin-top:10px;">🔒 ગોપનીયતા: Login વૈકલ્પિક છે; Login કરવાથી માત્ર નામ, ઈમેઈલ, ફોટો અને તમારા સ્કોર જ સચવાય છે.</p>
+              <div class="modal-actions">
+                ${!state.user ? `<button type="button" class="btn btn-primary btn-sm" data-action="google-login">Google થી Login કરો</button>` : ''}
+                <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">બંધ કરો</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
       const infoPages = {
         about: {
           title: 'અમારા વિશે (About Us)',
@@ -2089,7 +2435,7 @@
         },
         privacy: {
           title: 'ગોપનીયતા નીતિ (Privacy Policy)',
-          body: 'અમે વિદ્યાર્થીઓનો કોઈ વ્યક્તિગત ડેટા સર્વર પર એકત્રિત કરતા નથી. તમારા ટેસ્ટના સ્કોર ફક્ત તમારા બ્રાઉઝર (localStorage) માં સચવાય છે. ભવિષ્યમાં Google AdSense જાહેરાતો બતાવતી વખતે Google ની કૂકી નીતિ લાગુ પડશે (પેપર આપતી વખતે કોઈ જાહેરાત બતાવવામાં આવશે નહીં).'
+          body: 'Google Login સંપૂર્ણપણે વૈકલ્પિક (Optional) છે — તમે Login કર્યા વગર Guest તરીકે પણ તમામ પૂર્ણ પેપર મફત આપી શકો છો. જો તમે Google થી Login કરો છો, તો ફક્ત તમારું નામ, ઈમેઈલ, પ્રોફાઇલ ફોટો અને તમારા પરીક્ષાના સ્કોર/પરિણામો (My Results ઇતિહાસ બતાવવા માટે) સુરક્ષિત રીતે Firebase માં સચવાય છે. Guest મોડમાં સ્કોર ફક્ત તમારા પોતાના બ્રાઉઝર (localStorage) માં રહે છે. પેપર આપતી વખતે કોઈ જાહેરાત બતાવવામાં આવશે નહીં.'
         },
         disclaimer: {
           title: 'અસ્વીકરણ (Disclaimer)',
@@ -2148,6 +2494,10 @@
 
       switch (action) {
         case 'home': goHome(); break;
+        case 'google-login': handleGoogleLogin(); break;
+        case 'logout': handleLogout(); break;
+        case 'open-results': state.modal = 'results'; render(); break;
+        case 'dismiss-toast': state.toast = null; render(); break;
         case 'filter': state.categoryFilter = target.getAttribute('data-cat'); render(); break;
         case 'set-tettat': state.tetTatMode = target.getAttribute('data-mode'); render(); break;
         case 'start': startPaper(target.getAttribute('data-exam'), target.getAttribute('data-shift')); break;
@@ -2190,6 +2540,7 @@
     });
 
     render();
+    initFirebaseIfConfigured();
   </script>
 </body>
 </html>

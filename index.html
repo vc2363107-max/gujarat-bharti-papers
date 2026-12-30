@@ -1,0 +1,2190 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ગુજરાત ભરતી પેપર | Gujarat Bharti Paper — Daily Free Mock Tests</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-light: #eff6ff;
+      --primary-mid: #2563eb;
+      --morning: #ea580c;
+      --morning-hover: #c2410c;
+      --morning-bg: #fff7ed;
+      --evening: #4338ca;
+      --evening-hover: #3730a3;
+      --evening-bg: #eef2ff;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      font-family: 'Noto Sans Gujarati', 'Shruti', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    button, input {
+      font-family: inherit;
+    }
+
+    /* Header */
+    .site-header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 60%, #2563eb 100%);
+      color: #ffffff;
+      padding: 14px 16px;
+      box-shadow: 0 2px 12px rgba(30, 58, 138, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .header-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      color: inherit;
+      text-align: left;
+    }
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      display: block;
+    }
+    .brand-sub {
+      font-size: 0.78rem;
+      opacity: 0.9;
+      display: block;
+    }
+    .header-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .date-pill {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* AdSense Placeholder Styling (NEVER rendered on exam screen) */
+    .ad-box {
+      background: repeating-linear-gradient(
+        -45deg,
+        #f8fafc,
+        #f8fafc 10px,
+        #f1f5f9 10px,
+        #f1f5f9 20px
+      );
+      border: 1.5px dashed #94a3b8;
+      border-radius: 12px;
+      padding: 14px 16px;
+      text-align: center;
+      color: #475569;
+      margin-bottom: 16px;
+    }
+    .ad-box .ad-label {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: #e2e8f0;
+      color: #334155;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 4px;
+    }
+    .ad-box .ad-text {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #334155;
+    }
+    .ad-box .ad-size {
+      font-size: 0.75rem;
+      color: #64748b;
+    }
+    .ad-banner-top {
+      min-height: 82px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .ad-sidebar-box {
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .ad-infeed {
+      grid-column: 1 / -1;
+      margin-bottom: 0;
+    }
+
+    /* Hero Strip */
+    .hero-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .hero-copy h1 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .hero-copy p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .hero-stats {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .stat-chip {
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 7px 12px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    /* Search & Filter Bar */
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+    .search-wrap {
+      flex: 1 1 260px;
+      position: relative;
+    }
+    .search-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--card);
+      font-size: 0.92rem;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-input:focus {
+      border-color: var(--primary-mid);
+    }
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .pill-btn {
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill-btn:hover {
+      border-color: var(--primary-mid);
+      color: var(--primary);
+    }
+    .pill-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Home 2-column layout (cards + sidebar on desktop) */
+    .home-layout {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .home-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Exam Grid */
+    .exam-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    @media (max-width: 640px) {
+      .exam-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .exam-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .exam-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.09);
+    }
+    .exam-card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .exam-title-wrap {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .exam-emoji {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .exam-name-gu {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.3;
+    }
+    .exam-name-en {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .board-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: #e0e7ff;
+      color: #3730a3;
+      padding: 3px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .pattern-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-size: 0.78rem;
+    }
+    .pattern-item strong {
+      color: var(--text);
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+    .pattern-item span {
+      font-weight: 700;
+      color: var(--text);
+    }
+    .pattern-note {
+      font-size: 0.74rem;
+      color: #64748b;
+    }
+
+    .card-score-strip {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.75rem;
+    }
+    .mini-score {
+      background: var(--success-bg);
+      color: var(--success);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .paper-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: auto;
+    }
+    @media (max-width: 420px) {
+      .paper-btns {
+        grid-template-columns: 1fr;
+      }
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.1s;
+      text-align: center;
+      line-height: 1.25;
+    }
+    .btn:active { transform: scale(0.98); }
+    .paper-btns .btn {
+      flex-direction: column;
+      gap: 2px;
+    }
+    .btn-morning {
+      background: var(--morning);
+      color: #ffffff;
+    }
+    .btn-morning:hover { background: var(--morning-hover); }
+    .btn-evening {
+      background: var(--evening);
+      color: #ffffff;
+    }
+    .btn-evening:hover { background: var(--evening-hover); }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+      border: 1.5px solid var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary-mid);
+      background: var(--primary-light);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: #1d4ed8; }
+    .btn-success {
+      background: var(--success);
+      color: #ffffff;
+    }
+    .btn-success:hover { background: #166534; }
+    .btn-danger {
+      background: var(--danger);
+      color: #ffffff;
+    }
+    .btn-danger:hover { background: #991b1b; }
+    .btn-sm {
+      padding: 6px 10px;
+      font-size: 0.76rem;
+      border-radius: 8px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .side-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      box-shadow: var(--shadow);
+    }
+    .side-card h3 {
+      font-size: 0.95rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .side-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .side-list li {
+      padding-left: 16px;
+      position: relative;
+    }
+    .side-list li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      color: var(--morning);
+      font-weight: 900;
+    }
+
+    /* ================= EXAM SCREEN (ZERO ADS) ================= */
+    .exam-topbar {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 12px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+    .exam-topbar-inner {
+      max-width: 1050px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .exam-meta-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+    }
+    .exam-meta-sub {
+      font-size: 0.76rem;
+      color: #cbd5e1;
+    }
+    .timer-box {
+      background: #1e293b;
+      border: 1.5px solid #38bdf8;
+      color: #38bdf8;
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .timer-box.low {
+      border-color: #f87171;
+      color: #fca5a5;
+      background: #450a0a;
+    }
+
+    .demo-banner {
+      max-width: 1050px;
+      margin: 14px auto 0;
+      padding: 0 16px;
+    }
+    .demo-banner-inner {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e40af;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .exam-workspace {
+      max-width: 1050px;
+      margin: 14px auto 30px;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 820px) {
+      .exam-workspace {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .question-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .q-num-badge {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .q-subject-badge {
+      background: #f1f5f9;
+      color: var(--muted);
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .q-text {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.96rem;
+      color: var(--text);
+      transition: all 0.14s;
+    }
+    .option-btn:hover {
+      border-color: var(--primary-mid);
+      background: #eff6ff;
+    }
+    .option-btn.selected {
+      background: #dbeafe;
+      border-color: var(--primary-mid);
+      font-weight: 700;
+    }
+    .option-btn.option-e {
+      border-style: dashed;
+      background: #fffbeb;
+      color: #92400e;
+    }
+    .option-btn.option-e.selected {
+      background: #fef3c7;
+      border-color: #d97706;
+      border-style: solid;
+    }
+    .opt-key {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .option-btn.selected .opt-key {
+      background: var(--primary-mid);
+      border-color: var(--primary-mid);
+      color: #ffffff;
+    }
+    .option-btn.option-e.selected .opt-key {
+      background: #d97706;
+      border-color: #d97706;
+      color: #ffffff;
+    }
+
+    .q-nav-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Palette Card */
+    .palette-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+    .palette-card h3 {
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .pal-btn {
+      height: 38px;
+      border-radius: 9px;
+      border: 1.5px solid var(--border);
+      background: #f8fafc;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .pal-btn.answered {
+      background: var(--success-bg);
+      border-color: #22c55e;
+      color: var(--success);
+    }
+    .pal-btn.skipped-e {
+      background: var(--warn-bg);
+      border-color: #f59e0b;
+      color: var(--warn);
+    }
+    .pal-btn.current {
+      box-shadow: 0 0 0 2.5px var(--primary-mid);
+      border-color: var(--primary-mid);
+    }
+    .palette-legend {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .legend-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+
+    /* ================= RESULT SCREEN ================= */
+    .result-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .score-hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    .score-big {
+      font-size: 2.3rem;
+      font-weight: 900;
+      color: var(--primary);
+      margin: 6px 0;
+    }
+    .score-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 16px 0;
+    }
+    @media (max-width: 600px) {
+      .score-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .res-stat {
+      padding: 12px 10px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+    }
+    .res-stat .val {
+      font-size: 1.35rem;
+      font-weight: 800;
+      display: block;
+    }
+    .res-stat .lbl {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .res-stat.good { background: var(--success-bg); border-color: #bbf7d0; color: var(--success); }
+    .res-stat.bad { background: var(--danger-bg); border-color: #fecaca; color: var(--danger); }
+    .res-stat.skip { background: var(--warn-bg); border-color: #fde68a; color: var(--warn); }
+
+    .result-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .review-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 18px 0 12px;
+    }
+    .review-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 5px solid #94a3b8;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+    .review-card.is-correct { border-left-color: #16a34a; }
+    .review-card.is-wrong { border-left-color: #dc2626; }
+    .review-card.is-skip { border-left-color: #d97706; }
+
+    .rev-status {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .rev-status.ok { background: var(--success-bg); color: var(--success); }
+    .rev-status.no { background: var(--danger-bg); color: var(--danger); }
+    .rev-status.sk { background: var(--warn-bg); color: var(--warn); }
+
+    .rev-opts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin: 10px 0;
+      font-size: 0.86rem;
+    }
+    @media (max-width: 600px) {
+      .rev-opts { grid-template-columns: 1fr; }
+    }
+    .rev-opt {
+      padding: 7px 10px;
+      border-radius: 8px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+    }
+    .rev-opt.correct-ans {
+      background: var(--success-bg);
+      border-color: #22c55e;
+      font-weight: 700;
+      color: var(--success);
+    }
+    .rev-opt.wrong-ans {
+      background: var(--danger-bg);
+      border-color: #ef4444;
+      font-weight: 700;
+      color: var(--danger);
+    }
+    .exp-box {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 0.85rem;
+      color: #0c4a6e;
+      margin-top: 8px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 22px 16px;
+      margin-top: 28px;
+    }
+    .footer-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+      text-align: center;
+    }
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .footer-link-btn {
+      background: none;
+      border: none;
+      color: #93c5fd;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+    .footer-link-btn:hover { color: #ffffff; }
+    .footer-note {
+      font-size: 0.8rem;
+      color: #94a3b8;
+      max-width: 760px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.58);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+    .modal-box {
+      background: #ffffff;
+      border-radius: 16px;
+      max-width: 520px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+      max-height: 85vh;
+      overflow-y: auto;
+    }
+    .modal-box h3 {
+      font-size: 1.1rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    .modal-box p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    /* =========================================================================
+       FUTURE GEMINI API & AUTOMATED DAILY PAPER INTEGRATION (SERVER-SIDE ONLY)
+       =========================================================================
+       SECURITY NOTE:
+       - NEVER paste your real GEMINI_API_KEY in this HTML/JS file.
+       - Store GEMINI_API_KEY as a GitHub Actions Repository Secret (or server
+         environment variable).
+       - A scheduled GitHub Action (Morning 6:30 AM IST & Evening 6:30 PM IST)
+         will call Gemini API using process.env.GEMINI_API_KEY and commit static
+         JSON files to: /data/<examId>/<YYYY-MM-DD>-morning.json and -evening.json
+       - Future frontend loader hook (when deployed on Cloudflare Pages):
+           async function loadDailyPaperFromJSON(examId, shift, dateStr) {
+             const res = await fetch(`./data/${examId}/${dateStr}-${shift}.json`);
+             if (res.ok) return await res.json();
+             return getBuiltInDemoPaper(examId, shift);
+           }
+       ========================================================================= */
+
+    // 1. EXAM CONFIGURATIONS (12 Major Gujarat Govt Bharti Sections)
+    const EXAMS = [
+      {
+        id: 'constable',
+        guName: 'પોલીસ કોન્સ્ટેબલ (LRD)',
+        enName: 'Police Constable (Lokrakshak)',
+        board: 'GPRB',
+        category: 'police',
+        emoji: '👮',
+        fullQuestions: 200,
+        fullMarks: 200,
+        fullTimeMin: 180,
+        marksPerQ: 1,
+        negMark: 0.25,
+        negLabel: '-0.25 (Option E લાગુ)',
+        patternNote: 'નવી પેટર્ન: Part A (80) + Part B (120), બંનેમાં અલગથી 40% પાસિંગ.',
+        syllabus: 'Part A (80): રીઝનીંગ & DI (30), ગણિત (30), ગુજરાતી ગદ્યસમીક્ષા (20). Part B (120): ભારતનું બંધારણ (30), કરંટ અફેર્સ / વિજ્ઞાન / GK (40), ગુજરાત અને ભારતનો ઇતિહાસ, વારસો અને ભૂગોળ (50).',
+        morningIds: ['c1','c2','gh1','gh2','gg1','mr1','mr2','gu1','sg1','sg2'],
+        eveningIds: ['c3','c4','gh3','gh4','gg2','mr3','mr4','gu2','sg3','sg4']
+      },
+      {
+        id: 'psi',
+        guName: 'પોલીસ સબ ઇન્સ્પેક્ટર (PSI)',
+        enName: 'Police Sub-Inspector',
+        board: 'GPRB',
+        category: 'police',
+        emoji: '⭐',
+        fullQuestions: 200,
+        fullMarks: 300,
+        fullTimeMin: 180,
+        marksPerQ: 1,
+        negMark: 0.25,
+        negLabel: '-0.25 (Paper 1 MCQ)',
+        patternNote: 'નવી પેટર્ન: Paper 1 MCQ (200 ગુણ, 3 કલાક) + Paper 2 વર્ણનાત્મક (100 ગુણ).',
+        syllabus: 'Paper 1 Part A (100): રીઝનીંગ & DI (50), ગણિત (50). Part B (100): બંધારણ & જાહેર વહીવટ (25), ઇતિહાસ-ભૂગોળ-વારસો (25), કરંટ અફેર્સ & GK (25), પર્યાવરણ-વિજ્ઞાન-અર્થશાસ્ત્ર (25). Paper 2: ગુજરાતી (70) + English (30).',
+        morningIds: ['c5','c6','gh5','gg3','mr5','mr6','sg5','fe1','gu3','c7'],
+        eveningIds: ['c8','c9','gh6','gg4','mr7','mr8','sg6','fe2','gu4','c10']
+      },
+      {
+        id: 'cce',
+        guName: 'CCE (બિન સચિવાલય / ક્લાર્ક)',
+        enName: 'GSSSB CCE (Group A & B)',
+        board: 'GSSSB',
+        category: 'clerical',
+        emoji: '🏛️',
+        fullQuestions: 100,
+        fullMarks: 100,
+        fullTimeMin: 60,
+        marksPerQ: 1,
+        negMark: 0.25,
+        negLabel: '-0.25 (Prelims & Grp B)',
+        patternNote: 'નવી પેટર્ન: Prelims (100 ગુણ, 60 મિનિટ) → Mains Grp B (200 MCQ) / Grp A (350 Desc).',
+        syllabus: 'Prelims (100): રીઝનીંગ (40), ગણિત (30), English (15), ગુજરાતી (15). Group B Mains (200): ગુજરાતી, English, બંધારણ/RTI, ઇતિહાસ-ભૂગોળ-વારસો, અર્થશાસ્ત્ર-વિજ્ઞાન, કરંટ અફેર્સ અને રીઝનીંગ.',
+        morningIds: ['mr1','mr3','mr9','gu1','gu5','en1','en2','c1','gh7','sg7'],
+        eveningIds: ['mr2','mr4','mr10','gu2','gu6','en3','en4','c2','gh8','sg8']
+      },
+      {
+        id: 'talati',
+        guName: 'તલાટી કમ મંત્રી',
+        enName: 'Talati cum Mantri',
+        board: 'GPSSB',
+        category: 'panchayat',
+        emoji: '📜',
+        fullQuestions: 100,
+        fullMarks: 100,
+        fullTimeMin: 60,
+        marksPerQ: 1,
+        negMark: 0.30,
+        negLabel: '-0.30 / -0.33 (verify from official notification)',
+        patternNote: '100 પ્રશ્નો / 100 ગુણ / 60 મિનિટ (નવી જાહેરાત મુજબ verify from official notification).',
+        syllabus: 'સામાન્ય જ્ઞાન અને જાગૃતિ (50), ગુજરાતી વ્યાકરણ અને સાહિત્ય (20), English Grammar (20), સામાન્ય ગણિત અને રીઝનીંગ (10).',
+        morningIds: ['gh1','gh9','gg5','c3','gu7','gu8','en5','en6','mr11','sg1'],
+        eveningIds: ['gh2','gh10','gg6','c4','gu9','gu10','en7','en8','mr12','sg2']
+      },
+      {
+        id: 'gpsc',
+        guName: 'GPSC (વર્ગ 1-2 / DYSO / STI)',
+        enName: 'GPSC Class 1-2 / DYSO / STI',
+        board: 'GPSC',
+        category: 'gpsc',
+        emoji: '🎖️',
+        fullQuestions: 200,
+        fullMarks: 400,
+        fullTimeMin: 180,
+        marksPerQ: 1,
+        negMark: 0.30,
+        negLabel: '-0.30 (1/3, Option E લાગુ)',
+        patternNote: 'Class 1-2 Prelims: 2 પેપર × 200 ગુણ (કુલ 400 ગુણ) + Mains (900) + ઇન્ટરવ્યૂ (100).',
+        syllabus: 'GS-1: ઇતિહાસ, સાંસ્કૃતિક વારસો, ભારતનું બંધારણ અને રાજવ્યવસ્થા, સામાન્ય બૌદ્ધિક ક્ષમતા. GS-2: ભારતીય અર્થતંત્ર અને આયોજન, ભૂગોળ, વિજ્ઞાન અને ટેકનોલોજી, પ્રાદેશિક-રાષ્ટ્રીય કરંટ અફેર્સ.',
+        morningIds: ['c11','c12','gh11','gh12','gg7','sg9','sg10','fe3','mr5','c5'],
+        eveningIds: ['c7','c8','gh13','gh14','gg8','sg11','sg12','fe4','mr6','c6']
+      },
+      {
+        id: 'gsssb',
+        guName: 'GSSSB (સિનિયર ક્લાર્ક / અન્ય)',
+        enName: 'GSSSB Clerical & Technical',
+        board: 'GSSSB',
+        category: 'clerical',
+        emoji: '🗂️',
+        fullQuestions: 100,
+        fullMarks: 100,
+        fullTimeMin: 60,
+        marksPerQ: 1,
+        negMark: 0.25,
+        negLabel: '-0.25 (verify from official notification)',
+        patternNote: 'સબ-ઓડિટર, સબ-એકાઉન્ટન્ટ, હેડ ક્લાર્ક, વર્ક આસિસ્ટન્ટ (verify from official notification).',
+        syllabus: 'ગુજરાતી વ્યાકરણ, English Grammar, બંધારણ, ગુજરાતનો ઇતિહાસ અને ભૂગોળ, કોમ્પ્યુટર જ્ઞાન, ગણિત-રીઝનીંગ અને જગ્યા મુજબના ટેકનિકલ વિષયો.',
+        morningIds: ['gu11','en9','c9','gh3','gg1','mr7','sg3','sg11','gu12','mr13'],
+        eveningIds: ['gu13','en10','c10','gh4','gg2','mr8','sg4','sg12','gu14','mr14']
+      },
+      {
+        id: 'tet_tat',
+        guName: 'TET / TAT (શિક્ષક ભરતી)',
+        enName: 'TET-1, TET-2, TAT-S & TAT-HS',
+        board: 'SEB',
+        category: 'teaching',
+        emoji: '📚',
+        fullQuestions: 150,
+        fullMarks: 150,
+        fullTimeMin: 120,
+        marksPerQ: 1,
+        negMark: 0.25,
+        negLabel: 'TAT: -0.25 | TET: verify from official notification',
+        patternNote: 'TET: 150 ગુણ (120 મિનિટ) | TAT: નવી 2-સ્તરીય પેટર્ન (Prelims 200 MCQ + Mains).',
+        syllabus: 'બાળ વિકાસ અને શિક્ષણના સિદ્ધાંતો (Pedagogy), શૈક્ષણિક મનોવિજ્ઞાન, NEP 2020, ગુજરાતી અને English ભાષા, સામાન્ય જ્ઞાન અને વિષયવસ્તુ (Content).',
+        morningIds: ['ed1','ed2','ed3','ed4','ed5','ed6','gu3','en1','c1','gh5'],
+        eveningIds: ['ed7','ed8','ed9','ed10','ed11','ed12','gu4','en2','c2','gh6']
+      },
+      {
+        id: 'forest',
+        guName: 'વનરક્ષક (Forest Guard)',
+        enName: 'Gujarat Forest Guard',
+        board: 'GSSSB',
+        category: 'other',
+        emoji: '🦁',
+        fullQuestions: 100,
+        fullMarks: 200,
+        fullTimeMin: 120,
+        marksPerQ: 2,
+        negMark: 0.25,
+        negLabel: '-0.25 (દરેક સાચા પ્રશ્નના +2 ગુણ)',
+        patternNote: '100 પ્રશ્નો / 200 ગુણ (2 ગુણ/પ્રશ્ન), CBRT/OMR; સમય 120–180 મિનિટ (verify from official notification).',
+        syllabus: 'પર્યાવરણ, ઇકોલોજી, વન્યજીવ, જંગલો અને ઔષધીય વનસ્પતિ (50%), સામાન્ય જ્ઞાન (25%), સામાન્ય ગણિત (12.5%), ગુજરાતી ભાષા (12.5%).',
+        morningIds: ['fe1','fe2','fe3','fe4','fe5','fe6','gg3','gg9','mr1','gu5'],
+        eveningIds: ['fe7','fe8','fe9','fe10','fe11','fe12','gg4','gg10','mr2','gu6']
+      },
+      {
+        id: 'gram_sevak',
+        guName: 'ગ્રામ સેવક',
+        enName: 'Gram Sevak (GPSSB)',
+        board: 'GPSSB',
+        category: 'panchayat',
+        emoji: '🌾',
+        fullQuestions: 100,
+        fullMarks: 100,
+        fullTimeMin: 60,
+        marksPerQ: 1,
+        negMark: 0.30,
+        negLabel: '-0.30 (verify from official notification)',
+        patternNote: '100 પ્રશ્નો / 100 ગુણ / 60 મિનિટ — ખેતી/ગ્રામ વિકાસ 50% (verify from official notification).',
+        syllabus: 'ખેતીવાડી, પાક ઉત્પાદન, પશુપાલન, જમીન વિજ્ઞાન અને ગ્રામ વિકાસ યોજનાઓ (50%), સામાન્ય જ્ઞાન, ગુજરાતી વ્યાકરણ અને English Grammar (50%).',
+        morningIds: ['ag1','ag2','ag3','ag4','ag5','ag6','gu7','en3','gg5','c3'],
+        eveningIds: ['ag7','ag8','ag9','ag10','ag11','ag12','gu8','en4','gg6','c4']
+      },
+      {
+        id: 'mphw_fhw',
+        guName: 'MPHW / FHW (આરોગ્ય કાર્યકર)',
+        enName: 'Multi-Purpose / Female Health Worker',
+        board: 'GPSSB / GSSSB',
+        category: 'panchayat',
+        emoji: '🩺',
+        fullQuestions: 200,
+        fullMarks: 200,
+        fullTimeMin: 180,
+        marksPerQ: 1,
+        negMark: 0.25,
+        negLabel: '-0.25 (નવી 2025 નિયમાવલી મુજબ)',
+        patternNote: 'નવી પેટર્ન: GPSSB 200 ગુણ / 3 કલાક (જૂની 100 ગુણ હતી); GSSSB MPHW 210 ગુણ.',
+        syllabus: 'સામાન્ય વિષયો (100): GK, ગુજરાતી, English, ગણિત-રીઝનીંગ. આરોગ્ય ટેકનિકલ (100): રસીકરણ, ચેપી રોગો, પોષણ, માતૃ-બાળ આરોગ્ય, જાહેર આરોગ્ય યોજનાઓ.',
+        morningIds: ['hl1','hl2','hl3','hl4','hl5','hl6','sg5','gu9','en5','mr9'],
+        eveningIds: ['hl7','hl8','hl9','hl10','hl11','hl12','sg6','gu10','en6','mr10']
+      },
+      {
+        id: 'jr_clerk',
+        guName: 'જુનિયર ક્લાર્ક (પંચાયત)',
+        enName: 'Junior Clerk (GPSSB Panchayat)',
+        board: 'GPSSB',
+        category: 'panchayat',
+        emoji: '⌨️',
+        fullQuestions: 100,
+        fullMarks: 100,
+        fullTimeMin: 60,
+        marksPerQ: 1,
+        negMark: 0.30,
+        negLabel: '-0.30 (Option E; verify from official notification)',
+        patternNote: '100 પ્રશ્નો / 100 ગુણ / 60 મિનિટ (નવી જાહેરાત મુજબ verify from official notification).',
+        syllabus: 'સામાન્ય જ્ઞાન અને જાગૃતિ (50), ગુજરાતી ભાષા અને વ્યાકરણ (20), English Language & Grammar (20), સામાન્ય ગણિત અને રીઝનીંગ (10).',
+        morningIds: ['gh7','gh11','c11','gg7','gu11','gu12','en7','en9','mr11','sg7'],
+        eveningIds: ['gh8','gh12','c12','gg8','gu13','gu14','en8','en10','mr12','sg8']
+      },
+      {
+        id: 'other_exams',
+        guName: 'હાઈકોર્ટ / GSRTC / વિદ્યુત સહાયક',
+        enName: 'High Court, GSRTC, PGVCL/UGVCL & AMC',
+        board: 'HC / GSRTC / DISCOM',
+        category: 'other',
+        emoji: '⚖️',
+        fullQuestions: 100,
+        fullMarks: 100,
+        fullTimeMin: 90,
+        marksPerQ: 1,
+        negMark: 0.25,
+        negLabel: '-0.25 (બોર્ડ મુજબ verify from official notification)',
+        patternNote: 'હાઈકોર્ટ આસિસ્ટન્ટ/પટાવાળા, GSRTC કંડક્ટર, વિદ્યુત સહાયક, AMC/SMC ક્લાર્ક.',
+        syllabus: 'ગુજરાતી, English, GK, કોમ્પ્યુટર, ગણિત-રીઝનીંગ + જગ્યા મુજબ ખાસ વિષય (મોટર વાહન કાયદો, પ્રાથમિક સારવાર, ન્યાયતંત્ર, વિદ્યુત જ્ઞાન).',
+        morningIds: ['ot1','ot2','ot3','ot4','ot5','ot6','sg9','c9','mr13','gu1'],
+        eveningIds: ['ot7','ot8','ot9','ot10','ot11','ot12','sg10','c10','mr14','gu2']
+      }
+    ];
+
+    // 2. REUSABLE GUJARATI MCQ QUESTION BANK (Authentic, Subject-Tagged)
+    const QUESTION_BANK = {
+      // Constitution (ભારતનું બંધારણ)
+      c1: { subject: 'ભારતનું બંધારણ', q: 'ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ ‘અસ્પૃશ્યતા નાબૂદી’ની જોગવાઈ કરવામાં આવી છે?', options: { A: 'અનુચ્છેદ 14', B: 'અનુચ્છેદ 17', C: 'અનુચ્છેદ 19', D: 'અનુચ્છેદ 21' }, ans: 'B', exp: 'બંધારણના અનુચ્છેદ 17 મુજબ અસ્પૃશ્યતા નાબૂદ કરવામાં આવી છે અને તેનું કોઈપણ સ્વરૂપમાં પાલન સજાપાત્ર ગુનો છે.' },
+      c2: { subject: 'ભારતનું બંધારણ', q: 'ભારતીય બંધારણની મુસદ્દા સમિતિ (Drafting Committee) ના અધ્યક્ષ કોણ હતા?', options: { A: 'ડૉ. રાજેન્દ્ર પ્રસાદ', B: 'જવાહરલાલ નહેરુ', C: 'ડૉ. બી. આર. આંબેડકર', D: 'સરદાર વલ્લભભાઈ પટેલ' }, ans: 'C', exp: '29 ઓગસ્ટ 1947ના રોજ રચાયેલી 7 સભ્યોની મુસદ્દા સમિતિના અધ્યક્ષ ડૉ. બી. આર. આંબેડકર હતા.' },
+      c3: { subject: 'ભારતનું બંધારણ', q: 'પંચાયતી રાજ વ્યવસ્થાને બંધારણીય દરજ્જો કયા બંધારણીય સુધારા દ્વારા આપવામાં આવ્યો?', options: { A: '42મો સુધારો', B: '44મો સુધારો', C: '73મો સુધારો', D: '86મો સુધારો' }, ans: 'C', exp: '73મા બંધારણીય સુધારા અધિનિયમ, 1992 દ્વારા ભાગ-9 અને 11મી અનુસૂચિ ઉમેરીને પંચાયતી રાજને બંધારણીય દરજ્જો અપાયો.' },
+      c4: { subject: 'ભારતનું બંધારણ', q: 'રાજ્યસભાના સભ્યોનો કાર્યકાળ કેટલા વર્ષનો હોય છે?', options: { A: '4 વર્ષ', B: '5 વર્ષ', C: '6 વર્ષ', D: '3 વર્ષ' }, ans: 'C', exp: 'રાજ્યસભા એ કાયમી ગૃહ છે અને તેના દરેક સભ્યનો કાર્યકાળ 6 વર્ષનો હોય છે; દર 2 વર્ષે 1/3 સભ્યો નિવૃત્ત થાય છે.' },
+      c5: { subject: 'ભારતનું બંધારણ', q: 'બંધારણના કયા અનુચ્છેદને ડૉ. બી. આર. આંબેડકરે ‘બંધારણનો આત્મા અને હૃદય’ કહ્યો છે?', options: { A: 'અનુચ્છેદ 19', B: 'અનુચ્છેદ 32', C: 'અનુચ્છેદ 40', D: 'અનુચ્છેદ 51A' }, ans: 'B', exp: 'અનુચ્છેદ 32 (બંધારણીય ઇલાજોનો અધિકાર) નાગરિકોને મૂળભૂત અધિકારોના રક્ષણ માટે સીધા સુપ્રીમ કોર્ટમાં જવાની સત્તા આપે છે.' },
+      c6: { subject: 'ભારતનું બંધારણ', q: 'ભારતમાં માહિતીનો અધિકાર અધિનિયમ (RTI Act) કયા વર્ષથી અમલમાં આવ્યો?', options: { A: '2002', B: '2005', C: '2008', D: '2010' }, ans: 'B', exp: 'માહિતીનો અધિકાર અધિનિયમ (RTI Act) 12 ઓક્ટોબર 2005થી સમગ્ર ભારતમાં અમલમાં આવ્યો.' },
+      c7: { subject: 'ભારતનું બંધારણ', q: 'ભારતના રાષ્ટ્રપતિ બનવા માટે ઓછામાં ઓછી ઉંમર કેટલી હોવી જોઈએ?', options: { A: '25 વર્ષ', B: '30 વર્ષ', C: '35 વર્ષ', D: '40 વર્ષ' }, ans: 'C', exp: 'અનુચ્છેદ 58 મુજબ ભારતના રાષ્ટ્રપતિ પદ માટે ઉમેદવારની ઉંમર ઓછામાં ઓછી 35 વર્ષ પૂર્ણ હોવી જરૂરી છે.' },
+      c8: { subject: 'ભારતનું બંધારણ', q: 'ભારતીય બંધારણમાં ‘મૂળભૂત ફરજો’ કયા દેશના બંધારણમાંથી લેવામાં આવી છે?', options: { A: 'અમેરિકા', B: 'બ્રિટન', C: 'રશિયા (પૂર્વ સોવિયેત સંઘ)', D: 'આયર્લેન્ડ' }, ans: 'C', exp: '42મા બંધારણીય સુધારા (1976) દ્વારા સ્વર્ણસિંહ સમિતિની ભલામણથી પૂર્વ સોવિયેત સંઘ (રશિયા) ના બંધારણમાંથી મૂળભૂત ફરજો ઉમેરાઈ.' },
+      c9: { subject: 'ભારતનું બંધારણ', q: 'રાજ્યના રાજ્યપાલની નિમણૂક કોના દ્વારા કરવામાં આવે છે?', options: { A: 'વડાપ્રધાન', B: 'રાષ્ટ્રપતિ', C: 'મુખ્યમંત્રી', D: 'સુપ્રીમ કોર્ટના મુખ્ય ન્યાયાધીશ' }, ans: 'B', exp: 'અનુચ્છેદ 155 મુજબ રાજ્યપાલની નિમણૂક ભારતના રાષ્ટ્રપતિ દ્વારા કરવામાં આવે છે.' },
+      c10: { subject: 'ભારતનું બંધારણ', q: 'ભારતના બંધારણની 8મી અનુસૂચિમાં કુલ કેટલી માન્ય ભાષાઓનો સમાવેશ થાય છે?', options: { A: '14', B: '18', C: '22', D: '24' }, ans: 'C', exp: 'મૂળ બંધારણમાં 14 ભાષાઓ હતી; વિવિધ સુધારાઓ બાદ હાલ 8મી અનુસૂચિમાં કુલ 22 ભાષાઓ છે, જેમાં ગુજરાતીનો સમાવેશ થાય છે.' },
+      c11: { subject: 'ભારતનું બંધારણ', q: 'નાણાકીય ખરડો (Money Bill) સૌપ્રથમ સંસદના કયા ગૃહમાં રજૂ કરી શકાય છે?', options: { A: 'માત્ર લોકસભામાં', B: 'માત્ર રાજ્યસભામાં', C: 'બંનેમાંથી કોઈપણ ગૃહમાં', D: 'સંયુક્ત બેઠકમાં' }, ans: 'A', exp: 'અનુચ્છેદ 109 મુજબ નાણાકીય ખરડો રાષ્ટ્રપતિની પૂર્વ મંજૂરીથી માત્ર લોકસભામાં જ રજૂ કરી શકાય છે.' },
+      c12: { subject: 'ભારતનું બંધારણ', q: 'ભારતના એટર્ની જનરલ (Attorney General) ની જોગવાઈ કયા અનુચ્છેદમાં છે?', options: { A: 'અનુચ્છેદ 72', B: 'અનુચ્છેદ 76', C: 'અનુચ્છેદ 148', D: 'અનુચ્છેદ 165' }, ans: 'B', exp: 'અનુચ્છેદ 76 હેઠળ ભારતના એટર્ની જનરલની નિમણૂક થાય છે, જેઓ ભારત સરકારના સર્વોચ્ચ કાયદાકીય અધિકારી છે.' },
+
+      // Gujarat History & Culture (ગુજરાતનો ઇતિહાસ અને વારસો)
+      gh1: { subject: 'ગુજરાતનો ઇતિહાસ', q: 'ગુજરાત રાજ્યની સ્થાપના ક્યારે થઈ હતી?', options: { A: '15 ઓગસ્ટ 1947', B: '26 જાન્યુઆરી 1950', C: '1 મે 1960', D: '1 નવેમ્બર 1956' }, ans: 'C', exp: 'બૃહદ મુંબઈ રાજ્યમાંથી અલગ પડીને 1 મે 1960ના રોજ ગુજરાત રાજ્યની સ્થાપના થઈ.' },
+      gh2: { subject: 'ગુજરાતનો વારસો', q: 'પાટણની વિશ્વપ્રસિદ્ધ ‘રાણીની વાવ’ કોણે બંધાવી હતી?', options: { A: 'સિદ્ધરાજ જયસિંહ', B: 'રાણી ઉદયમતી', C: 'મીનળદેવી', D: 'ભીમદેવ બીજો' }, ans: 'B', exp: 'સોલંકી વંશના રાજા ભીમદેવ પ્રથમની સ્મૃતિમાં રાણી ઉદયમતીએ 11મી સદીમાં રાણીની વાવ બંધાવી હતી (UNESCO વર્લ્ડ હેરિટેજ).' },
+      gh3: { subject: 'ગુજરાતનો ઇતિહાસ', q: 'સિંધુ ખીણની સંસ્કૃતિનું કયું સ્થળ પ્રાચીન બંદર (ગોદી / Dockyard) માટે જાણીતું છે?', options: { A: 'ધોળાવીરા', B: 'લોથલ', C: 'રંગપુર', D: 'રોઝડી' }, ans: 'B', exp: 'અમદાવાદ જિલ્લાના ધોળકા તાલુકામાં આવેલું લોથલ ભોગાવો નદી કિનારે પ્રાચીન ગોદી (બંદર) માટે વિશ્વપ્રસિદ્ધ છે.' },
+      gh4: { subject: 'ગુજરાતનો ઇતિહાસ', q: 'મહાત્મા ગાંધીજીએ ‘દાંડી કૂચ’ ની શરૂઆત કઈ તારીખે કરી હતી?', options: { A: '12 માર્ચ 1930', B: '6 એપ્રિલ 1930', C: '26 જાન્યુઆરી 1930', D: '8 ઓગસ્ટ 1942' }, ans: 'A', exp: 'ગાંધીજીએ 12 માર્ચ 1930ના રોજ સાબરમતી આશ્રમથી 78 સાથીદારો સાથે દાંડી કૂચ શરૂ કરી અને 6 એપ્રિલે મીઠાનો કાયદો તોડ્યો.' },
+      gh5: { subject: 'ગુજરાતનો ઇતિહાસ', q: 'મૈત્રક વંશની રાજધાની કઈ હતી?', options: { A: 'અણહિલપુર પાટણ', B: 'વલભીપુર', C: 'ભરૂચ', D: 'જૂનાગઢ' }, ans: 'B', exp: 'સેનાપતિ ભટ્ટાર્કે સ્થાપેલા મૈત્રક વંશની રાજધાની ભાવનગર જિલ્લામાં આવેલું વલભીપુર હતી, જ્યાં પ્રાચીન વલભી વિદ્યાપીઠ હતી.' },
+      gh6: { subject: 'ગુજરાતનો વારસો', q: 'મોઢેરાનું પ્રસિદ્ધ સૂર્યમંદિર કઈ નદીના કિનારે આવેલું છે?', options: { A: 'સરસ્વતી', B: 'પુષ્પાવતી', C: 'રૂપેણ', D: 'સાબરમતી' }, ans: 'B', exp: 'મહેસાણા જિલ્લામાં આવેલું મોઢેરાનું સૂર્યમંદિર પુષ્પાવતી નદીના કિનારે સોલંકી રાજા ભીમદેવ પ્રથમના સમયમાં બંધાયું હતું.' },
+      gh7: { subject: 'ગુજરાતનો ઇતિહાસ', q: 'ગુજરાતના પ્રથમ મુખ્યમંત્રી કોણ હતા?', options: { A: 'બળવંતરાય મહેતા', B: 'ડૉ. જીવરાજ મહેતા', C: 'હિતેન્દ્ર દેસાઈ', D: 'ઇન્દુલાલ યાજ્ઞિક' }, ans: 'B', exp: '1 મે 1960ના રોજ ગુજરાત રાજ્યની સ્થાપના સમયે ડૉ. જીવરાજ મહેતા પ્રથમ મુખ્યમંત્રી બન્યા હતા.' },
+      gh8: { subject: 'ગુજરાતનો વારસો', q: 'ભવાઈના પિતા તરીકે કોને ઓળખવામાં આવે છે?', options: { A: 'અસાઈત ઠાકર', B: 'નરસિંહ મહેતા', C: 'પ્રેમાનંદ', D: 'દયારામ' }, ans: 'A', exp: '14મી સદીમાં સિદ્ધપુરના અસાઈત ઠાકરે ગુજરાતની લોકનાટ્ય કલા ભવાઈની શરૂઆત કરી અને અંદાજે 360 વેશ લખ્યા.' },
+      gh9: { subject: 'ગુજરાતનો વારસો', q: 'પ્રસિદ્ધ ‘તરણેતરનો મેળો’ ગુજરાતના કયા જિલ્લામાં ભરાય છે?', options: { A: 'રાજકોટ', B: 'સુરેન્દ્રનગર', C: 'જામનગર', D: 'ભાવનગર' }, ans: 'B', exp: 'સુરેન્દ્રનગર જિલ્લાના થાનગઢ તાલુકામાં ત્રિનેત્રેશ્વર મહાદેવના સાનિધ્યમાં ભાદરવા સુદ ચોથથી છઠ સુધી તરણેતરનો મેળો ભરાય છે.' },
+      gh10: { subject: 'ગુજરાતનો ઇતિહાસ', q: 'બારડોલી સત્યાગ્રહ (1928) નું નેતૃત્વ કોણે કર્યું હતું?', options: { A: 'મહાત્મા ગાંધી', B: 'સરદાર વલ્લભભાઈ પટેલ', C: 'રવિશંકર મહારાજ', D: 'મોરારજી દેસાઈ' }, ans: 'B', exp: '1928ના બારડોલી સત્યાગ્રહના સફળ નેતૃત્વ બાદ બારડોલીની મહિલાઓએ વલ્લભભાઈ પટેલને ‘સરદાર’નું બિરુદ આપ્યું હતું.' },
+      gh11: { subject: 'ગુજરાતનો ઇતિહાસ', q: 'કયા હડપ્પીય સ્થળને UNESCO વર્લ્ડ હેરિટેજ સાઇટ (2021) તરીકે જાહેર કરવામાં આવ્યું છે?', options: { A: 'લોથલ', B: 'ધોળાવીરા', C: 'સુત્રાપાડા', D: 'સુરકોટડા' }, ans: 'B', exp: 'કચ્છના ખદીરબેટમાં આવેલું ધોળાવીરા તેની અદભુત જળસંચય વ્યવસ્થા માટે 2021માં UNESCO વર્લ્ડ હેરિટેજ સાઇટ બન્યું.' },
+      gh12: { subject: 'ગુજરાતનો ઇતિહાસ', q: 'જૂનાગઢના ગિરનારની તળેટીમાં આવેલો શિલાલેખ કયા સમ્રાટનો છે?', options: { A: 'ચંદ્રગુપ્ત મૌર્ય', B: 'સમ્રાટ અશોક', C: 'કનિષ્ક', D: 'હર્ષવર્ધન' }, ans: 'B', exp: 'જૂનાગઢમાં સમ્રાટ અશોકના 14 ધર્મઆજ્ઞાઓ ધરાવતો બ્રાહ્મી લિપિનો શિલાલેખ આવેલો છે (સાથે રુદ્રદામા અને સ્કંદગુપ્તના લેખો પણ છે).' },
+      gh13: { subject: 'ગુજરાતનો વારસો', q: 'પાટણના ‘પટોળા’ બનાવવાની કલા કયા નામથી ઓળખાય છે?', options: { A: 'બાંધણી', B: 'ડબલ ઇક્ત (Double Ikat)', C: 'અજરખ', D: 'રોગાન આર્ટ' }, ans: 'B', exp: 'પાટણના પટોળામાં તાણા અને વાણા બંનેને વણાટ પહેલાં રંગવામાં આવે છે, જેને ડબલ ઇક્ત વણાટકલા કહે છે.' },
+      gh14: { subject: 'ગુજરાતનો ઇતિહાસ', q: 'ગુજરાત વિદ્યાપીઠની સ્થાપના અમદાવાદમાં કયા વર્ષે થઈ હતી?', options: { A: '1915', B: '1920', C: '1925', D: '1930' }, ans: 'B', exp: '18 ઓક્ટોબર 1920ના રોજ મહાત્મા ગાંધીજીએ અસહકાર આંદોલન દરમિયાન ગુજરાત વિદ્યાપીઠની સ્થાપના કરી હતી.' },
+
+      // Geography (ભૂગોળ)
+      gg1: { subject: 'ગુજરાતની ભૂગોળ', q: 'ગુજરાતનો દરિયાકિનારો અંદાજે કેટલા કિલોમીટર લાંબો છે?', options: { A: '1200 કિમી', B: '1600 કિમી', C: '2100 કિમી', D: '950 કિમી' }, ans: 'B', exp: 'ગુજરાત ભારતનો સૌથી લાંબો અંદાજે 1600 કિમીનો દરિયાકિનારો ધરાવે છે.' },
+      gg2: { subject: 'ગુજરાતની ભૂગોળ', q: 'ગુજરાતનું સૌથી ઊંચું શિખર ‘ગોરખનાથ’ કયા પર્વતમાં આવેલું છે?', options: { A: 'પાવાગઢ', B: 'ગિરનાર', C: 'ચોટીલા', D: 'બરડો' }, ans: 'B', exp: 'જૂનાગઢ જિલ્લાના ગિરનાર પર્વત પર આવેલું ગોરખનાથ શિખર (1117 મીટર) ગુજરાતનું સૌથી ઊંચું શિખર છે.' },
+      gg3: { subject: 'ગુજરાતની ભૂગોળ', q: 'કર્કવૃત્ત (Tropic of Cancer) ગુજરાતના કુલ કેટલા જિલ્લાઓમાંથી પસાર થાય છે?', options: { A: '4', B: '5', C: '6', D: '8' }, ans: 'C', exp: 'કર્કવૃત્ત ગુજરાતના 6 જિલ્લાઓ — કચ્છ, પાટણ, મહેસાણા, સાબરકાંઠા, ગાંધીનગર અને અરવલ્લીમાંથી પસાર થાય છે.' },
+      gg4: { subject: 'ગુજરાતની ભૂગોળ', q: 'નર્મદા નદીનું ઉદ્ગમ સ્થાન કયું છે?', options: { A: 'અમરકંટક', B: 'ત્ર્યંબકેશ્વર', C: 'મહાબળેશ્વર', D: 'બેતુલ' }, ans: 'A', exp: 'નર્મદા નદી મધ્યપ્રદેશના મૈકલ પર્વતમાળામાં આવેલા અમરકંટકમાંથી નીકળે છે અને ગુજરાતમાં ખંભાતના અખાતને મળે છે.' },
+      gg5: { subject: 'ગુજરાતની ભૂગોળ', q: 'વિસ્તારની દ્રષ્ટિએ ગુજરાતનો સૌથી મોટો જિલ્લો કયો છે?', options: { A: 'બનાસકાંઠા', B: 'કચ્છ', C: 'અમદાવાદ', D: 'જામનગર' }, ans: 'B', exp: 'કચ્છ (45,674 ચો.કિમી) વિસ્તારની દ્રષ્ટિએ ગુજરાતનો જ નહીં પરંતુ ભારતના સૌથી મોટા જિલ્લાઓમાંનો એક છે.' },
+      gg6: { subject: 'ગુજરાતની ભૂગોળ', q: 'ઉકાઈ બંધ (વલ્લભ સાગર) કઈ નદી પર બાંધવામાં આવ્યો છે?', options: { A: 'નર્મદા', B: 'તાપી', C: 'મહી', D: 'સાબરમતી' }, ans: 'B', exp: 'તાપી જિલ્લામાં તાપી નદી પર ઉકાઈ બંધ બાંધવામાં આવ્યો છે, જે સિંચાઈ અને જળવિદ્યુત માટે મહત્વપૂર્ણ છે.' },
+      gg7: { subject: 'ભારતની ભૂગોળ', q: 'ભારતની કઈ નદી કર્કવૃત્તને બે વખત ઓળંગે છે?', options: { A: 'નર્મદા', B: 'મહી', C: 'તાપી', D: 'ચંબલ' }, ans: 'B', exp: 'મહી નદી મધ્યપ્રદેશથી નીકળી રાજસ્થાનમાં ઉત્તર તરફ જઈને ફરી દક્ષિણ તરફ ગુજરાતમાં વહેતા કર્કવૃત્તને બે વખત ઓળંગે છે.' },
+      gg8: { subject: 'ગુજરાતની ભૂગોળ', q: 'ગુજરાતમાં ‘લીગ્નાઈટ’ કોલસાનો સૌથી મોટો જથ્થો કયા જિલ્લામાંથી મળે છે?', options: { A: 'કચ્છ', B: 'દાહોદ', C: 'ડાંગ', D: 'મહેસાણા' }, ans: 'A', exp: 'કચ્છ જિલ્લાના પાનન્ધ્રો વિસ્તારમાં ગુજરાતનો સૌથી મોટો લીગ્નાઈટ કોલસાનો ભંડાર આવેલો છે.' },
+      gg9: { subject: 'ગુજરાતની ભૂગોળ', q: 'ગુજરાતમાં સૌથી વધુ વરસાદ કયા જિલ્લામાં પડે છે?', options: { A: 'વલસાડ', B: 'કચ્છ', C: 'પાટણ', D: 'બનાસકાંઠા' }, ans: 'A', exp: 'દક્ષિણ ગુજરાતના વલસાડ જિલ્લાના કપરાડા અને ધરમપુર વિસ્તારમાં ગુજરાતમાં સૌથી વધુ વરસાદ પડે છે.' },
+      gg10: { subject: 'ગુજરાતની ભૂગોળ', q: 'નળ સરોવર પક્ષી અભયારણ્ય કયા જિલ્લાઓની સરહદે આવેલું છે?', options: { A: 'અમદાવાદ અને સુરેન્દ્રનગર', B: 'જામનગર અને દેવભૂમિ દ્વારકા', C: 'જૂનાગઢ અને ગીર સોમનાથ', D: 'વડોદરા અને પંચમહાલ' }, ans: 'A', exp: 'નળ સરોવર અમદાવાદ અને સુરેન્દ્રનગર જિલ્લાની સરહદે આવેલું ગુજરાતનું પ્રસિદ્ધ રામસર વેટલેન્ડ છે.' },
+
+      // Maths & Reasoning (ગણિત અને રીઝનીંગ)
+      mr1: { subject: 'ગણિત', q: 'જો 15 પેનની કિંમત ₹180 હોય, તો 25 પેનની કિંમત કેટલી થાય?', options: { A: '₹250', B: '₹280', C: '₹300', D: '₹325' }, ans: 'C', exp: '1 પેનની કિંમત = 180 ÷ 15 = ₹12. તેથી 25 પેનની કિંમત = 25 × 12 = ₹300.' },
+      mr2: { subject: 'રીઝનીંગ', q: 'શ્રેણી પૂર્ણ કરો: 3, 7, 15, 31, 63, ?', options: { A: '95', B: '125', C: '127', D: '129' }, ans: 'C', exp: 'દરેક સંખ્યાને 2 વડે ગુણી 1 ઉમેરતા આગળની સંખ્યા મળે છે: 63 × 2 + 1 = 127.' },
+      mr3: { subject: 'ગણિત', q: 'એક વસ્તુ ₹400માં ખરીદીને ₹460માં વેચવામાં આવે, તો કેટલા ટકા નફો થાય?', options: { A: '12%', B: '15%', C: '18%', D: '20%' }, ans: 'B', exp: 'નફો = 460 - 400 = ₹60. નફાની ટકાવારી = (60 / 400) × 100 = 15%.' },
+      mr4: { subject: 'રીઝનીંગ', q: 'જો સાંકેતિક ભાષામાં CAT = 24 અને DOG = 26 હોય, તો BAT = ?', options: { A: '21', B: '22', C: '23', D: '25' }, ans: 'C', exp: 'મૂળાક્ષરોના ક્રમનો સરવાળો: B(2) + A(1) + T(20) = 23.' },
+      mr5: { subject: 'ગણિત', q: '₹5,000નું વાર્ષિક 8% સાદા વ્યાજ દરે 3 વર્ષનું વ્યાજ કેટલું થાય?', options: { A: '₹1,000', B: '₹1,200', C: '₹1,400', D: '₹1,500' }, ans: 'B', exp: 'સાદું વ્યાજ I = (P × R × N) / 100 = (5000 × 8 × 3) / 100 = ₹1,200.' },
+      mr6: { subject: 'રીઝનીંગ', q: 'ઘડિયાળમાં 3:00 વાગ્યે મિનિટ કાંટા અને કલાક કાંટા વચ્ચે કેટલા અંશનો ખૂણો બને?', options: { A: '60°', B: '75°', C: '90°', D: '120°' }, ans: 'C', exp: 'દર કલાકે 30° નો ખૂણો બને છે. 3:00 વાગ્યે 3 × 30° = 90° નો કાટખૂણો બને.' },
+      mr7: { subject: 'ગણિત', q: 'એક ટ્રેન 72 કિમી/કલાકની ઝડપે ચાલે છે, તો તેની ઝડપ મીટર/સેકન્ડમાં કેટલી થાય?', options: { A: '15 મી/સે', B: '20 મી/સે', C: '25 મી/સે', D: '30 મી/સે' }, ans: 'B', exp: 'કિમી/કલાકને મી/સેમાં ફેરવવા 5/18 વડે ગુણવું: 72 × (5/18) = 20 મીટર/સેકન્ડ.' },
+      mr8: { subject: 'રીઝનીંગ', q: 'અલગ પડતો વિકલ્પ શોધો: 16, 25, 36, 48, 64', options: { A: '25', B: '36', C: '48', D: '64' }, ans: 'C', exp: '16 (4²), 25 (5²), 36 (6²), 64 (8²) પૂર્ણવર્ગ સંખ્યાઓ છે, જ્યારે 48 પૂર્ણવર્ગ નથી.' },
+      mr9: { subject: 'ગણિત', q: 'બે સંખ્યાઓનો ગુણોત્તર 3:5 છે અને તેમનો સરવાળો 64 છે, તો મોટી સંખ્યા કઈ?', options: { A: '24', B: '32', C: '40', D: '48' }, ans: 'C', exp: '3x + 5x = 64 → 8x = 64 → x = 8. તેથી મોટી સંખ્યા = 5 × 8 = 40.' },
+      mr10: { subject: 'રીઝનીંગ', q: 'રામ ઉત્તર દિશામાં 5 કિમી ચાલીને જમણી બાજુ વળી 5 કિમી ચાલે છે. હવે તે કઈ દિશા તરફ મોં રાખીને ઊભો છે?', options: { A: 'ઉત્તર', B: 'પૂર્વ', C: 'પશ્ચિમ', D: 'દક્ષિણ' }, ans: 'B', exp: 'ઉત્તર દિશામાંથી જમણી બાજુ 90° વળવાથી પૂર્વ દિશા મળે.' },
+      mr11: { subject: 'ગણિત', q: '12, 18 અને 24 નો લ.સા.અ. (LCM) કેટલો થાય?', options: { A: '36', B: '48', C: '72', D: '96' }, ans: 'C', exp: '12, 18 અને 24 ત્રણેય વડે નિઃશેષ ભાગી શકાય તેવી નાનામાં નાની સંખ્યા 72 છે.' },
+      mr12: { subject: 'ગણિત', q: '5 સંખ્યાઓની સરેરાશ 20 છે. જો તેમાં એક સંખ્યા 32 ઉમેરવામાં આવે, તો નવી સરેરાશ કેટલી થાય?', options: { A: '21', B: '22', C: '23', D: '24' }, ans: 'B', exp: '5 સંખ્યાનો સરવાળો = 5 × 20 = 100. નવો સરવાળો = 100 + 32 = 132. નવી સરેરાશ = 132 ÷ 6 = 22.' },
+      mr13: { subject: 'ગણિત', q: 'જો A કોઈ કામ 10 દિવસમાં અને B તે જ કામ 15 દિવસમાં પૂરું કરે, તો બંને સાથે મળીને કેટલા દિવસમાં પૂરું કરશે?', options: { A: '5 દિવસ', B: '6 દિવસ', C: '8 દિવસ', D: '12 દિવસ' }, ans: 'B', exp: 'સાથેનો સમય = (10 × 15) / (10 + 15) = 150 / 25 = 6 દિવસ.' },
+      mr14: { subject: 'રીઝનીંગ', q: 'જો આજે સોમવાર હોય, તો 15 દિવસ પછી કયો વાર આવશે?', options: { A: 'સોમવાર', B: 'મંગળવાર', C: 'બુધવાર', D: 'ગુરુવાર' }, ans: 'B', exp: '15 ÷ 7 કરતા શેષ 1 વધે. સોમવાર + 1 દિવસ = મંગળવાર.' },
+
+      // Gujarati Grammar & Literature (ગુજરાતી વ્યાકરણ અને સાહિત્ય)
+      gu1: { subject: 'ગુજરાતી વ્યાકરણ', q: '‘નવરાત્રી’ શબ્દનો સમાસ ઓળખાવો.', options: { A: 'દ્વંદ્વ સમાસ', B: 'દ્વિગુ સમાસ', C: 'બહુવ્રીહિ સમાસ', D: 'તત્પુરુષ સમાસ' }, ans: 'B', exp: 'જ્યારે પૂર્વપદ સંખ્યાવાચક (નવ) હોય અને સમૂહનો અર્થ આપે (નવ રાત્રીઓનો સમૂહ), ત્યારે દ્વિગુ સમાસ થાય.' },
+      gu2: { subject: 'ગુજરાતી વ્યાકરણ', q: '‘સૂર્યોદય’ શબ્દની સાચી સંધિ છૂટી પાડો.', options: { A: 'સૂર્ય + દય', B: 'સૂર્ય + ઉદય', C: 'સૂર્યો + ઉદય', D: 'સૂર + ઉદય' }, ans: 'B', exp: 'અ/આ + ઉ = ઓ (ગુણ સંધિ): સૂર્ય + ઉદય = સૂર્યોદય.' },
+      gu3: { subject: 'ગુજરાતી સાહિત્ય', q: '‘સરસ્વતીચંદ્ર’ મહાનવલકથાના લેખક કોણ છે?', options: { A: 'કનૈયાલાલ મુનશી', B: 'ગોવર્ધનરામ ત્રિપાઠી', C: 'પન્નાલાલ પટેલ', D: 'ઝવેરચંદ મેઘાણી' }, ans: 'B', exp: 'ગુજરાતી સાહિત્યની પ્રસિદ્ધ 4 ભાગની મહાનવલકથા ‘સરસ્વતીચંદ્ર’ ગોવર્ધનરામ માધવરામ ત્રિપાઠીએ લખી છે.' },
+      gu4: { subject: 'ગુજરાતી વ્યાકરણ', q: '‘દમયંતીનું મુખ ચંદ્ર જેવું સુંદર છે.’ — અલંકાર ઓળખાવો.', options: { A: 'રૂપક', B: 'ઉપમા', C: 'ઉત્પ્રેક્ષા', D: 'વ્યતિરેક' }, ans: 'B', exp: 'ઉપમેય (મુખ) ની ઉપમાન (ચંદ્ર) સાથે ‘જેવું’ વાચક શબ્દ દ્વારા સરખામણી હોવાથી ઉપમા અલંકાર છે.' },
+      gu5: { subject: 'ગુજરાતી વ્યાકરણ', q: 'નીચેનામાંથી સાચી જોડણી ધરાવતો શબ્દ કયો છે?', options: { A: 'પરીક્ષા', B: 'પરિક્ષા', C: 'પરીક્ષ', D: 'પરીક્ષાા' }, ans: 'A', exp: '‘પરીક્ષા’ (દીર્ઘ ઈ) એ ગુજરાતી સાર્થ જોડણીકોશ મુજબ સાચી જોડણી છે.' },
+      gu6: { subject: 'ગુજરાતી વ્યાકરણ', q: '‘આંખ આડા કાન કરવા’ — રૂઢિપ્રયોગનો સાચો અર્થ જણાવો.', options: { A: 'ધ્યાનથી સાંભળવું', B: 'જાણીજોઈને દુર્લક્ષ સેવવું', C: 'ગુસ્સે થવું', D: 'ડરી જવું' }, ans: 'B', exp: 'આંખ આડા કાન કરવા એટલે કોઈ વાત જાણતા હોવા છતાં અવગણના (દુર્લક્ષ) કરવી.' },
+      gu7: { subject: 'ગુજરાતી સાહિત્ય', q: 'ગાંધીજીએ કયા સાહિત્યકારને ‘રાષ્ટ્રીય શાયર’ નું બિરુદ આપ્યું હતું?', options: { A: 'ઉમાશંકર જોશી', B: 'ઝવેરચંદ મેઘાણી', C: 'કલાપી', D: 'નર્મદ' }, ans: 'B', exp: 'લોકસાહિત્યના સંશોધક અને દેશભક્તિના કવિ ઝવેરચંદ મેઘાણીને ગાંધીજીએ ‘રાષ્ટ્રીય શાયર’ કહ્યા હતા.' },
+      gu8: { subject: 'ગુજરાતી વ્યાકરણ', q: '‘માતા-પિતા’ શબ્દમાં કયો સમાસ છે?', options: { A: 'દ્વંદ્વ સમાસ', B: 'કર્મધારય સમાસ', C: 'અવ્યયીભાવ સમાસ', D: 'મધ્યમપદલોપી' }, ans: 'A', exp: '‘માતા અને પિતા’ — બંને પદ સમાન મહત્વના હોવાથી ઇતરેતર દ્વંદ્વ સમાસ છે.' },
+      gu9: { subject: 'ગુજરાતી વ્યાકરણ', q: '‘જેનું કોઈ શત્રુ ન હોય તે’ — શબ્દસમૂહ માટે એક શબ્દ આપો.', options: { A: 'અજાતશત્રુ', B: 'અજિતેન્દ્રિય', C: 'નિર્ભય', D: 'અમર' }, ans: 'A', exp: 'જેનો કોઈ શત્રુ જન્મ્યો ન હોય તેને ‘અજાતશત્રુ’ કહેવાય છે.' },
+      gu10: { subject: 'ગુજરાતી સાહિત્ય', q: '‘માનવીની ભવાઈ’ નવલકથા માટે જ્ઞાનપીઠ પુરસ્કાર કોને મળ્યો હતો?', options: { A: 'ઉમાશંકર જોશી', B: 'પન્નાલાલ પટેલ', C: 'રાજેન્દ્ર શાહ', D: 'રઘુવીર ચૌધરી' }, ans: 'B', exp: '1985માં પન્નાલાલ પટેલને તેમની અમર કૃતિ ‘માનવીની ભવાઈ’ માટે જ્ઞાનપીઠ પુરસ્કાર એનાયત થયો હતો.' },
+      gu11: { subject: 'ગુજરાતી વ્યાકરણ', q: '‘અનુકૂળ’ શબ્દનો વિરોધી શબ્દ જણાવો.', options: { A: 'સાનુકૂળ', B: 'પ્રતિકૂળ', C: 'સુગમ', D: 'વિનમ્ર' }, ans: 'B', exp: '‘અનુકૂળ’ નો સાચો વિરોધી શબ્દ ‘પ્રતિકૂળ’ થાય.' },
+      gu12: { subject: 'ગુજરાતી વ્યાકરણ', q: '‘શિખરિણી’ છંદમાં કુલ કેટલા અક્ષરો હોય છે?', options: { A: '14', B: '15', C: '17', D: '19' }, ans: 'C', exp: 'શિખરિણી, મંદાક્રાંતા, પૃથ્વી અને હરિણી — આ ચારેય અક્ષરમેળ છંદમાં 17 અક્ષરો હોય છે.' },
+      gu13: { subject: 'ગુજરાતી વ્યાકરણ', q: '‘ઘોડાગાડી’ કયા સમાસનું ઉદાહરણ છે?', options: { A: 'મધ્યમપદલોપી', B: 'દ્વિગુ', C: 'બહુવ્રીહિ', D: 'અવ્યયીભાવ' }, ans: 'A', exp: '‘ઘોડા વડે ચાલતી ગાડી’ — વચ્ચેના પદનો લોપ થયો હોવાથી મધ્યમપદલોપી સમાસ છે.' },
+      gu14: { subject: 'ગુજરાતી સાહિત્ય', q: 'ગુજરાતી ભાષાના આદ્યકવિ કોણ ગણાય છે?', options: { A: 'મીરાંબાઈ', B: 'નરસિંહ મહેતા', C: 'અખો', D: 'દલપતરામ' }, ans: 'B', exp: '15મી સદીના ભક્તકવિ નરસિંહ મહેતા ગુજરાતી ભાષાના આદ્યકવિ તરીકે ઓળખાય છે.' },
+
+      // English Grammar
+      en1: { subject: 'English Grammar', q: 'Choose the correct article: He is ___ honest officer.', options: { A: 'a', B: 'an', C: 'the', D: 'no article' }, ans: 'B', exp: '‘Honest’ માં ‘h’ મૂક (silent) હોવાથી સ્વર ઉચ્ચાર (‘ઓ’) થાય છે, તેથી ‘an’ વપરાય.' },
+      en2: { subject: 'English Grammar', q: 'Choose the correct passive voice: "She writes a letter."', options: { A: 'A letter was written by her.', B: 'A letter is written by her.', C: 'A letter is being written by her.', D: 'A letter has written by her.' }, ans: 'B', exp: 'Simple Present Tense (writes) નું Passive Voice: is/am/are + V3 → "A letter is written by her."' },
+      en3: { subject: 'English Grammar', q: 'Fill in the blank: The train had left before we ___ the station.', options: { A: 'reach', B: 'reached', C: 'have reached', D: 'will reach' }, ans: 'B', exp: 'Past Perfect (had left) સાથે ‘before’ પછી Simple Past (reached) વપરાય.' },
+      en4: { subject: 'English Grammar', q: 'Find the synonym of "ABUNDANT":', options: { A: 'Scarce', B: 'Plentiful', C: 'Empty', D: 'Weak' }, ans: 'B', exp: 'Abundant એટલે પુષ્કળ, જેનો સમાનાર્થી શબ્દ Plentiful થાય.' },
+      en5: { subject: 'English Grammar', q: 'Choose the correct preposition: She is good ___ Mathematics.', options: { A: 'in', B: 'on', C: 'at', D: 'with' }, ans: 'C', exp: 'કોઈ વિષય કે કૌશલ્યમાં નિપુણતા દર્શાવવા માટે ‘good at’ વપરાય છે.' },
+      en6: { subject: 'English Grammar', q: 'Select the correct spelling:', options: { A: 'Goverment', B: 'Government', C: 'Govermant', D: 'Governmant' }, ans: 'B', exp: 'સાચી સ્પેલિંગ ‘Government’ (G-o-v-e-r-n-m-e-n-t) છે.' },
+      en7: { subject: 'English Grammar', q: 'Choose the antonym of "ANCIENT":', options: { A: 'Old', B: 'Modern', C: 'Historic', D: 'Past' }, ans: 'B', exp: 'Ancient (પ્રાચીન) નો વિરોધી શબ્દ Modern (આધુનિક) થાય.' },
+      en8: { subject: 'English Grammar', q: 'Neither Ravi nor his friends ___ present yesterday.', options: { A: 'was', B: 'were', C: 'is', D: 'has' }, ans: 'B', exp: 'Neither...nor માં ક્રિયાપદ નજીકના કર્તા (his friends — બહુવચન) મુજબ ભૂતકાળમાં ‘were’ આવે.' },
+      en9: { subject: 'English Grammar', q: 'One-word substitution: "A person who knows many languages"', options: { A: 'Polyglot', B: 'Optimist', C: 'Biographer', D: 'Volunteer' }, ans: 'A', exp: 'ઘણી ભાષાઓ જાણનાર વ્યક્તિને ‘Polyglot’ (બહુભાષી) કહેવાય.' },
+      en10: { subject: 'English Grammar', q: 'Choose the correct question tag: "Let us go for a walk, ___?"', options: { A: 'will we', B: 'shall we', C: 'don’t we', D: 'aren’t we' }, ans: 'B', exp: '‘Let us’ (Let’s) થી શરૂ થતા વાક્યનો Question Tag હંમેશા ‘shall we?’ થાય.' },
+
+      // Science, Computer & GK (વિજ્ઞાન, કોમ્પ્યુટર અને GK)
+      sg1: { subject: 'સામાન્ય વિજ્ઞાન', q: 'માનવ શરીરમાં લોહીને શુદ્ધ કરવાનું મુખ્ય કાર્ય કયું અંગ કરે છે?', options: { A: 'હૃદય', B: 'કિડની (મૂત્રપિંડ)', C: 'જઠર', D: 'ફેફસાં' }, ans: 'B', exp: 'કિડની (મૂત્રપિંડ) લોહીમાંથી નકામા પદાર્થો ગાળીને લોહી શુદ્ધ કરવાનું કાર્ય કરે છે.' },
+      sg2: { subject: 'સામાન્ય વિજ્ઞાન', q: 'સૂર્યપ્રકાશમાંથી માનવ શરીરને કયું વિટામિન મળે છે?', options: { A: 'વિટામિન A', B: 'વિટામિન B', C: 'વિટામિન C', D: 'વિટામિન D' }, ans: 'D', exp: 'સવારના કુમળા સૂર્યપ્રકાશમાં ત્વચા દ્વારા વિટામિન D નું સંશ્લેષણ થાય છે, જે હાડકાં માટે જરૂરી છે.' },
+      sg3: { subject: 'કોમ્પ્યુટર', q: 'કોમ્પ્યુટરમાં ‘CPU’ નું પૂરું નામ શું છે?', options: { A: 'Central Program Unit', B: 'Central Processing Unit', C: 'Control Power Unit', D: 'Computer Personal Unit' }, ans: 'B', exp: 'CPU એટલે Central Processing Unit, જેને કોમ્પ્યુટરનું મગજ કહેવામાં આવે છે.' },
+      sg4: { subject: 'સામાન્ય જ્ઞાન', q: 'ભારતનું રાષ્ટ્રીય જળચર પ્રાણી કયું છે?', options: { A: 'મગર', B: 'ગંગા ડોલ્ફિન', C: 'કાચબો', D: 'વ્હેલ' }, ans: 'B', exp: '2009માં ભારત સરકારે ગંગા નદીની ડોલ્ફિન (River Dolphin) ને રાષ્ટ્રીય જળચર પ્રાણી જાહેર કર્યું.' },
+      sg5: { subject: 'સામાન્ય વિજ્ઞાન', q: 'વાતાવરણમાં સૌથી વધુ પ્રમાણમાં કયો વાયુ રહેલો છે?', options: { A: 'ઓક્સિજન', B: 'કાર્બન ડાયોક્સાઈડ', C: 'નાઈટ્રોજન', D: 'આર્ગોન' }, ans: 'C', exp: 'પૃથ્વીના વાતાવરણમાં અંદાજે 78% નાઈટ્રોજન અને 21% ઓક્સિજન રહેલો છે.' },
+      sg6: { subject: 'સામાન્ય વિજ્ઞાન', q: 'વિદ્યુત પ્રવાહ માપવા માટે કયું સાધન વપરાય છે?', options: { A: 'વોલ્ટમીટર', B: 'એમીટર', C: 'બેરોમીટર', D: 'થર્મોમીટર' }, ans: 'B', exp: 'વિદ્યુત પ્રવાહ (એમ્પિયર) માપવા માટે એમીટર અને વિદ્યુતસ્થિતિમાનનો તફાવત માપવા વોલ્ટમીટર વપરાય છે.' },
+      sg7: { subject: 'કોમ્પ્યુટર', q: 'MS Word માં કોઈ ટેક્સ્ટને ‘Copy’ કરવા માટેની શોર્ટકટ કી કઈ છે?', options: { A: 'Ctrl + X', B: 'Ctrl + C', C: 'Ctrl + V', D: 'Ctrl + Z' }, ans: 'B', exp: 'Ctrl + C (Copy), Ctrl + X (Cut), Ctrl + V (Paste) અને Ctrl + Z (Undo) માટે વપરાય છે.' },
+      sg8: { subject: 'સામાન્ય જ્ઞાન', q: 'ISRO (ભારતીય અવકાશ સંશોધન સંસ્થા) નું મુખ્ય મથક ક્યાં આવેલું છે?', options: { A: 'અમદાવાદ', B: 'બેંગલુરુ', C: 'મુંબઈ', D: 'હૈદરાબાદ' }, ans: 'B', exp: 'ISRO ની સ્થાપના 15 ઓગસ્ટ 1969ના રોજ થઈ હતી અને તેનું મુખ્ય મથક બેંગલુરુ (કર્ણાટક) માં છે.' },
+      sg9: { subject: 'અર્થશાસ્ત્ર અને GK', q: 'ભારતીય રિઝર્વ બેંક (RBI) ની સ્થાપના કયા વર્ષમાં થઈ હતી?', options: { A: '1935', B: '1947', C: '1949', D: '1955' }, ans: 'A', exp: 'RBI ની સ્થાપના 1 એપ્રિલ 1935ના રોજ થઈ હતી અને 1949માં તેનું રાષ્ટ્રીયકરણ થયું.' },
+      sg10: { subject: 'વિજ્ઞાન અને ટેકનોલોજી', q: 'ભારતનું ‘સ્પેસ એપ્લિકેશન સેન્ટર’ (SAC) ગુજરાતના કયા શહેરમાં આવેલું છે?', options: { A: 'વડોદરા', B: 'અમદાવાદ', C: 'રાજકોટ', D: 'સુરત' }, ans: 'B', exp: 'ISRO નું પ્રસિદ્ધ સ્પેસ એપ્લિકેશન સેન્ટર (SAC) અમદાવાદમાં આવેલું છે.' },
+      sg11: { subject: 'કોમ્પ્યુટર', q: 'ઇન્ટરનેટમાં ‘HTTP’ નું પૂરું નામ શું છે?', options: { A: 'Hyper Text Transfer Protocol', B: 'High Tech Text Process', C: 'Hyper Tool Transfer Path', D: 'Host Text Transport Program' }, ans: 'A', exp: 'HTTP એટલે Hyper Text Transfer Protocol, જેના દ્વારા વેબ બ્રાઉઝર અને સર્વર વચ્ચે ડેટાની આપ-લે થાય છે.' },
+      sg12: { subject: 'સામાન્ય જ્ઞાન', q: 'ભારતમાં ‘નીતિ આયોગ’ (NITI Aayog) ના અધ્યક્ષ કોણ હોય છે?', options: { A: 'રાષ્ટ્રપતિ', B: 'વડાપ્રધાન', C: 'નાણામંત્રી', D: 'RBI ગવર્નર' }, ans: 'B', exp: '1 જાન્યુઆરી 2015ના રોજ સ્થપાયેલા નીતિ આયોગના હોદ્દાની રૂએ અધ્યક્ષ ભારતના વડાપ્રધાન હોય છે.' },
+
+      // Forest & Environment (વનરક્ષક — પર્યાવરણ અને વન્યજીવ)
+      fe1: { subject: 'પર્યાવરણ અને વન્યજીવ', q: 'એશિયાઈ સિંહોનું એકમાત્ર કુદરતી નિવાસસ્થાન કયું રાષ્ટ્રીય ઉદ્યાન છે?', options: { A: 'વેળાવદર રાષ્ટ્રીય ઉદ્યાન', B: 'ગીર રાષ્ટ્રીય ઉદ્યાન', C: 'વાંસદા રાષ્ટ્રીય ઉદ્યાન', D: 'મરીન નેશનલ પાર્ક' }, ans: 'B', exp: 'જૂનાગઢ, ગીર સોમનાથ અને અમરેલી જિલ્લામાં ફેલાયેલું ગીર રાષ્ટ્રીય ઉદ્યાન એશિયાઈ સિંહોનું એકમાત્ર નિવાસસ્થાન છે.' },
+      fe2: { subject: 'પર્યાવરણ અને વન્યજીવ', q: '‘વિશ્વ પર્યાવરણ દિવસ’ દર વર્ષે કઈ તારીખે ઉજવાય છે?', options: { A: '22 માર્ચ', B: '22 એપ્રિલ', C: '5 જૂન', D: '16 સપ્ટેમ્બર' }, ans: 'C', exp: 'સંયુક્ત રાષ્ટ્ર દ્વારા દર વર્ષે 5 જૂનના રોજ વિશ્વ પર્યાવરણ દિવસ ઉજવવામાં આવે છે.' },
+      fe3: { subject: 'પર્યાવરણ અને વન્યજીવ', q: 'ગુજરાતનું ‘કાળિયાર રાષ્ટ્રીય ઉદ્યાન’ (વેળાવદર) કયા જિલ્લામાં આવેલું છે?', options: { A: 'ભાવનગર', B: 'કચ્છ', C: 'જામનગર', D: 'નવસારી' }, ans: 'A', exp: 'વેળાવદર કાળિયાર રાષ્ટ્રીય ઉદ્યાન ભાવનગર જિલ્લાના ભાલ વિસ્તારમાં આવેલું છે.' },
+      fe4: { subject: 'પર્યાવરણ અને વન્યજીવ', q: 'ઓઝોન સ્તર વાતાવરણના કયા આવરણમાં આવેલું છે?', options: { A: 'ક્ષોભ આવરણ (Troposphere)', B: 'સમતાપ આવરણ (Stratosphere)', C: 'મધ્યાવરણ (Mesosphere)', D: 'બાહ્યાવરણ' }, ans: 'B', exp: 'ઓઝોન સ્તર સમતાપ આવરણ (Stratosphere) માં આવેલું છે અને સૂર્યના હાનિકારક UV કિરણોથી રક્ષણ આપે છે.' },
+      fe5: { subject: 'વનસંરક્ષણ', q: 'ભારતમાં ‘વન્યજીવ સંરક્ષણ અધિનિયમ’ (Wildlife Protection Act) કયા વર્ષે ઘડાયો?', options: { A: '1952', B: '1972', C: '1980', D: '1986' }, ans: 'B', exp: 'વન્યજીવોના શિકાર પર પ્રતિબંધ અને સંરક્ષણ માટે 1972માં વન્યજીવ સંરક્ષણ અધિનિયમ અમલમાં આવ્યો.' },
+      fe6: { subject: 'પર્યાવરણ અને વન્યજીવ', q: 'ગુજરાતનું રાજ્ય પક્ષી કયું છે?', options: { A: 'મોર', B: 'સુરખાબ (Flamingo)', C: 'ઘોરાડ', D: 'સારસ' }, ans: 'B', exp: 'ગુજરાતનું રાજ્ય પક્ષી સુરખાબ (Greater Flamingo) અને રાજ્ય પ્રાણી એશિયાઈ સિંહ છે.' },
+      fe7: { subject: 'પર્યાવરણ અને વન્યજીવ', q: 'કચ્છના નાના રણમાં કયું વિશિષ્ટ પ્રાણી જોવા મળે છે?', options: { A: 'ઘુડખર (જંગલી ગધેડું)', B: 'હિમ દીપડો', C: 'એકશિંગી ગેંડો', D: 'નીલગિરિ તાહર' }, ans: 'A', exp: 'કચ્છનું નાનું રણ ઘુડખર (Indian Wild Ass) અભયારણ્ય માટે વિશ્વભરમાં જાણીતું છે.' },
+      fe8: { subject: 'પર્યાવરણ અને વન્યજીવ', q: 'ભારતનું પ્રથમ દરિયાઈ રાષ્ટ્રીય ઉદ્યાન (Marine National Park) ક્યાં આવેલું છે?', options: { A: 'જામનગર / દેવભૂમિ દ્વારકા', B: 'સુરત', C: 'વલસાડ', D: 'પોરબંદર' }, ans: 'A', exp: 'કચ્છના અખાતમાં જામનગર અને દેવભૂમિ દ્વારકા કિનારે ભારતનું પ્રથમ મરીન નેશનલ પાર્ક (1982) સ્થપાયું હતું.' },
+      fe9: { subject: 'વનસંરક્ષણ', q: '‘ચિપકો આંદોલન’ મુખ્યત્વે શેની સાથે સંકળાયેલું હતું?', options: { A: 'જળસંચય', B: 'વૃક્ષો અને જંગલોનું રક્ષણ', C: 'નદી સ્વચ્છતા', D: 'મૃદા સંરક્ષણ' }, ans: 'B', exp: '1970ના દાયકામાં ઉત્તરાખંડમાં વૃક્ષો કાપતા અટકાવવા સુંદરલાલ બહુગુણા અને ગૌરા દેવીની આગેવાનીમાં ચિપકો આંદોલન થયું.' },
+      fe10: { subject: 'પર્યાવરણ અને વન્યજીવ', q: 'છોડ પ્રકાશસંશ્લેષણ (Photosynthesis) દરમિયાન કયો વાયુ મુક્ત કરે છે?', options: { A: 'કાર્બન ડાયોક્સાઈડ', B: 'ઓક્સિજન', C: 'મિથેન', D: 'નાઈટ્રોજન' }, ans: 'B', exp: 'લીલી વનસ્પતિ સૂર્યપ્રકાશમાં CO₂ અને પાણીનો ઉપયોગ કરીને ખોરાક બનાવે છે અને ઓક્સિજન મુક્ત કરે છે.' },
+      fe11: { subject: 'પર્યાવરણ અને વન્યજીવ', q: 'ગુજરાતમાં કયા જિલ્લામાં જંગલ વિસ્તારની ટકાવારી સૌથી વધુ છે?', options: { A: 'ડાંગ', B: 'આણંદ', C: 'મહેસાણા', D: 'ગાંધીનગર' }, ans: 'A', exp: 'દક્ષિણ ગુજરાતનો ડાંગ જિલ્લો તેના કુલ ભૌગોલિક વિસ્તારની દ્રષ્ટિએ સૌથી વધુ જંગલ ટકાવારી ધરાવે છે.' },
+      fe12: { subject: 'પર્યાવરણ અને વન્યજીવ', q: 'મેન્ગ્રોવ (ચેર) ના જંગલો ગુજરાતમાં મુખ્યત્વે કયા વિસ્તારમાં વધુ જોવા મળે છે?', options: { A: 'કચ્છનો અખાત', B: 'બનાસકાંઠા', C: 'દાહોદ', D: 'સાબરકાંઠા' }, ans: 'A', exp: 'દરિયાકાંઠાની ખારી જમીનમાં ઊગતા મેન્ગ્રોવ (ચેર) ના જંગલો ગુજરાતમાં સૌથી વધુ કચ્છ જિલ્લામાં છે.' },
+
+      // Health / MPHW-FHW (આરોગ્ય કાર્યકર)
+      hl1: { subject: 'આરોગ્ય વિજ્ઞાન', q: 'BCG ની રસી બાળકને કયા રોગ સામે રક્ષણ આપવા માટે મુકવામાં આવે છે?', options: { A: 'પોલિયો', B: 'ક્ષય (TB)', C: 'ઓરી', D: 'ધનુર' }, ans: 'B', exp: 'BCG (Bacillus Calmette-Guérin) ની રસી જન્મ સમયે ક્ષય (Tuberculosis) થી રક્ષણ માટે આપવામાં આવે છે.' },
+      hl2: { subject: 'આરોગ્ય વિજ્ઞાન', q: 'મેલેરિયા રોગ કયા મચ્છરના કરડવાથી ફેલાય છે?', options: { A: 'માદા એનોફિલીસ', B: 'એડીસ ઇજિપ્તી', C: 'ક્યુલેક્સ', D: 'નર એનોફિલીસ' }, ans: 'A', exp: 'મેલેરિયા પ્લાઝમોડિયમ પરોપજીવીથી થાય છે અને માદા એનોફિલીસ મચ્છર દ્વારા ફેલાય છે.' },
+      hl3: { subject: 'પોષણ અને આરોગ્ય', q: 'વિટામિન ‘C’ ની ઉણપથી કયો રોગ થાય છે?', options: { A: 'રતાંધળાપણું', B: 'સ્કર્વી', C: 'રિકેટ્સ', D: 'બેરી-બેરી' }, ans: 'B', exp: 'વિટામિન C (એસ્કોર્બિક એસિડ) ની ઉણપથી પેઢામાંથી લોહી નીકળવું એટલે કે સ્કર્વી રોગ થાય છે.' },
+      hl4: { subject: 'જાહેર આરોગ્ય', q: 'ORS (ઓરલ રિહાઇડ્રેશન સોલ્યુશન) નો ઉપયોગ મુખ્યત્વે કઈ પરિસ્થિતિમાં થાય છે?', options: { A: 'ઝાડા-ઊલટી અને ડિહાઇડ્રેશન', B: 'તાવ', C: 'ઉધરસ', D: 'ચામડીના રોગ' }, ans: 'A', exp: 'ઝાડા-ઊલટીમાં શરીરમાંથી પાણી અને ક્ષાર ઘટી જાય ત્યારે જીવનરક્ષક તરીકે ORS આપવામાં આવે છે.' },
+      hl5: { subject: 'આરોગ્ય વિજ્ઞાન', q: 'સામાન્ય તંદુરસ્ત પુખ્ત વ્યક્તિનું બ્લડ પ્રેશર કેટલું હોય છે?', options: { A: '100/60 mmHg', B: '120/80 mmHg', C: '150/100 mmHg', D: '90/50 mmHg' }, ans: 'B', exp: 'તંદુરસ્ત પુખ્ત વ્યક્તિનું સામાન્ય બ્લડ પ્રેશર 120/80 mmHg ગણાય છે.' },
+      hl6: { subject: 'જાહેર આરોગ્ય', q: '‘વિશ્વ આરોગ્ય દિવસ’ કઈ તારીખે ઉજવવામાં આવે છે?', options: { A: '7 એપ્રિલ', B: '1 મે', C: '1 ડિસેમ્બર', D: '24 માર્ચ' }, ans: 'A', exp: '7 એપ્રિલ 1948ના રોજ WHO ની સ્થાપના થઈ હોવાથી દર વર્ષે 7 એપ્રિલ વિશ્વ આરોગ્ય દિવસ તરીકે ઉજવાય છે.' },
+      hl7: { subject: 'આરોગ્ય વિજ્ઞાન', q: 'ડેન્ગ્યુ તાવ કયા મચ્છરના કરડવાથી ફેલાય છે?', options: { A: 'એનોફિલીસ', B: 'એડીસ ઇજિપ્તી', C: 'ક્યુલેક્સ', D: 'માખી' }, ans: 'B', exp: 'ડેન્ગ્યુ અને ચિકનગુનિયા વાયરસ દિવસ દરમિયાન કરડતા એડીસ ઇજિપ્તી મચ્છરથી ફેલાય છે.' },
+      hl8: { subject: 'પોષણ અને આરોગ્ય', q: 'લોહતત્વ (Iron) ની ઉણપથી કયો રોગ થાય છે?', options: { A: 'એનિમિયા (પાંડુરોગ)', B: 'ગોઇટર', C: 'ડાયાબિટીસ', D: 'પીળિયો' }, ans: 'A', exp: 'શરીરમાં લોહતત્વ અને હિમોગ્લોબિનની ઉણપથી એનિમિયા (પાંડુરોગ) થાય છે.' },
+      hl9: { subject: 'આરોગ્ય વિજ્ઞાન', q: 'આયોડિનની ઉણપથી ગળાના ભાગે કયો રોગ થાય છે?', options: { A: 'ગોઇટર (ગલગંડ)', B: 'અસ્થમા', C: 'ટાયફોઈડ', D: 'કમળો' }, ans: 'A', exp: 'થાયરોઈડ ગ્રંથિના યોગ્ય કાર્ય માટે આયોડિન જરૂરી છે; તેની ઉણપથી ગોઇટર (ગલગંડ) થાય છે.' },
+      hl10: { subject: 'જાહેર આરોગ્ય', q: 'સાર્વત્રિક રસીકરણ કાર્યક્રમ હેઠળ ‘મિશન ઇન્દ્રધનુષ’ શેની સાથે સંકળાયેલું છે?', options: { A: 'બાળકો અને સગર્ભાનું રસીકરણ', B: 'સ્વચ્છતા અભિયાન', C: 'શાળા શિક્ષણ', D: 'ખેતી લોન' }, ans: 'A', exp: 'મિશન ઇન્દ્રધનુષ એ ભારત સરકારનો 2 વર્ષથી નાના બાળકો અને સગર્ભા માતાઓના સંપૂર્ણ રસીકરણ માટેનો કાર્યક્રમ છે.' },
+      hl11: { subject: 'આરોગ્ય વિજ્ઞાન', q: 'માનવ શરીરનું સામાન્ય તાપમાન સેલ્સિયસમાં કેટલું હોય છે?', options: { A: '35°C', B: '37°C', C: '39°C', D: '40°C' }, ans: 'B', exp: 'માનવ શરીરનું સામાન્ય તાપમાન 37°C (અથવા 98.6°F) હોય છે.' },
+      hl12: { subject: 'જાહેર આરોગ્ય', q: 'જન્મ સમયે બાળકને પ્રથમ 6 મહિના સુધી માત્ર શું આપવાની ભલામણ કરવામાં આવે છે?', options: { A: 'માત્ર માતાનું દૂધ (સ્તનપાન)', B: 'ગાયનું દૂધ અને પાણી', C: 'મધ અને પાણી', D: 'ફળોનો રસ' }, ans: 'A', exp: 'WHO અને ભારત સરકારની માર્ગદર્શિકા મુજબ જન્મથી 6 મહિના સુધી બાળકને ફક્ત માતાનું દૂધ (Exclusive Breastfeeding) આપવું જોઈએ.' },
+
+      // Agriculture & Rural Dev (ગ્રામ સેવક)
+      ag1: { subject: 'ખેતીવાડી અને ગ્રામ વિકાસ', q: 'નીચેનામાંથી કયો પાક ‘ખરીફ’ (ચોમાસુ) પાક છે?', options: { A: 'ઘઉં', B: 'ચણા', C: 'મગફળી', D: 'રાઈ' }, ans: 'C', exp: 'મગફળી, કપાસ, ડાંગર અને બાજરી ખરીફ (ચોમાસુ) પાકો છે, જ્યારે ઘઉં, ચણા અને રાઈ રવિ (શિયાળુ) પાકો છે.' },
+      ag2: { subject: 'ખેતીવાડી', q: 'કપાસના પાક માટે કઈ જમીન સૌથી વધુ અનુકૂળ ગણાય છે?', options: { A: 'રેતાળ જમીન', B: 'કાળી જમીન (રેગુર)', C: 'ક્ષારીય જમીન', D: 'પર્વતીય જમીન' }, ans: 'B', exp: 'ભેજ સંગ્રહ ક્ષમતા વધુ હોવાથી કાળી (રેગુર) જમીન કપાસના પાક માટે શ્રેષ્ઠ ગણાય છે.' },
+      ag3: { subject: 'પશુપાલન', q: 'ભારતમાં ‘શ્વેત ક્રાંતિ’ (દૂધ ઉત્પાદન) ના પિતા તરીકે કોણ ઓળખાય છે?', options: { A: 'ડૉ. એમ. એસ. સ્વામીનાથન', B: 'ડૉ. વર્ગીસ કુરિયન', C: 'ત્રિભુવનદાસ પટેલ', D: 'નોર્મન બોરલોગ' }, ans: 'B', exp: 'આણંદમાં અમૂલ અને ઓપરેશન ફ્લડ દ્વારા દૂધ ઉત્પાદનમાં ક્રાંતિ લાવનાર ડૉ. વર્ગીસ કુરિયન શ્વેત ક્રાંતિના પિતા ગણાય છે.' },
+      ag4: { subject: 'ખેતીવાડી', q: 'ગુજરાતમાં સૌથી વધુ મગફળીનું ઉત્પાદન કયા પ્રદેશમાં થાય છે?', options: { A: 'સૌરાષ્ટ્ર', B: 'દક્ષિણ ગુજરાત', C: 'મધ્ય ગુજરાત', D: 'કચ્છ' }, ans: 'A', exp: 'સૌરાષ્ટ્ર પ્રદેશ (ખાસ કરીને જૂનાગઢ, રાજકોટ, અમરેલી) મગફળીના ઉત્પાદનમાં મોખરે છે.' },
+      ag5: { subject: 'ખેતીવાડી', q: 'યુરિયા ખાતરમાં નાઈટ્રોજનનું પ્રમાણ અંદાજે કેટલા ટકા હોય છે?', options: { A: '18%', B: '26%', C: '46%', D: '60%' }, ans: 'C', exp: 'યુરિયામાં અંદાજે 46% નાઈટ્રોજન હોય છે, જે પાકની વૃદ્ધિ માટે ઉપયોગી છે.' },
+      ag6: { subject: 'ગ્રામ વિકાસ', q: 'ગ્રામ પંચાયતના વહીવટી અધિકારી કોણ હોય છે?', options: { A: 'સરપંચ', B: 'તલાટી કમ મંત્રી', C: 'તાલુકા પ્રમુખ', D: 'ગ્રામ સેવક' }, ans: 'B', exp: 'સરપંચ ચૂંટાયેલા વડા હોય છે, જ્યારે તલાટી કમ મંત્રી ગ્રામ પંચાયતના સરકારી વહીવટી અધિકારી હોય છે.' },
+      ag7: { subject: 'ખેતીવાડી', q: 'ટપક સિંચાઈ પદ્ધતિ (Drip Irrigation) નો મુખ્ય ફાયદો શું છે?', options: { A: 'પાણીનો વ્યય વધે છે', B: 'પાણીની 40–60% બચત અને સીધું મૂળમાં પોષણ', C: 'માત્ર ડાંગર માટે જ વપરાય', D: 'નિંદામણ વધે છે' }, ans: 'B', exp: 'ટપક સિંચાઈથી પાણી સીધું છોડના મૂળ પાસે ટીપે-ટીપે પહોંચે છે, જેનાથી પાણીની મોટી બચત થાય છે.' },
+      ag8: { subject: 'પશુપાલન', q: '‘ગીર’ અને ‘કાંકરેજ’ કયા પશુની પ્રખ્યાત ગુજરાતી ઓલાદો છે?', options: { A: 'ભેંસ', B: 'ગાય', C: 'બકરી', D: 'ઘેટાં' }, ans: 'B', exp: 'ગીર અને કાંકરેજ ગુજરાતની વિશ્વપ્રસિદ્ધ દૂધાળી ગાયની ઓલાદો છે (જ્યારે જાફરાબાદી અને મહેસાણી ભેંસની ઓલાદો છે).' },
+      ag9: { subject: 'ખેતીવાડી', q: 'જમીનની અમ્લીયતા કે ક્ષારીયતા માપવા માટે કયો માપદંડ વપરાય છે?', options: { A: 'pH આંક', B: 'રિક્ટર સ્કેલ', C: 'ડેસિબલ', D: 'વોટ' }, ans: 'A', exp: 'pH 7 તટસ્થ, 7 થી ઓછો અમ્લીય (Acidic) અને 7 થી વધુ ક્ષારીય (Alkaline) જમીન દર્શાવે છે.' },
+      ag10: { subject: 'ખેતીવાડી', q: 'ગુજરાતમાં ‘કેસર કેરી’ માટે કયો વિસ્તાર GI ટેગ ધરાવે છે?', options: { A: 'ગીર (જૂનાગઢ / ગીર સોમનાથ)', B: 'કચ્છ', C: 'પાટણ', D: 'દાહોદ' }, ans: 'A', exp: 'ગીરની કેસર કેરીને તેની વિશિષ્ટ મીઠાશ અને સુગંધ માટે જીયોગ્રાફિકલ ઇન્ડિકેશન (GI) ટેગ મળેલ છે.' },
+      ag11: { subject: 'ખેતીવાડી', q: 'કઠોળ વર્ગના પાકોના મૂળની ગાંઠોમાં કયા બેક્ટેરિયા હવામાંથી નાઈટ્રોજનનું સ્થાપન કરે છે?', options: { A: 'રાઈઝોબિયમ', B: 'લેક્ટોબેસિલસ', C: 'ઇ-કોલાઈ', D: 'વિબ્રિયો' }, ans: 'A', exp: 'રાઈઝોબિયમ બેક્ટેરિયા કઠોળના મૂળમાં રહીને હવામાંનો નાઈટ્રોજન જમીનમાં સ્થિર કરે છે.' },
+      ag12: { subject: 'ગ્રામ વિકાસ', q: 'મનરેગા (MGNREGA) યોજના હેઠળ ગ્રામીણ પરિવારને વર્ષમાં ઓછામાં ઓછા કેટલા દિવસની રોજગારીની ખાતરી અપાય છે?', options: { A: '50 દિવસ', B: '100 દિવસ', C: '150 દિવસ', D: '200 દિવસ' }, ans: 'B', exp: 'MGNREGA હેઠળ ગ્રામીણ વિસ્તારના પુખ્ત સભ્યોને નાણાકીય વર્ષમાં ઓછામાં ઓછા 100 દિવસના અકુશળ શ્રમની રોજગારીની ખાતરી અપાય છે.' },
+
+      // Pedagogy & Education (TET / TAT)
+      ed1: { subject: 'શિક્ષણશાસ્ત્ર (Pedagogy)', q: 'રાષ્ટ્રીય શિક્ષણ નીતિ (NEP 2020) મુજબ શાળાકીય શિક્ષણનું નવું માળખું કયું છે?', options: { A: '10 + 2', B: '5 + 3 + 3 + 4', C: '6 + 4 + 2', D: '4 + 4 + 4' }, ans: 'B', exp: 'NEP 2020 માં જૂના 10+2 માળખાના સ્થાને 5+3+3+4 (ફાઉન્ડેશનલ, પ્રિપેરેટરી, મિડલ, સેકન્ડરી) માળખું અમલમાં મૂકાયું છે.' },
+      ed2: { subject: 'બાળ વિકાસ', q: 'બોધાત્મક વિકાસ (Cognitive Development) નો સિદ્ધાંત કયા મનોવૈજ્ઞાનિકે આપ્યો હતો?', options: { A: 'જીન પિયાજે', B: 'સ્કીનર', C: 'થોર્નડાઈક', D: 'પાઉલોવ' }, ans: 'A', exp: 'સ્વિસ મનોવૈજ્ઞાનિક જીન પિયાજે (Jean Piaget) એ બાળકના બોધાત્મક વિકાસના 4 તબક્કાનો સિદ્ધાંત આપ્યો.' },
+      ed3: { subject: 'શિક્ષણનો કાયદો', q: 'શિક્ષણનો અધિકાર અધિનિયમ (RTE Act, 2009) કઈ વયજૂથના બાળકો માટે મફત અને ફરજિયાત શિક્ષણની જોગવાઈ કરે છે?', options: { A: '3 થી 12 વર્ષ', B: '6 થી 14 વર્ષ', C: '5 થી 16 વર્ષ', D: '6 થી 18 વર્ષ' }, ans: 'B', exp: 'અનુચ્છેદ 21A અને RTE Act 2009 હેઠળ 6 થી 14 વર્ષના તમામ બાળકોને મફત અને ફરજિયાત પ્રાથમિક શિક્ષણનો અધિકાર છે.' },
+      ed4: { subject: 'શૈક્ષણિક મનોવિજ્ઞાન', q: 'બુદ્ધિઆંક (IQ) શોધવાનું સૂત્ર કયું છે?', options: { A: '(શારીરિક વય / માનસિક વય) × 100', B: '(માનસિક વય / શારીરિક વય) × 100', C: 'માનસિક વય + શારીરિક વય', D: '(માનસિક વય × શારીરિક વય) / 100' }, ans: 'B', exp: 'સ્ટર્ન અને ટર્મન મુજબ બુદ્ધિઆંક IQ = (MA / CA) × 100 (માનસિક વય ભાગ્યા શારીરિક વય ગુણ્યા 100).' },
+      ed5: { subject: 'શિક્ષણશાસ્ત્ર', q: '‘પ્રયત્ન અને ભૂલ’ (Trial and Error) દ્વારા અધ્યયનનો સિદ્ધાંત કોણે આપ્યો?', options: { A: 'ઇ. એલ. થોર્નડાઈક', B: 'કોહલર', C: 'વાઈગોત્સ્કી', D: 'બ્રુનર' }, ans: 'A', exp: 'અમેરિકન મનોવૈજ્ઞાનિક થોર્નડાઈકે બિલાડી પર પ્રયોગ કરીને ‘પ્રયત્ન અને ભૂલ’ નો અધ્યયન સિદ્ધાંત આપ્યો.' },
+      ed6: { subject: 'શિક્ષણશાસ્ત્ર', q: 'ગુજરાતમાં શિક્ષકોની તાલીમ અને અભ્યાસક્રમ વિકાસ માટેની રાજ્ય કક્ષાની સર્વોચ્ચ સંસ્થા કઈ છે?', options: { A: 'GCERT', B: 'NCERT', C: 'UGC', D: 'AICTE' }, ans: 'A', exp: 'GCERT (ગુજરાત શૈક્ષણિક સંશોધન અને તાલીમ પરિષદ, ગાંધીનગર) રાજ્યમાં શિક્ષક તાલીમ અને અભ્યાસક્રમનું સંચાલન કરે છે.' },
+      ed7: { subject: 'બાળ વિકાસ', q: 'વાઈગોત્સ્કી (Vygotsky) ના સિદ્ધાંતમાં ‘ZPD’ નું પૂરું નામ શું છે?', options: { A: 'Zone of Proximal Development', B: 'Zero Point Development', C: 'Zone of Personal Discipline', D: 'Zone of Primary Data' }, ans: 'A', exp: 'ZPD એટલે Zone of Proximal Development — બાળક પોતાની જાતે અને શિક્ષક/માર્ગદર્શનની મદદથી જે શીખી શકે તે વચ્ચેનો તફાવત.' },
+      ed8: { subject: 'શિક્ષણશાસ્ત્ર', q: 'સમાવેશી શિક્ષણ (Inclusive Education) નો મુખ્ય અર્થ શું છે?', options: { A: 'માત્ર હોશિયાર બાળકોને ભણાવવા', B: 'દિવ્યાંગ અને સામાન્ય તમામ બાળકોને એક જ વર્ગખંડમાં સમાન તક આપવી', C: 'અલગ શાળાઓ બનાવવી', D: 'માત્ર ઓનલાઇન શિક્ષણ' }, ans: 'B', exp: 'સમાવેશી શિક્ષણમાં કોઈપણ ભેદભાવ વિના વિવિધ ક્ષમતા ધરાવતા તમામ બાળકોને સાથે શિક્ષણ અપાય છે.' },
+      ed9: { subject: 'શિક્ષણશાસ્ત્ર', q: 'મૂલ્યાંકન (Evaluation) ની સતત અને સર્વગ્રાહી પ્રક્રિયાને ટૂંકમાં શું કહેવાય છે?', options: { A: 'CCE (Continuous & Comprehensive Evaluation)', B: 'RTE', C: 'NEP', D: 'DIET' }, ans: 'A', exp: 'CCE એટલે સતત અને સર્વગ્રાહી મૂલ્યાંકન, જેમાં શૈક્ષણિક અને સહ-શૈક્ષણિક બંને પાસાંનું મૂલ્યાંકન થાય છે.' },
+      ed10: { subject: 'શૈક્ષણિક મનોવિજ્ઞાન', q: 'બ્લૂમના વર્ગીકરણ (Bloom’s Taxonomy) ના ત્રણ મુખ્ય ક્ષેત્રો કયા છે?', options: { A: 'જ્ઞાનાત્મક, ભાવાત્મક અને મનોક્રિયાત્મક', B: 'વાંચન, લેખન અને ગણન', C: 'પ્રાથમિક, માધ્યમિક અને ઉચ્ચ', D: 'શારીરિક, આર્થિક અને સામાજિક' }, ans: 'A', exp: 'બેન્જામિન બ્લૂમે શિક્ષણના હેતુઓને જ્ઞાનાત્મક (Cognitive), ભાવાત્મક (Affective) અને મનોક્રિયાત્મક (Psychomotor) માં વર્ગીકૃત કર્યા.' },
+      ed11: { subject: 'શિક્ષણશાસ્ત્ર', q: 'પ્રાથમિક શાળામાં શિક્ષણનું માધ્યમ ઓછામાં ઓછા ધોરણ 5 સુધી કયું રાખવાની NEP 2020 માં ભલામણ છે?', options: { A: 'માતૃભાષા / સ્થાનિક ભાષા', B: 'માત્ર અંગ્રેજી', C: 'માત્ર સંસ્કૃત', D: 'વિદેશી ભાષા' }, ans: 'A', exp: 'NEP 2020 મુજબ ઓછામાં ઓછા ધોરણ 5 (અને શક્ય હોય તો ધોરણ 8) સુધી શિક્ષણ માતૃભાષા કે સ્થાનિક ભાષામાં આપવાની ભલામણ છે.' },
+      ed12: { subject: 'બાળ વિકાસ', q: '‘ડિસ્લેક્સિયા’ (Dyslexia) એ કયા પ્રકારની શીખવાની અક્ષમતા છે?', options: { A: 'વાંચન સંબંધિત', B: 'ગણિત સંબંધિત', C: 'ચાલવા સંબંધિત', D: 'સાંભળવા સંબંધિત' }, ans: 'A', exp: 'ડિસ્લેક્સિયા વાંચન અને અક્ષર ઓળખવાની અક્ષમતા છે (જ્યારે ગણિતની અક્ષમતાને ડિસ્કેલ્ક્યુલિયા કહેવાય).' },
+
+      // High Court, GSRTC, Vidyut Sahayak & Other
+      ot1: { subject: 'ન્યાયતંત્ર (હાઈકોર્ટ)', q: 'ગુજરાત હાઈકોર્ટની સ્થાપના ક્યારે થઈ હતી?', options: { A: '26 જાન્યુઆરી 1950', B: '1 મે 1960', C: '15 ઓગસ્ટ 1947', D: '2 ઓક્ટોબર 1960' }, ans: 'B', exp: 'ગુજરાત રાજ્યની સ્થાપના સાથે 1 મે 1960ના રોજ અમદાવાદમાં ગુજરાત હાઈકોર્ટની સ્થાપના થઈ.' },
+      ot2: { subject: 'મોટર વાહન કાયદો (GSRTC)', q: 'રસ્તા પર ‘લાલ ત્રિકોણ’ (Red Triangle) માં દર્શાવેલ ટ્રાફિક ચિહ્ન શું સૂચવે છે?', options: { A: 'ફરજિયાત આદેશ', B: 'ચેતવણી (Cautionary / Warning)', C: 'માહિતીપ્રદ ચિહ્ન', D: 'પાર્કિંગ ઝોન' }, ans: 'B', exp: 'ત્રિકોણાકાર ટ્રાફિક ચિહ્નો ચેતવણી (Warning), ગોળાકાર ચિહ્નો ફરજિયાત આદેશ અને ચોરસ/લંબચોરસ માહિતી સૂચવે છે.' },
+      ot3: { subject: 'વિદ્યુત જ્ઞાન (Vidyut Sahayak)', q: 'વિદ્યુત અવરોધ (Resistance) નો SI એકમ કયો છે?', options: { A: 'વોલ્ટ', B: 'એમ્પિયર', C: 'ઓહ્મ (Ohm)', D: 'વોટ' }, ans: 'C', exp: 'વિદ્યુત અવરોધનો એકમ ઓહ્મ (Ω) છે, વિદ્યુત પ્રવાહનો એમ્પિયર અને પાવરનો વોટ છે.' },
+      ot4: { subject: 'પ્રાથમિક સારવાર (GSRTC)', q: 'આકસ્મિક સંજોગોમાં હૃદય અને શ્વાસ બંધ પડી જાય ત્યારે અપાતી કટોકટીની સારવારને શું કહેવાય?', options: { A: 'CPR', B: 'ECG', C: 'MRI', D: 'X-Ray' }, ans: 'A', exp: 'CPR (Cardiopulmonary Resuscitation) એ હૃદય કે શ્વાસ અટકી જાય ત્યારે જીવ બચાવવાની પ્રાથમિક સારવાર છે.' },
+      ot5: { subject: 'ન્યાયતંત્ર (હાઈકોર્ટ)', q: 'ભારતના સર્વોચ્ચ ન્યાયાલય (Supreme Court) ના ન્યાયાધીશની નિવૃત્તિ વય કેટલી છે?', options: { A: '60 વર્ષ', B: '62 વર્ષ', C: '65 વર્ષ', D: '70 વર્ષ' }, ans: 'C', exp: 'સુપ્રીમ કોર્ટના ન્યાયાધીશની નિવૃત્તિ વય 65 વર્ષ અને હાઈકોર્ટના ન્યાયાધીશની 62 વર્ષ છે.' },
+      ot6: { subject: 'સ્થાનિક સ્વરાજ્ય (AMC/SMC)', q: 'ગુજરાતમાં મહાનગરપાલિકાના વહીવટી વડાને શું કહેવામાં આવે છે?', options: { A: 'મેયર', B: 'મ્યુનિસિપલ કમિશનર', C: 'કલેક્ટર', D: 'મામલતદાર' }, ans: 'B', exp: 'મેયર મહાનગરપાલિકાના પ્રથમ નાગરિક/ચૂંટાયેલા વડા હોય છે, જ્યારે IAS અધિકારી મ્યુનિસિપલ કમિશનર વહીવટી વડા હોય છે.' },
+      ot7: { subject: 'મોટર વાહન કાયદો (GSRTC)', q: 'GSRTC નું પૂરું નામ શું છે?', options: { A: 'Gujarat State Road Transport Corporation', B: 'Gujarat State Railway Transit Company', C: 'Gujarat Service Road Travel Council', D: 'Gujarat State Regional Transport Committee' }, ans: 'A', exp: 'GSRTC (ગુજરાત રાજ્ય માર્ગ વાહન વ્યવહાર નિગમ) ની સ્થાપના 1 મે 1960ના રોજ થઈ હતી.' },
+      ot8: { subject: 'વિદ્યુત જ્ઞાન (Vidyut Sahayak)', q: 'ઘરેલુ વિદ્યુત પરિપથમાં શોર્ટ સર્કિટથી બચવા માટે કયું સુરક્ષા સાધન વપરાય છે?', options: { A: 'ફ્યુઝ / MCB', B: 'ટ્રાન્સફોર્મર', C: 'કેપેસિટર', D: 'ડાયોડ' }, ans: 'A', exp: 'ફ્યુઝ અથવા MCB (Miniature Circuit Breaker) ઓવરલોડ કે શોર્ટ સર્કિટ સમયે પરિપથ તોડીને સુરક્ષા આપે છે.' },
+      ot9: { subject: 'મોટર વાહન કાયદો (GSRTC)', q: 'ટ્રાફિક સિગ્નલમાં ‘પીળી લાઈટ’ (Yellow Light) શું સૂચવે છે?', options: { A: 'ઝડપ વધારો', B: 'ધીમા પડો અને થોભવા તૈયાર રહો', C: 'તાત્કાલિક યુ-ટર્ન લો', D: 'હોર્ન વગાડો' }, ans: 'B', exp: 'પીળી લાઈટ વાહન ધીમું પાડીને રોકવા માટે તૈયાર રહેવાનો સંકેત આપે છે.' },
+      ot10: { subject: 'ન્યાયતંત્ર (હાઈકોર્ટ)', q: 'કયા અનુચ્છેદ હેઠળ હાઈકોર્ટને ‘રિટ’ (Writ) જાહેર કરવાની સત્તા મળેલ છે?', options: { A: 'અનુચ્છેદ 32', B: 'અનુચ્છેદ 124', C: 'અનુચ્છેદ 226', D: 'અનુચ્છેદ 356' }, ans: 'C', exp: 'અનુચ્છેદ 226 હેઠળ હાઈકોર્ટ અને અનુચ્છેદ 32 હેઠળ સુપ્રીમ કોર્ટ રિટ જાહેર કરી શકે છે.' },
+      ot11: { subject: 'વિદ્યુત જ્ઞાન (Vidyut Sahayak)', q: 'ગુજરાતની 4 સરકારી વીજ વિતરણ કંપનીઓ (PGVCL, UGVCL, MGVCL, DGVCL) ની મુખ્ય હોલ્ડિંગ કંપની કઈ છે?', options: { A: 'GUVNL', B: 'NTPC', C: 'BHEL', D: 'GIDC' }, ans: 'A', exp: 'GUVNL (Gujarat Urja Vikas Nigam Limited) એ ગુજરાતની વીજ ઉત્પાદન, પ્રસારણ અને વિતરણ કંપનીઓની હોલ્ડિંગ કંપની છે.' },
+      ot12: { subject: 'સામાન્ય જ્ઞાન', q: 'કટોકટીની મદદ માટે ભારતનો એકીકૃત ઇમરજન્સી હેલ્પલાઇન નંબર કયો છે?', options: { A: '112', B: '104', C: '181', D: '198' }, ans: 'A', exp: '112 એ પોલીસ, ફાયર અને મેડિકલ મદદ માટેનો એકીકૃત રાષ્ટ્રીય ઇમરજન્સી નંબર છે (ગુજરાતમાં 108 એમ્બ્યુલન્સ માટે છે).' }
+    };
+
+    // 3. APPLICATION STATE
+    const STORAGE_KEY = 'gbp_saved_scores_v1';
+    const DEMO_TIME_SECONDS = 10 * 60; // 10 minutes for 10-question demo paper
+
+    const state = {
+      view: 'home', // 'home' | 'exam' | 'result'
+      searchQuery: '',
+      categoryFilter: 'all',
+      activeExamId: null,
+      activeShift: 'morning', // 'morning' | 'evening'
+      questions: [],
+      answers: {}, // { 0: 'A', 1: 'E', ... }
+      currentIndex: 0,
+      timeLeftSec: DEMO_TIME_SECONDS,
+      timerId: null,
+      autoSubmitted: false,
+      reviewFilter: 'all',
+      modal: null, // null | 'submit' | 'exit' | 'syllabus' | 'about' | 'privacy' | 'disclaimer' | 'contact'
+      syllabusExamId: null,
+      savedScores: loadScores()
+    };
+
+    function loadScores() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveScore(examId, shift, scoreObj) {
+      state.savedScores[`${examId}_${shift}`] = scoreObj;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.savedScores));
+      } catch (e) {
+        // Ignore storage errors in restricted environments
+      }
+    }
+
+    function clearExamTimer() {
+      if (state.timerId !== null) {
+        clearInterval(state.timerId);
+        state.timerId = null;
+      }
+    }
+
+    function getExamById(id) {
+      return EXAMS.find(e => e.id === id) || EXAMS[0];
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function getTodayGujaratiDate() {
+      try {
+        return new Date().toLocaleDateString('gu-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+      } catch (e) {
+        return new Date().toISOString().slice(0, 10);
+      }
+    }
+
+    // 4. EXAM ACTIONS
+    function startPaper(examId, shift) {
+      clearExamTimer();
+      const exam = getExamById(examId);
+      const ids = shift === 'morning' ? exam.morningIds : exam.eveningIds;
+      state.activeExamId = examId;
+      state.activeShift = shift;
+      state.questions = ids.map(id => ({ id, ...QUESTION_BANK[id] }));
+      state.answers = {};
+      state.currentIndex = 0;
+      state.timeLeftSec = DEMO_TIME_SECONDS;
+      state.autoSubmitted = false;
+      state.reviewFilter = 'all';
+      state.modal = null;
+      state.view = 'exam';
+
+      state.timerId = setInterval(() => {
+        state.timeLeftSec -= 1;
+        const timerEl = document.getElementById('live-timer');
+        if (timerEl) {
+          timerEl.textContent = formatTime(Math.max(0, state.timeLeftSec));
+          const box = document.getElementById('timer-box');
+          if (box && state.timeLeftSec <= 120) box.classList.add('low');
+        }
+        if (state.timeLeftSec <= 0) {
+          finishExam(true);
+        }
+      }, 1000);
+
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function computeResult() {
+      const exam = getExamById(state.activeExamId);
+      let correct = 0;
+      let wrong = 0;
+      let unattempted = 0;
+
+      state.questions.forEach((q, idx) => {
+        const chosen = state.answers[idx];
+        if (!chosen || chosen === 'E') {
+          unattempted += 1;
+        } else if (chosen === q.ans) {
+          correct += 1;
+        } else {
+          wrong += 1;
+        }
+      });
+
+      const positiveMarks = correct * exam.marksPerQ;
+      const negativeDeduction = +(wrong * exam.negMark).toFixed(2);
+      const finalScore = +(positiveMarks - negativeDeduction).toFixed(2);
+      const maxScore = state.questions.length * exam.marksPerQ;
+      const percentage = maxScore > 0 ? Math.max(0, (finalScore / maxScore) * 100).toFixed(1) : '0.0';
+
+      return { exam, correct, wrong, unattempted, positiveMarks, negativeDeduction, finalScore, maxScore, percentage };
+    }
+
+    function finishExam(wasAuto = false) {
+      clearExamTimer();
+      state.autoSubmitted = wasAuto;
+      state.modal = null;
+      state.view = 'result';
+      const res = computeResult();
+      saveScore(state.activeExamId, state.activeShift, {
+        score: res.finalScore,
+        max: res.maxScore,
+        pct: res.percentage
+      });
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goHome() {
+      clearExamTimer();
+      state.modal = null;
+      state.view = 'home';
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 5. RENDER FUNCTIONS
+    function renderHome() {
+      const q = state.searchQuery.trim().toLowerCase();
+      const filtered = EXAMS.filter(ex => {
+        const matchCat = state.categoryFilter === 'all' || ex.category === state.categoryFilter;
+        const matchText = !q ||
+          ex.guName.toLowerCase().includes(q) ||
+          ex.enName.toLowerCase().includes(q) ||
+          ex.board.toLowerCase().includes(q);
+        return matchCat && matchText;
+      });
+
+      const categories = [
+        { id: 'all', label: 'બધી પરીક્ષાઓ (12)' },
+        { id: 'police', label: 'પોલીસ (GPRB)' },
+        { id: 'clerical', label: 'GSSSB / CCE' },
+        { id: 'panchayat', label: 'પંચાયત (GPSSB)' },
+        { id: 'gpsc', label: 'GPSC' },
+        { id: 'teaching', label: 'TET / TAT' },
+        { id: 'other', label: 'વનરક્ષક / અન્ય' }
+      ];
+
+      let cardsHtml = '';
+      if (filtered.length === 0) {
+        cardsHtml = `
+          <div class="exam-card" style="grid-column: 1 / -1; text-align:center; padding:32px;">
+            <p style="font-weight:700; color:#475569;">કોઈ પરીક્ષા મળી નથી. કૃપા કરીને અન્ય શબ્દથી શોધો.</p>
+          </div>
+        `;
+      } else {
+        filtered.forEach((ex, index) => {
+          const mScore = state.savedScores[`${ex.id}_morning`];
+          const eScore = state.savedScores[`${ex.id}_evening`];
+          let scoreBadges = '';
+          if (mScore || eScore) {
+            scoreBadges = `<div class="card-score-strip">
+              ${mScore ? `<span class="mini-score">☀️ સવાર: ${mScore.score}/${mScore.max} (${mScore.pct}%)</span>` : ''}
+              ${eScore ? `<span class="mini-score">🌙 સાંજ: ${eScore.score}/${eScore.max} (${eScore.pct}%)</span>` : ''}
+            </div>`;
+          }
+
+          cardsHtml += `
+            <article class="exam-card">
+              <div class="exam-card-head">
+                <div class="exam-title-wrap">
+                  <div class="exam-emoji">${ex.emoji}</div>
+                  <div>
+                    <div class="exam-name-gu">${ex.guName}</div>
+                    <div class="exam-name-en">${ex.enName}</div>
+                  </div>
+                </div>
+                <span class="board-badge">${ex.board}</span>
+              </div>
+
+              <div class="pattern-grid">
+                <div class="pattern-item"><strong>પ્રશ્નો / ગુણ</strong><span>${ex.fullQuestions} પ્રશ્નો / ${ex.fullMarks} ગુણ</span></div>
+                <div class="pattern-item"><strong>સમય</strong><span>${ex.fullTimeMin} મિનિટ</span></div>
+                <div class="pattern-item" style="grid-column: 1 / -1;"><strong>નેગેટિવ માર્કિંગ</strong><span>${ex.negLabel}</span></div>
+              </div>
+
+              <div class="pattern-note">${ex.patternNote}</div>
+              ${scoreBadges}
+
+              <div class="paper-btns">
+                <button type="button" class="btn btn-morning" data-action="start" data-exam="${ex.id}" data-shift="morning">
+                  ☀️ આજનું સવારનું પેપર<br><small style="font-weight:500;opacity:.92;">(Morning Paper)</small>
+                </button>
+                <button type="button" class="btn btn-evening" data-action="start" data-exam="${ex.id}" data-shift="evening">
+                  🌙 સાંજનું પેપર<br><small style="font-weight:500;opacity:.92;">(Evening Paper)</small>
+                </button>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" data-action="syllabus" data-exam="${ex.id}">
+                📖 અભ્યાસક્રમ અને પેટર્ન જુઓ (Syllabus)
+              </button>
+            </article>
+          `;
+
+          // Insert one non-intrusive in-feed AdSense placeholder after 6th card
+          if (index === 5) {
+            cardsHtml += `
+              <!-- =========================================================
+                   ADSENSE IN-FEED AD CODE GOES HERE (BETWEEN EXAM CARDS)
+                   Replace this placeholder div with <ins class="adsbygoogle">
+                   ========================================================= -->
+              <div class="ad-box ad-infeed" aria-label="Ad Placeholder">
+                <span class="ad-label">Advertisement</span>
+                <div class="ad-text">AdSense Ad Placeholder — Between Exam Cards</div>
+                <div class="ad-size">Responsive In-Feed Banner (અભ્યાસમાં ખલેલ વિના • પેપર દરમિયાન કોઈ જાહેરાત નહીં)</div>
+              </div>
+            `;
+          }
+        });
+      }
+
+      const completedCount = Object.keys(state.savedScores).length;
+
+      return `
+        <header class="site-header">
+          <div class="header-inner">
+            <button type="button" class="brand" data-action="home">
+              <div class="brand-icon">📘</div>
+              <div>
+                <span class="brand-title">ગુજરાત ભરતી પેપર</span>
+                <span class="brand-sub">Gujarat Bharti Paper • Free Daily Practice Tests</span>
+              </div>
+            </button>
+            <div class="header-badges">
+              <span class="date-pill">📅 ${getTodayGujaratiDate()}</span>
+              <span class="date-pill">✅ પૂર્ણ ટેસ્ટ: ${completedCount}</span>
+            </div>
+          </div>
+        </header>
+
+        <main class="container">
+          <!-- =========================================================
+               ADSENSE HEADER BANNER CODE GOES HERE (HOME PAGE ONLY)
+               Replace this placeholder div with <ins class="adsbygoogle">
+               ========================================================= -->
+          <div class="ad-box ad-banner-top" aria-label="Header Ad Placeholder">
+            <span class="ad-label">Advertisement</span>
+            <div class="ad-text">AdSense Ad Placeholder — Home Header Banner</div>
+            <div class="ad-size">Desktop 728×90 / Mobile 320×50 Responsive Slot</div>
+          </div>
+
+          <section class="hero-card">
+            <div class="hero-copy">
+              <h1>ગુજરાતની તમામ સરકારી ભરતી પરીક્ષાઓના દૈનિક પ્રેક્ટિસ પેપર</h1>
+              <p>દરરોજ સવારે અને સાંજે નવું પેપર • લાઈવ ટાઈમર • OMR Option E • નેગેટિવ માર્કિંગ સાથે ત્વરિત પરિણામ અને સમજૂતી</p>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-chip">📂 12 ભરતી વિભાગો</div>
+              <div class="stat-chip">☀️ સવાર & 🌙 સાંજ પેપર</div>
+              <div class="stat-chip">🚫 પેપર દરમિયાન 0 જાહેરાત</div>
+            </div>
+          </section>
+
+          <div class="controls-bar">
+            <div class="search-wrap">
+              <input
+                type="search"
+                id="exam-search"
+                class="search-input"
+                placeholder="પરીક્ષા શોધો... (દા.ત. Constable, Talati, CCE, GPSC, TET)"
+                value="${escapeHtml(state.searchQuery)}"
+              />
+            </div>
+            <div class="filter-pills">
+              ${categories.map(c => `
+                <button
+                  type="button"
+                  class="pill-btn ${state.categoryFilter === c.id ? 'active' : ''}"
+                  data-action="filter"
+                  data-cat="${c.id}"
+                >${c.label}</button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="home-layout">
+            <section class="exam-grid">
+              ${cardsHtml}
+            </section>
+
+            <aside class="sidebar">
+              <!-- =========================================================
+                   ADSENSE SIDEBAR AD CODE GOES HERE (HOME PAGE SIDEBAR)
+                   Replace this placeholder div with <ins class="adsbygoogle">
+                   ========================================================= -->
+              <div class="ad-box ad-sidebar-box" aria-label="Sidebar Ad Placeholder">
+                <span class="ad-label">Advertisement</span>
+                <div class="ad-text">AdSense Ad Placeholder — Sidebar</div>
+                <div class="ad-size">300×250 Medium Rectangle / Vertical Slot</div>
+              </div>
+
+              <div class="side-card">
+                <h3>📌 પરીક્ષા આપવાની રીત</h3>
+                <ul class="side-list">
+                  <li>તમારી ભરતી પસંદ કરો અને <strong>સવારનું</strong> કે <strong>સાંજનું</strong> પેપર શરૂ કરો.</li>
+                  <li>આ ડેમો વર્ઝનમાં દરેક પેપરમાં <strong>10 અલગ-અલગ પ્રશ્નો</strong> અને <strong>10 મિનિટનો</strong> ટાઈમર છે.</li>
+                  <li>ગુજરાત OMR નિયમ મુજબ પ્રશ્ન છોડવા માટે <strong>Option E (અટેમ્પ્ટ નથી કરવું)</strong> પસંદ કરી શકો છો.</li>
+                  <li>પેપર ચાલુ હોય ત્યારે <strong>કોઈ જાહેરાત દેખાશે નહીં</strong>.</li>
+                </ul>
+              </div>
+
+              <div class="side-card">
+                <h3>🗓️ દૈનિક સમયપત્રક</h3>
+                <ul class="side-list">
+                  <li><strong>☀️ સવારનું પેપર:</strong> દરરોજ સવારે 7:00 વાગ્યે</li>
+                  <li><strong>🌙 સાંજનું પેપર:</strong> દરરોજ સાંજે 7:00 વાગ્યે</li>
+                  <li><strong>પેટર્ન:</strong> જૂના પેપર્સ + નવી પરીક્ષા પેટર્ન આધારિત</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </main>
+
+        ${renderFooter()}
+      `;
+    }
+
+    function renderExam() {
+      const exam = getExamById(state.activeExamId);
+      const q = state.questions[state.currentIndex];
+      const chosen = state.answers[state.currentIndex];
+      const shiftLabel = state.activeShift === 'morning' ? '☀️ સવારનું પેપર (Morning)' : '🌙 સાંજનું પેપર (Evening)';
+      const isLow = state.timeLeftSec <= 120;
+
+      const answeredCount = Object.values(state.answers).filter(v => v && v !== 'E').length;
+      const skippedECount = Object.values(state.answers).filter(v => v === 'E').length;
+
+      return `
+        <!-- DISTRACTION-FREE EXAM SCREEN: STRICTLY ZERO ADS -->
+        <header class="exam-topbar">
+          <div class="exam-topbar-inner">
+            <div>
+              <div class="exam-meta-title">${exam.emoji} ${exam.guName} — ${shiftLabel}</div>
+              <div class="exam-meta-sub">${exam.enName} • નેગેટિવ માર્કિંગ: ${exam.negLabel}</div>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px;">
+              <div id="timer-box" class="timer-box ${isLow ? 'low' : ''}">
+                ⏱️ <span id="live-timer">${formatTime(state.timeLeftSec)}</span>
+              </div>
+              <button type="button" class="btn btn-danger btn-sm" data-action="open-exit">બહાર નીકળો</button>
+            </div>
+          </div>
+        </header>
+
+        <div class="demo-banner">
+          <div class="demo-banner-inner">
+            <span>🧪 <strong>ડેમો / સેમ્પલ પેપર:</strong> 10 પ્રશ્નો (10 મિનિટ)</span>
+            <span>📋 <strong>સત્તાવાર પૂર્ણ પેપર:</strong> ${exam.fullQuestions} પ્રશ્નો | ${exam.fullMarks} ગુણ | ${exam.fullTimeMin} મિનિટ</span>
+          </div>
+        </div>
+
+        <main class="exam-workspace">
+          <section class="question-card">
+            <div class="q-header">
+              <span class="q-num-badge">પ્રશ્ન ${state.currentIndex + 1} / ${state.questions.length}</span>
+              <span class="q-subject-badge">વિષય: ${q.subject}</span>
+            </div>
+
+            <div class="q-text">${q.q}</div>
+
+            <div class="options-list">
+              ${['A', 'B', 'C', 'D'].map(key => `
+                <button
+                  type="button"
+                  class="option-btn ${chosen === key ? 'selected' : ''}"
+                  data-action="select-opt"
+                  data-opt="${key}"
+                >
+                  <span class="opt-key">${key}</span>
+                  <span>${q.options[key]}</span>
+                </button>
+              `).join('')}
+
+              <button
+                type="button"
+                class="option-btn option-e ${chosen === 'E' ? 'selected' : ''}"
+                data-action="select-opt"
+                data-opt="E"
+              >
+                <span class="opt-key">E</span>
+                <span>અટેમ્પ્ટ નથી કરવું (Not Attempted — કોઈ નેગેટિવ માર્ક નહીં)</span>
+              </button>
+            </div>
+
+            <div class="q-nav-footer">
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button type="button" class="btn btn-outline" data-action="prev-q" ${state.currentIndex === 0 ? 'disabled style="opacity:.45;cursor:not-allowed;"' : ''}>
+                  ← પાછળનો પ્રશ્ન
+                </button>
+                <button type="button" class="btn btn-outline" data-action="clear-opt">
+                  જવાબ ભૂંસો
+                </button>
+              </div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                ${state.currentIndex < state.questions.length - 1
+                  ? `<button type="button" class="btn btn-primary" data-action="next-q">આગળનો પ્રશ્ન →</button>`
+                  : `<button type="button" class="btn btn-success" data-action="open-submit">✅ પેપર સબમિટ કરો</button>`
+                }
+              </div>
+            </div>
+          </section>
+
+          <aside class="palette-card">
+            <h3>🔢 પ્રશ્ન પેલેટ (Question Palette)</h3>
+            <div class="palette-grid">
+              ${state.questions.map((_, idx) => {
+                const ans = state.answers[idx];
+                let cls = '';
+                if (ans === 'E') cls = 'skipped-e';
+                else if (ans) cls = 'answered';
+                if (idx === state.currentIndex) cls += ' current';
+                return `<button type="button" class="pal-btn ${cls}" data-action="jump-q" data-idx="${idx}">${idx + 1}</button>`;
+              }).join('')}
+            </div>
+
+            <div class="palette-legend">
+              <div class="legend-row"><span class="dot" style="background:#22c55e;"></span> જવાબ આપેલ (A–D): <strong>${answeredCount}</strong></div>
+              <div class="legend-row"><span class="dot" style="background:#f59e0b;"></span> Option E (છોડેલ): <strong>${skippedECount}</strong></div>
+              <div class="legend-row"><span class="dot" style="background:#cbd5e1;"></span> બાકી (Unanswered): <strong>${state.questions.length - answeredCount - skippedECount}</strong></div>
+            </div>
+
+            <button type="button" class="btn btn-success" style="width:100%;" data-action="open-submit">
+              ✅ પેપર પૂર્ણ કરો અને પરિણામ જુઓ
+            </button>
+          </aside>
+        </main>
+      `;
+    }
+
+    function renderResult() {
+      const res = computeResult();
+      const { exam } = res;
+      const shiftLabel = state.activeShift === 'morning' ? '☀️ સવારનું પેપર (Morning)' : '🌙 સાંજનું પેપર (Evening)';
+      const otherShift = state.activeShift === 'morning' ? 'evening' : 'morning';
+      const otherShiftLabel = otherShift === 'morning' ? '☀️ સવારનું પેપર આપો' : '🌙 સાંજનું પેપર આપો';
+
+      const reviewItems = state.questions.map((q, idx) => {
+        const chosen = state.answers[idx];
+        const status = (!chosen || chosen === 'E') ? 'unattempted' : (chosen === q.ans ? 'correct' : 'wrong');
+        return { q, idx, chosen, status };
+      }).filter(item => state.reviewFilter === 'all' || item.status === state.reviewFilter);
+
+      return `
+        <header class="site-header">
+          <div class="header-inner">
+            <button type="button" class="brand" data-action="home">
+              <div class="brand-icon">📘</div>
+              <div>
+                <span class="brand-title">ગુજરાત ભરતી પેપર</span>
+                <span class="brand-sub">પરિણામ અને વિગતવાર સમજૂતી (Result & Solutions)</span>
+              </div>
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" data-action="home">🏠 હોમ પેજ</button>
+          </div>
+        </header>
+
+        <main class="result-wrap">
+          <!-- =========================================================
+               ADSENSE RESULT PAGE AD CODE GOES HERE (TOP OF RESULT)
+               Replace this placeholder div with <ins class="adsbygoogle">
+               ========================================================= -->
+          <div class="ad-box ad-banner-top" aria-label="Result Ad Placeholder">
+            <span class="ad-label">Advertisement</span>
+            <div class="ad-text">AdSense Ad Placeholder — Result Page Banner</div>
+            <div class="ad-size">Shown only AFTER exam submission (728×90 / Responsive)</div>
+          </div>
+
+          <section class="score-hero">
+            <div style="font-size:0.9rem; font-weight:700; color:#475569;">
+              ${exam.emoji} ${exam.guName} • ${shiftLabel}
+            </div>
+            ${state.autoSubmitted ? `<div style="margin-top:6px; color:#b91c1c; font-size:0.84rem; font-weight:700;">⏱️ સમય પૂર્ણ થતાં પેપર ઓટોમેટિક સબમિટ થયું છે.</div>` : ''}
+            <div class="score-big">${res.finalScore} / ${res.maxScore} ગુણ (${res.percentage}%)</div>
+            <div style="font-size:0.84rem; color:#475569;">
+              સાચા ગુણ: +${res.positiveMarks} | નેગેટિવ કપાત (${exam.negMark}/ખોટો જવાબ): -${res.negativeDeduction}
+            </div>
+
+            <div class="score-stats-grid">
+              <div class="res-stat good"><span class="val">${res.correct}</span><span class="lbl">સાચા જવાબ (Correct)</span></div>
+              <div class="res-stat bad"><span class="val">${res.wrong}</span><span class="lbl">ખોટા જવાબ (Wrong)</span></div>
+              <div class="res-stat skip"><span class="val">${res.unattempted}</span><span class="lbl">છોડેલા / Option E</span></div>
+              <div class="res-stat"><span class="val">-${res.negativeDeduction}</span><span class="lbl">નેગેટિવ માર્ક્સ</span></div>
+            </div>
+
+            <div class="result-actions">
+              <button type="button" class="btn btn-primary" data-action="home">🏠 હોમ પેજ પર જાઓ</button>
+              <button type="button" class="btn btn-outline" data-action="retry">🔄 આ જ પેપર ફરીથી આપો</button>
+              <button type="button" class="btn ${otherShift === 'morning' ? 'btn-morning' : 'btn-evening'}" data-action="start" data-exam="${exam.id}" data-shift="${otherShift}">
+                ${otherShiftLabel}
+              </button>
+            </div>
+          </section>
+
+          <div class="review-controls">
+            <h2 style="font-size:1.1rem; color:#0f172a;">📝 પ્રશ્નવાર ઉકેલ અને સમજૂતી (Question-by-Question Review)</h2>
+            <div class="filter-pills">
+              <button type="button" class="pill-btn ${state.reviewFilter === 'all' ? 'active' : ''}" data-action="rev-filter" data-rf="all">બધા (${state.questions.length})</button>
+              <button type="button" class="pill-btn ${state.reviewFilter === 'wrong' ? 'active' : ''}" data-action="rev-filter" data-rf="wrong">ખોટા (${res.wrong})</button>
+              <button type="button" class="pill-btn ${state.reviewFilter === 'correct' ? 'active' : ''}" data-action="rev-filter" data-rf="correct">સાચા (${res.correct})</button>
+              <button type="button" class="pill-btn ${state.reviewFilter === 'unattempted' ? 'active' : ''}" data-action="rev-filter" data-rf="unattempted">છોડેલા (${res.unattempted})</button>
+            </div>
+          </div>
+
+          ${reviewItems.length === 0 ? `
+            <div class="review-card" style="text-align:center; color:#475569;">આ ફિલ્ટરમાં કોઈ પ્રશ્ન નથી.</div>
+          ` : reviewItems.map(({ q, idx, chosen, status }) => {
+            const cardCls = status === 'correct' ? 'is-correct' : status === 'wrong' ? 'is-wrong' : 'is-skip';
+            const badge = status === 'correct'
+              ? `<span class="rev-status ok">✅ સાચો જવાબ (+${exam.marksPerQ})</span>`
+              : status === 'wrong'
+                ? `<span class="rev-status no">❌ ખોટો જવાબ (-${exam.negMark}) • તમારો વિકલ્પ: ${chosen}</span>`
+                : `<span class="rev-status sk">⚪ છોડેલ / Option E (0 ગુણ)</span>`;
+
+            return `
+              <article class="review-card ${cardCls}">
+                <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; align-items:center;">
+                  ${badge}
+                  <span class="q-subject-badge">${q.subject}</span>
+                </div>
+                <div style="font-weight:700; font-size:0.98rem; margin-top:4px;">પ્રશ્ન ${idx + 1}. ${q.q}</div>
+                <div class="rev-opts">
+                  ${['A', 'B', 'C', 'D'].map(k => {
+                    let cls = '';
+                    if (k === q.ans) cls = 'correct-ans';
+                    else if (k === chosen && chosen !== q.ans) cls = 'wrong-ans';
+                    return `<div class="rev-opt ${cls}"><strong>${k}.</strong> ${q.options[k]} ${k === q.ans ? '✓' : ''}</div>`;
+                  }).join('')}
+                </div>
+                <div class="exp-box">
+                  <strong>💡 સમજૂતી (Explanation):</strong> ${q.exp}
+                </div>
+              </article>
+            `;
+          }).join('')}
+
+          <!-- =========================================================
+               ADSENSE RESULT PAGE BOTTOM AD CODE GOES HERE
+               ========================================================= -->
+          <div class="ad-box" aria-label="Result Bottom Ad Placeholder" style="margin-top:16px;">
+            <span class="ad-label">Advertisement</span>
+            <div class="ad-text">AdSense Ad Placeholder — Result Page Bottom</div>
+            <div class="ad-size">Responsive Display Ad Unit</div>
+          </div>
+        </main>
+
+        ${renderFooter()}
+      `;
+    }
+
+    function renderFooter() {
+      return `
+        <footer class="site-footer">
+          <div class="footer-inner">
+            <div style="font-weight:800; color:#ffffff;">ગુજરાત ભરતી પેપર • Gujarat Bharti Paper</div>
+            <div class="footer-links">
+              <button type="button" class="footer-link-btn" data-action="modal" data-modal="about">અમારા વિશે (About)</button>
+              <button type="button" class="footer-link-btn" data-action="modal" data-modal="privacy">ગોપનીયતા નીતિ (Privacy Policy)</button>
+              <button type="button" class="footer-link-btn" data-action="modal" data-modal="disclaimer">અસ્વીકરણ (Disclaimer)</button>
+              <button type="button" class="footer-link-btn" data-action="modal" data-modal="contact">સંપર્ક (Contact)</button>
+            </div>
+            <div class="footer-note">
+              ⚠️ <strong>નોંધ:</strong> પરીક્ષાની પેટર્ન, ગુણભાર અને અભ્યાસક્રમ હંમેશા સંબંધિત ભરતી બોર્ડની સત્તાવાર જાહેરાત પરથી ચકાસી લેવા (<strong>Pattern verify from official notification</strong>). આ વેબસાઈટ માત્ર વિદ્યાર્થીઓના મફત અભ્યાસ અને પ્રેક્ટિસ માટે છે.
+            </div>
+          </div>
+        </footer>
+      `;
+    }
+
+    function renderModal() {
+      if (!state.modal) return '';
+
+      if (state.modal === 'submit') {
+        const answered = Object.values(state.answers).filter(v => v && v !== 'E').length;
+        const skippedE = Object.values(state.answers).filter(v => v === 'E').length;
+        const blank = state.questions.length - answered - skippedE;
+        return `
+          <div class="modal-backdrop" data-action="close-modal-bg">
+            <div class="modal-box">
+              <h3>✅ શું તમે પેપર સબમિટ કરવા માંગો છો?</h3>
+              <p>સબમિટ કર્યા પછી તમે તરત જ તમારો સ્કોર, સાચા જવાબ અને વિગતવાર સમજૂતી જોઈ શકશો.</p>
+              <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px; font-size:0.88rem;">
+                <div>• જવાબ આપેલ (A–D): <strong>${answered}</strong></div>
+                <div>• Option E પસંદ કરેલ: <strong>${skippedE}</strong></div>
+                <div>• ખાલી છોડેલા પ્રશ્નો: <strong>${blank}</strong></div>
+              </div>
+              <div class="modal-actions">
+                <button type="button" class="btn btn-outline" data-action="close-modal">પાછા જાઓ</button>
+                <button type="button" class="btn btn-success" data-action="confirm-submit">હા, સબમિટ કરો</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (state.modal === 'exit') {
+        return `
+          <div class="modal-backdrop" data-action="close-modal-bg">
+            <div class="modal-box">
+              <h3>⚠️ શું તમે ચાલુ પેપરમાંથી બહાર નીકળવા માંગો છો?</h3>
+              <p>જો તમે અત્યારે બહાર નીકળશો તો તમારા અત્યાર સુધીના પસંદ કરેલા જવાબો સાચવવામાં આવશે નહીં.</p>
+              <div class="modal-actions">
+                <button type="button" class="btn btn-outline" data-action="close-modal">પેપર ચાલુ રાખો</button>
+                <button type="button" class="btn btn-danger" data-action="home">હા, હોમ પેજ પર જાઓ</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (state.modal === 'syllabus') {
+        const ex = getExamById(state.syllabusExamId);
+        return `
+          <div class="modal-backdrop" data-action="close-modal-bg">
+            <div class="modal-box">
+              <h3>📖 ${ex.emoji} ${ex.guName} — અભ્યાસક્રમ અને પેટર્ન</h3>
+              <p><strong>ભરતી બોર્ડ:</strong> ${ex.board} (${ex.enName})</p>
+              <p><strong>પૂર્ણ પેપર:</strong> ${ex.fullQuestions} પ્રશ્નો | ${ex.fullMarks} ગુણ | ${ex.fullTimeMin} મિનિટ</p>
+              <p><strong>નેગેટિવ માર્કિંગ:</strong> ${ex.negLabel}</p>
+              <p><strong>પેટર્ન નોંધ:</strong> ${ex.patternNote}</p>
+              <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px; font-size:0.86rem; color:#334155;">
+                <strong>મુખ્ય વિષયો:</strong><br>${ex.syllabus}
+              </div>
+              <p style="font-size:0.78rem; margin-top:10px;">* કૃપા કરીને સત્તાવાર જાહેરાત (Official Notification) પરથી અંતિમ વિગતો ચકાસી લેવી.</p>
+              <div class="modal-actions">
+                <button type="button" class="btn btn-morning btn-sm" data-action="start" data-exam="${ex.id}" data-shift="morning">☀️ સવારનું પેપર</button>
+                <button type="button" class="btn btn-evening btn-sm" data-action="start" data-exam="${ex.id}" data-shift="evening">🌙 સાંજનું પેપર</button>
+                <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">બંધ કરો</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      const infoPages = {
+        about: {
+          title: 'અમારા વિશે (About Us)',
+          body: 'ગુજરાત ભરતી પેપર (Gujarat Bharti Paper) એ ગુજરાતની તમામ સરકારી સ્પર્ધાત્મક પરીક્ષાઓની તૈયારી કરતા વિદ્યાર્થીઓ માટેનું મફત ઓનલાઇન પ્રેક્ટિસ પ્લેટફોર્મ છે. અહીં દરરોજ સવારે અને સાંજે નવી અને જૂની પેટર્ન આધારિત મોક ટેસ્ટ આપવામાં આવે છે.'
+        },
+        privacy: {
+          title: 'ગોપનીયતા નીતિ (Privacy Policy)',
+          body: 'અમે વિદ્યાર્થીઓનો કોઈ વ્યક્તિગત ડેટા સર્વર પર એકત્રિત કરતા નથી. તમારા ટેસ્ટના સ્કોર ફક્ત તમારા જ બ્રાઉઝર (localStorage) માં સચવાય છે. ભવિષ્યમાં Google AdSense જાહેરાતો બતાવતી વખતે Google ની કૂકી નીતિ લાગુ પડશે (પેપર આપતી વખતે કોઈ જાહેરાત બતાવવામાં આવશે નહીં).'
+        },
+        disclaimer: {
+          title: 'અસ્વીકરણ (Disclaimer)',
+          body: 'આ કોઈ સરકારી વેબસાઈટ નથી અને કોઈપણ સરકારી બોર્ડ (GPRB, GSSSB, GPSSB, GPSC, SEB) સાથે જોડાયેલી નથી. પરીક્ષાની તારીખ, પેટર્ન અને અભ્યાસક્રમ માટે હંમેશા સત્તાવાર જાહેરાત (Official Notification / OJAS) ચકાસવી.'
+        },
+        contact: {
+          title: 'સંપર્ક (Contact Us)',
+          body: 'કોઈ પ્રશ્નમાં સુધારો સૂચવવા અથવા નવી ભરતીનું પેપર ઉમેરવા માટે તમે અહીં તમારું સત્તાવાર ઈમેઈલ (દા.ત. contact@yourdomain.in) ઉમેરી શકો છો.'
+        }
+      };
+      const info = infoPages[state.modal];
+      if (!info) return '';
+
+      return `
+        <div class="modal-backdrop" data-action="close-modal-bg">
+          <div class="modal-box">
+            <h3>${info.title}</h3>
+            <p>${info.body}</p>
+            <div class="modal-actions">
+              <button type="button" class="btn btn-primary" data-action="close-modal">સમજાઈ ગયું</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function render() {
+      const app = document.getElementById('app');
+      let html = '';
+      if (state.view === 'home') html = renderHome();
+      else if (state.view === 'exam') html = renderExam();
+      else if (state.view === 'result') html = renderResult();
+      app.innerHTML = html + renderModal();
+
+      // Re-focus search input smoothly if user is typing on home screen
+      const searchEl = document.getElementById('exam-search');
+      if (searchEl) {
+        searchEl.addEventListener('input', (e) => {
+          state.searchQuery = e.target.value;
+          const pos = e.target.selectionStart;
+          render();
+          const nextSearch = document.getElementById('exam-search');
+          if (nextSearch) {
+            nextSearch.focus();
+            nextSearch.setSelectionRange(pos, pos);
+          }
+        });
+      }
+    }
+
+    // 6. EVENT DELEGATION (All controls wired cleanly)
+    document.getElementById('app').addEventListener('click', (e) => {
+      const target = e.target.closest('[data-action]');
+      if (!target) return;
+      const action = target.getAttribute('data-action');
+
+      if (action === 'close-modal-bg' && e.target !== target) return;
+
+      switch (action) {
+        case 'home':
+          goHome();
+          break;
+        case 'filter':
+          state.categoryFilter = target.getAttribute('data-cat');
+          render();
+          break;
+        case 'start':
+          startPaper(target.getAttribute('data-exam'), target.getAttribute('data-shift'));
+          break;
+        case 'syllabus':
+          state.syllabusExamId = target.getAttribute('data-exam');
+          state.modal = 'syllabus';
+          render();
+          break;
+        case 'select-opt':
+          state.answers[state.currentIndex] = target.getAttribute('data-opt');
+          render();
+          break;
+        case 'clear-opt':
+          delete state.answers[state.currentIndex];
+          render();
+          break;
+        case 'prev-q':
+          if (state.currentIndex > 0) {
+            state.currentIndex -= 1;
+            render();
+          }
+          break;
+        case 'next-q':
+          if (state.currentIndex < state.questions.length - 1) {
+            state.currentIndex += 1;
+            render();
+          }
+          break;
+        case 'jump-q':
+          state.currentIndex = Number(target.getAttribute('data-idx'));
+          render();
+          break;
+        case 'open-submit':
+          state.modal = 'submit';
+          render();
+          break;
+        case 'confirm-submit':
+          finishExam(false);
+          break;
+        case 'open-exit':
+          state.modal = 'exit';
+          render();
+          break;
+        case 'retry':
+          startPaper(state.activeExamId, state.activeShift);
+          break;
+        case 'rev-filter':
+          state.reviewFilter = target.getAttribute('data-rf');
+          render();
+          break;
+        case 'modal':
+          state.modal = target.getAttribute('data-modal');
+          render();
+          break;
+        case 'close-modal':
+        case 'close-modal-bg':
+          state.modal = null;
+          render();
+          break;
+      }
+    });
+
+    // Initial render
+    render();
+  </script>
+</body>
+</html>

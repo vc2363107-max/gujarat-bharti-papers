@@ -1,0 +1,59 @@
+name: Daily Gujarat Bharti Papers
+
+on:
+  schedule:
+    # 00:30 UTC = 06:00 IST (Morning paper live before 07:00 IST)
+    # 12:30 UTC = 18:00 IST (Evening paper live before 19:00 IST)
+    - cron: "30 0 * * *"
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+    inputs:
+      exam:
+        description: "Exam id (all, constable, psi, cce, talati, gpsc, gsssb, tet, forest, gram_sevak, mphw_fhw, jr_clerk, other)"
+        required: true
+        default: "constable"
+      shift:
+        description: "morning or evening"
+        required: true
+        default: "morning"
+      count:
+        description: "Questions per paper (0 = full pattern count; use 5 for a quick test)"
+        required: true
+        default: "5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-papers
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Generate papers with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EXAM: ${{ inputs.exam }}
+          SHIFT: ${{ inputs.shift }}
+          COUNT: ${{ inputs.count }}
+        run: node scripts/generate-papers.mjs
+      - name: Commit generated papers
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No paper changes to commit"
+          else
+            git commit -m "Generate daily Bharti papers ($(date -u +%F))"
+            git push
+          fi

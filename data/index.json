@@ -1,11 +1,46 @@
 {
-  "updatedAt": "2026-12-30T20:26:01.590Z",
+  "updatedAt": "2026-12-31T07:15:13.907Z",
   "papers": [
+    {
+      "examId": "cce",
+      "date": "2026-12-31",
+      "shift": "evening",
+      "file": "data/cce/2026-12-31-evening.json",
+      "totalQuestions": 100
+    },
     {
       "examId": "cce",
       "date": "2026-12-31",
       "shift": "morning",
       "file": "data/cce/2026-12-31-morning.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "constable",
+      "date": "2026-12-31",
+      "shift": "evening",
+      "file": "data/constable/2026-12-31-evening.json",
+      "totalQuestions": 200
+    },
+    {
+      "examId": "gpsc",
+      "date": "2026-12-31",
+      "shift": "evening",
+      "file": "data/gpsc/2026-12-31-evening.json",
+      "totalQuestions": 200
+    },
+    {
+      "examId": "gram_sevak",
+      "date": "2026-12-31",
+      "shift": "evening",
+      "file": "data/gram_sevak/2026-12-31-evening.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "gsssb",
+      "date": "2026-12-31",
+      "shift": "evening",
+      "file": "data/gsssb/2026-12-31-evening.json",
       "totalQuestions": 100
     },
     {
@@ -25,6 +60,13 @@
     {
       "examId": "other",
       "date": "2026-12-31",
+      "shift": "evening",
+      "file": "data/other/2026-12-31-evening.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "other",
+      "date": "2026-12-31",
       "shift": "morning",
       "file": "data/other/2026-12-31-morning.json",
       "totalQuestions": 100
@@ -35,6 +77,20 @@
       "shift": "morning",
       "file": "data/psi/2026-12-31-morning.json",
       "totalQuestions": 200
+    },
+    {
+      "examId": "talati",
+      "date": "2026-12-31",
+      "shift": "evening",
+      "file": "data/talati/2026-12-31-evening.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "tet",
+      "date": "2026-12-31",
+      "shift": "evening",
+      "file": "data/tet/2026-12-31-evening.json",
+      "totalQuestions": 150
     }
   ]
 }

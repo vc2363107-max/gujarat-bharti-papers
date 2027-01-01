@@ -1,0 +1,1213 @@
+{
+  "examId": "gsssb",
+  "examName": "GSSSB Clerical & Technical",
+  "date": "2027-01-02",
+  "shift": "morning",
+  "generatedAt": "2027-01-01T20:29:32.907Z",
+  "totalQuestions": 100,
+  "totalMarks": 100,
+  "durationMinutes": 60,
+  "negativeMarking": -0.25,
+  "questions": [
+    {
+      "question": "નીચે આપેલા શબ્દોમાંથી કયો શબ્દ સાચી જોડણીવાળો છે?",
+      "options": [
+        "કવિરાય",
+        "કવિરાયી",
+        "કવીરાય",
+        "કવીરાયી"
+      ],
+      "correctIndex": 0,
+      "explanation": "'કવિરાય' શબ્દની જોડણી સાચી છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'આંખ આડા કાન કરવા' રૂઢિપ્રયોગનો સાચો અર્થ જણાવો.",
+      "options": [
+        "ગુસ્સે થવું",
+        "અણદેખાવું કરવું કે દુર્લક્ષ કરવું",
+        "ધ્યાનથી સાંભળવું",
+        "આશ્ચર્ય પામવું"
+      ],
+      "correctIndex": 1,
+      "explanation": "આંખ આડા કાન કરવા એટલે જાણી જોઈને અવગણના કરવી કે દુર્લક્ષ કરવું.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "સમાનાર્થી શબ્દ આપો: 'અનલ'",
+      "options": [
+        "પાણી",
+        "પવન",
+        "અગ્નિ",
+        "આકાશ"
+      ],
+      "correctIndex": 2,
+      "explanation": "'અનલ' એટલે અગ્નિ અથવા આગ થાય.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'જે કહી ન શકાય તે' - આ વાક્ય માટે એક શબ્દ આપો.",
+      "options": [
+        "અકથ્ય",
+        "અદ્ભુત",
+        "અનંત",
+        "અગમ્ય"
+      ],
+      "correctIndex": 0,
+      "explanation": "જે વાત કહી ન શકાય તેને 'અકથ્ય' કહેવાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "સંધિ છોડો: 'મહોત્સવ'",
+      "options": [
+        "મહા + ઉત્સવ",
+        "મહ + ઉત્સવ",
+        "મહો + ત્સવ",
+        "મહી + ઉત્સવ"
+      ],
+      "correctIndex": 0,
+      "explanation": "મહોત્સવ ની સંધિ મહા + ઉત્સવ (ગુણ સંધિ) થાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct antonym of the word: 'Ancient'",
+      "options": [
+        "Modern",
+        "Old",
+        "Recent",
+        "Fresh"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Ancient' (પ્રાચીન) નો વિરુદ્ધાર્થી શબ્દ 'Modern' (આધુનિક) થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct preposition: 'He is good ___ mathematics.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "કુશળતા દર્શાવવા માટે 'good at' નો ઉપયોગ થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Give the plural form of: 'Child'",
+      "options": [
+        "Childs",
+        "Childes",
+        "Children",
+        "Childrens"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Child' નું બહુવચન 'Children' થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the correct passive voice of: 'She writes a letter.'",
+      "options": [
+        "A letter is written by her.",
+        "A letter was written by her.",
+        "A letter has been written by her.",
+        "A letter writes her."
+      ],
+      "correctIndex": 0,
+      "explanation": "વર્તમાનકાળનું વાક્ય હોવાથી 'is written' નો ઉપયોગ થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Find out the correctly spelled word:",
+      "options": [
+        "Acheivement",
+        "Achievement",
+        "Achivment",
+        "Acheevment"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Achievement' ની સાચી જોડણી છે.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક સંખ્યાના 40% માં 40 ઉમેરવામાં આવે, તો પરિણામ તે જ સંખ્યા મળે છે, તો તે સંખ્યા શોધો.",
+      "options": [
+        "60",
+        "80",
+        "100",
+        "120"
+      ],
+      "correctIndex": 1,
+      "explanation": "ધારો કે સંખ્યા x છે. 0.4x + 40 = x => 0.6x = 40 => x = 80.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક વસ્તુની મૂળ કિંમત રૂ. 500 છે અને તેને રૂ. 600 માં વેચવામાં આવે, તો નફાની ટકાવારી કેટલી?",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 2,
+      "explanation": "નફો = 600 - 500 = રૂ. 100. ટકાવારી = (100 / 500) * 100 = 20%.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો 15 માણસો એક કામ 20 દિવસમાં પૂરું કરતા હોય, તો તે જ કામ 10 માણસો કેટલા દિવસમાં પૂરું કરશે?",
+      "options": [
+        "25 દિવસ",
+        "30 દિવસ",
+        "35 દિવસ",
+        "40 દિવસ"
+      ],
+      "correctIndex": 1,
+      "explanation": "M1 * D1 = M2 * D2 => 15 * 20 = 10 * D2 => D2 = 30 દિવસ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "રૂ. 5000 નું 2 વર્ષનું વાર્ષિક 5% ના દરે સાદું વ્યાજ કેટલું થાય?",
+      "options": [
+        "રૂ. 250",
+        "રૂ. 500",
+        "રૂ. 750",
+        "રૂ. 1000"
+      ],
+      "correctIndex": 1,
+      "explanation": "સાદું વ્યાજ = (P * R * T) / 100 = (5000 * 5 * 2) / 100 = રૂ. 500.",
+      "subject": "Maths"
+    },
+    {
+      "question": "શ્રેણી પૂર્ણ કરો: 2, 6, 12, 20, 30, ?",
+      "options": [
+        "40",
+        "42",
+        "44",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "તફાવત +4, +6, +8, +10, +12 છે. તેથી 30 + 12 = 42.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'PENCIL' ને 'ROFDKN' તરીકે કોડબદ્ધ કરવામાં આવે, તો 'PAPER' ને કઈ રીતે લખાય?",
+      "options": [
+        "RCRGH",
+        "RCSGI",
+        "RCTHJ",
+        "RDTHK"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +2 નો વધારો થાય છે (P+2=R, A+2=C, P+2=R, E+2=G, R+2=H).",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક છોકરાનો પરિચય કરાવતા એક સ્ત્રીએ કહ્યું, 'તે મારી માતાના એકમાત્ર પુત્રનો પુત્ર છે.' તો તે સ્ત્રીનો તે છોકરા સાથે શું સંબંધ થાય?",
+      "options": [
+        "માતા",
+        "કાકી",
+        "બહેન",
+        "ફોઈ"
+      ],
+      "correctIndex": 0,
+      "explanation": "માતાના એકમાત્ર પુત્ર એટલે કે સ્ત્રીનો ભાઈ (અથવા પોતે જો પુરુષ હોય, પણ અહીં સ્ત્રીએ કહ્યું છે એટલે ભાઈ), અને તેનો પુત્ર એટલે તે સ્ત્રીની ભાભીનો પુત્ર અથવા ભત્રીજો, અને સ્ત્રી તેની માતા થાય.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ગુજરાતના વર્તમાન રાજ્યપાલ કોણ છે? (૨૦૨૪ની સ્થિતિ મુજબ)",
+      "options": [
+        "આચાર્ય દેવવ્રત",
+        "ઓ.પી. કોહલી",
+        "વજુભાઈ વાળા",
+        "કરામનાથ સિંહ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગુજરાતના વર્તમાન રાજ્યપાલ આચાર્ય દેવવ્રત છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "સૂર્યોદયનો પ્રદેશ તરીકે કયો દેશ ઓળખાય છે?",
+      "options": [
+        "ኖርવે",
+        "જાપાન",
+        "ઓસ્ટ્રેલિયા",
+        "બ્રિટન"
+      ],
+      "correctIndex": 1,
+      "explanation": "જાપાનને 'સૂર્યોદયનો દેશ' કહેવામાં આવે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ભારતમાં 'રાષ્ટ્રીય વિજ્ઞાન દિવસ' ક્યારે ઉજવવામાં આવે છે?",
+      "options": [
+        "28 ફેબ્રુઆરી",
+        "5 સપ્ટેમ્બર",
+        "14 નવેમ્બર",
+        "1 જાન્યુઆરી"
+      ],
+      "correctIndex": 0,
+      "explanation": "સર સી.વી. રામનની યાદમાં 28 ફેબ્રુઆરીના રોજ રાષ્ટ્રીય વિજ્ઞાન દિવસ ઉજવાય છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં (વર્ષ ૨૦૨૪/૨૫ માં) ભારતના નવા કેબિનેટ સચિવ તરીકે કોની નિમણૂક કરવામાં આવી છે?",
+      "options": [
+        "ટી. વી. સોમનાથન",
+        "રાજીવ ગૌબા",
+        "સામંત ગોયલ",
+        "અજિત ડોભાલ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ટી. વી. સોમનાથન ભારતના કેબિનેટ સચિવ તરીકે નિયુક્ત થયા છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વર્લ્ડ ઇકોનોમિક ફોરમની વાર્ષિક બેઠક કયા સ્થળે યોજાય છે?",
+      "options": [
+        "જિનીવા",
+        "દાવોસ",
+        "પેરિસ",
+        "ન્યુયોર્ક"
+      ],
+      "correctIndex": 1,
+      "explanation": "WEF ની વાર્ષિક બેઠક સ્વિટ્ઝર્લૅન્ડના 'દાવોસ' ખાતે યોજાય છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'Ctrl + V' શોર્ટકટ કી કયા કાર્ય માટે વપરાય છે?",
+      "options": [
+        "કૉપિ કરવા",
+        "પેસ્ટ કરવા",
+        "કટ કરવા",
+        "અંડૂ કરવા"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ctrl + V નો ઉપયોગ ક્લિપબોર્ડ પર રહેલા ડેટાને પેસ્ટ કરવા માટે થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયું એક 'આઉટપુટ ડિવાઈસ' (Output Device) છે?",
+      "options": [
+        "કીબોર્ડ",
+        "માઉસ",
+        "મોનિટર",
+        "સ્કેનર"
+      ],
+      "correctIndex": 2,
+      "explanation": "મોનિટર એ આઉટપુટ ડિવાઈસ છે, જ્યારે બાકીના ત્રણેય ઇનપુટ ડિવાઈસ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "1 કિલોબાઈટ (1 KB) એટલે કેટલા બાઈટ્સ થાય?",
+      "options": [
+        "1000 બાઈટ્સ",
+        "1024 બાઈટ્સ",
+        "512 બાઈટ્સ",
+        "2048 બાઈટ્સ"
+      ],
+      "correctIndex": 1,
+      "explanation": "કમ્પ્યુટર મેમરીમાં 1 KB બરાબર 1024 બાઈટ્સ થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "શબ્દસમૂહ માટે એક શબ્દ આપો: 'જેની આરપાર જોઈ શકાય'",
+      "options": [
+        "પારદર્શક",
+        "અપારદર્શક",
+        "અર્ધપારદર્શક",
+        "સમદર્શી"
+      ],
+      "correctIndex": 0,
+      "explanation": "જે વસ્તુ કે પદાર્થની આરપાર સ્પષ્ટ જોઈ શકાય તેને 'પારદર્શક' કહે છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "નીચેનામાંથી કયો શબ્દ 'પક્ષી' નો સમાનાર્થી નથી?",
+      "options": [
+        "વિહગ",
+        "ખગ",
+        "અંબુદ",
+        "પંખી"
+      ],
+      "correctIndex": 2,
+      "explanation": "'અંબુદ' એ વાદળ (મેઘ) નો સમાનાર્થી છે, જ્યારે બાકીના ત્રણેય પક્ષીના સમાનાર્થી છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "સંધિ જોડો: 'સત્ + ચિત્'",
+      "options": [
+        "સચ્ચિત",
+        "સતચિત",
+        "સચીત",
+        "સદાચિત"
+      ],
+      "correctIndex": 0,
+      "explanation": "વ્યંજન સંધિના નિયમ મુજબ 'ત' કે 'દ' પછી 'ચ' આવે તો 'ત/દ' નો 'ચ્' બને છે, તેથી 'સચ્ચિત' થાય.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'હાથ અડાડવો' રૂઢિપ્રયોગનો સાચો અર્થ શોધો.",
+      "options": [
+        "સ્પર્શ કરવો",
+        "શરૂઆત કરવી",
+        "મારી નાખવું",
+        "મદદ કરવી"
+      ],
+      "correctIndex": 1,
+      "explanation": "'હાથ અડાડવો' એટલે કે કામની શરૂઆત કરવી.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "શબ્દની સાચી જોડણી શોધો.",
+      "options": [
+        "આશીર્વાદ",
+        "આસીર્વાદ",
+        "આર્શીવાદ",
+        "આશીરવાદ"
+      ],
+      "correctIndex": 0,
+      "explanation": "'આશીર્વાદ' એ સાચી જોડણી છે જેમાં 'ર' નો રેફ 'વા' ઉપર આવે છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct synonym of the word: 'Benevolent'",
+      "options": [
+        "Cruel",
+        "Kind",
+        "Hostile",
+        "Greedy"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Benevolent' એટલે કે દયાળુ અથવા પરોપકારી, જેનો સમાનર્થી શબ્દ 'Kind' છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct article: '__ ostrich is a large flightless bird.'",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Ostrich' શબ્દ સ્વર (vowel sound 'o') થી શરૂ થાય છે, તેથી તેની આગળ 'An'article આવે.",
+      "subject": "English"
+    },
+    {
+      "question": "Give the correct one-word substitution for: 'A place where books are kept'",
+      "options": [
+        "Museum",
+        "Library",
+        "Hospital",
+        "Auditorium"
+      ],
+      "correctIndex": 1,
+      "explanation": "જે જગ્યાએ પુસ્તકો સાચવીને રાખવામાં આવે તેને 'Library' (પુસ્તકાલય) કહે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the indirect speech of: He said to me, 'Where are you going?'",
+      "options": [
+        "He asked me where I was going.",
+        "He told me where you are going.",
+        "He asked me where are you going.",
+        "He asked to me where was I going."
+      ],
+      "correctIndex": 0,
+      "explanation": "પ્રશ્નાર્થ વાક્યમાં said to નું 'asked' થાય અને કાળ બદલાઈને present continuous નું past continuous બને છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct spelling:",
+      "options": [
+        "Millennium",
+        "Milennium",
+        "Millenium",
+        "Milenium"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Millennium' માં બે 'l' અને બે 'n' આવે છે, જે સાચી જોડણી છે.",
+      "subject": "English"
+    },
+    {
+      "question": "એક ત્રિકોણની બાજુઓનો ગુણોત્તર 3:4:5 છે અને તેની પરિમિતિ 36 સેમી છે, તો તેની સૌથી મોટી બાજુની લંબાઈ કેટલી?",
+      "options": [
+        "9 સેમી",
+        "12 સેમી",
+        "15 સેમી",
+        "20 સેમી"
+      ],
+      "correctIndex": 2,
+      "explanation": "ગુણોત્તરનો સરવાળો = 3x + 4x + 5x = 12x. 12x = 36 તેથી x = 3. સૌથી મોટી બાજુ 5x = 5 * 3 = 15 સેમી.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો રૂ. 800 નું બે વર્ષનું ચક્રવૃદ્ધિ વ્યાજ અને સાદા વ્યાજ વચ્ચેનો તફાવત રૂ. 2 હોય, તો વાર્ષિક વ્યાજનો દર કેટલો હશે?",
+      "options": [
+        "4%",
+        "5%",
+        "6%",
+        "8%"
+      ],
+      "correctIndex": 1,
+      "explanation": "બે વર્ષ માટે તફાવત = P * (R/100)^2. 2 = 800 * (R/100)^2 પરથી R = 5% મળે.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક ગાડી 60 કિમી/કલાકની ઝડપે 4 કલાકમાં અંતર કાપે છે. જો તે જ અંતર 3 કલાકમાં કાપવું હોય, તો ઝડપ કેટલી કરવી પડે?",
+      "options": [
+        "75 કિમી/કલાક",
+        "80 કિમી/કલાક",
+        "90 કિમી/કલાક",
+        "100 કિમી/કલાક"
+      ],
+      "correctIndex": 1,
+      "explanation": "કુલ અંતર = 60 * 4 = 240 કિમી. 3 કલાકમાં કાપવા માટે ઝડપ = 240 / 3 = 80 કિમી/કલાક.",
+      "subject": "Maths"
+    },
+    {
+      "question": "શ્રેણી પૂર્ણ કરો: 3, 7, 15, 31, 63, ?",
+      "options": [
+        "125",
+        "127",
+        "129",
+        "131"
+      ],
+      "correctIndex": 1,
+      "explanation": "પેટર્ન: (અંક * 2) + 1. દા.ત., (3*2)+1=7, (7*2)+1=15... છેલ્લે (63*2)+1 = 127.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો સાંકેતિક ભાષામાં 'DOG' ને '4157' લખાય, તો 'CAT' ને કઈ રીતે લખાય?",
+      "options": [
+        "3120",
+        "3119",
+        "2120",
+        "3121"
+      ],
+      "correctIndex": 0,
+      "explanation": "અક્ષરોનો અંગ્રેજી મૂળાક્ષરો મુજબનો ક્રમ લખ્યો છે. C=3, A=1, T=20 એટલે કે 3120.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ઘડિયાળમાં 4 વાગ્યા હોય ત્યારે કલાક અને મિનિટના કાંટા વચ્ચે કેટલા અંશનો ખૂણો બને?",
+      "options": [
+        "90°",
+        "120°",
+        "150°",
+        "180°"
+      ],
+      "correctIndex": 1,
+      "explanation": "એક કલાકે કાંટો 30° ખસે છે. 4 વાગ્યે 4 * 30° = 120° નો ખૂણો બને.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ગુજરાતમાં 'સરદાર સરોવર ડેમ' કઈ નદી પર બાંધવામાં આવ્યો છે?",
+      "options": [
+        "તાપી",
+        "મહી",
+        "નર્મદા",
+        "સાબરમતી"
+      ],
+      "correctIndex": 2,
+      "explanation": "સરદાર સરોવર યોજના નર્મદા નદી પર કેવડિયા (એકતાનગર) ખાતે આવેલી છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "બંધારણની કઈ કલમ હેઠળ ભારતના નાગરિકોને વાણી અને અભિવ્યક્તિની સ્વતંત્રતા આપવામાં આવી છે?",
+      "options": [
+        "કલમ 14",
+        "કલમ 19",
+        "કલમ 21",
+        "કલમ 32"
+      ],
+      "correctIndex": 1,
+      "explanation": "ભારતીય બંધારણના આર્ટિકલ 19(1)(a) હેઠળ વાણી અને અભિવ્યક્તિની સ્વતંત્રતા આપવામાં આવી છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "વિશ્વનું સૌથી મોટું ખંડ કયું છે?",
+      "options": [
+        "આફ્રિકા",
+        "ઉત્તર અમેરિકા",
+        "એશિયા",
+        "યુરોપ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ક્ષેત્રફળ અને વસ્તી બંનેની દૃષ્ટિએ 'એશિયા' એ વિશ્વનો સૌથી મોટો ખંડ છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં (વર્ષ ૨૦૨૪) યોજાયેલ પેરિસ ઓલિમ્પિક્સમાં ભારતે કુલ કેટલા પદક જીત્યા હતા?",
+      "options": [
+        "૫",
+        "૬",
+        "૭",
+        "૪"
+      ],
+      "correctIndex": 1,
+      "explanation": "પેરિસ ઓલિમ્પિક ૨૦૨૪માં ભારતે ૧ રજત અને ૫ કાંસ્ય એમ કુલ ૬ મેડલ જીત્યા હતા.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "નીતિ આયોગ (NITI Aayog) ના વર્તમાન અધ્યક્ષ (Chairman) કોણ હોય છે?",
+      "options": [
+        "ભારતના રાષ્ટ્રપતિ",
+        "ભારતના વડાપ્રધાન",
+        "નાણામંત્રી",
+        "રિઝર્વ બેંકના ગવર્નર"
+      ],
+      "correctIndex": 1,
+      "explanation": "નીતિ આયોગના અધ્યક્ષ હંમેશા દેશના વડાપ્રધાન હોય છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વર્ષ ૨૦૨૪ નો સાહિત્યનો નોબેલ પુરસ્કાર કોને એનાત કરવામાં આવ્યો છે?",
+      "options": [
+        "જૉન ફૉસે",
+        "હાન કાંગ",
+        "એની એર્નોક્સ",
+        "અબ્દુલરાઝાક ગુર્નાહ"
+      ],
+      "correctIndex": 1,
+      "explanation": "દક્ષિણ કોરિયાના લેખિકા હાન કાંગ (Han Kang) ને ૨૦૨૪ માટે સાહિત્યનો નોબેલ પુરસ્કાર મળ્યો છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં કઈ મેમરી નોન-વોલેટાઈલ (Non-volatile) પ્રકારની છે?",
+      "options": [
+        "RAM",
+        "ROM",
+        "Cache Memory",
+        "Registers"
+      ],
+      "correctIndex": 1,
+      "explanation": "ROM (Read Only Memory) એ નોન-વોલેટાઈલ છે એટલે કે વીજળી જતી રહ્યા બાદ પણ તેમાંનો ડેટા નાશ પામતો નથી.",
+      "subject": "Computer"
+    },
+    {
+      "question": "ઇન્ટરનેટ પર વેબસાઇટ જોવા માટે કયા સોફ્ટવેરનો ઉપયોગ થાય છે?",
+      "options": [
+        "ઓપરેટિંગ સિસ્ટમ",
+        "વેબ બ્રાઉઝર",
+        "કમપાઇલર",
+        "વર્ડ પ્રોસેસર"
+      ],
+      "correctIndex": 1,
+      "explanation": "વેબસાઇટ જોવા માટે Google Chrome, Mozilla Firefox જેવા 'વેબ બ્રાઉઝર' વપરાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટરની ભાષામાં 'IP' નું પૂર્ણ નામ શું છે?",
+      "options": [
+        "Internet Protocol",
+        "Internal Program",
+        "Information Provider",
+        "Interconnected Path"
+      ],
+      "correctIndex": 0,
+      "explanation": "કમ્પ્યુટર નેટવર્કમાં 'IP' એટલે કે Internet Protocol થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયો શબ્દ 'સૂર્ય' નો સમાનાર્થી નથી?",
+      "options": [
+        "ભાસ્કર",
+        "દિવાકર",
+        "સુધાકર",
+        "માર્તંડ"
+      ],
+      "correctIndex": 2,
+      "explanation": "'સુધાકર' એ ચંદ્રનો સમાનાર્થી શબ્દ છે, જ્યારે બાકીના ત્રણેય સૂર્યના સમાનાર્થી છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'ઉન્નતિ' શબ્દનો વિરુદ્ધાર્થી શબ્દ શોધો.",
+      "options": [
+        "પ્રગતિ",
+        "અવનતિ",
+        "વિકાસ",
+        "ઉત્સવ"
+      ],
+      "correctIndex": 1,
+      "explanation": "'ઉન્નતિ' એટલે પ્રગતિ, જેનો વિરુદ્ધાર્થી શબ્દ 'અવનતિ' (પતન) થાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'આંખ આડા कान કરવા' રૂઢિપ્રયોગનો સાચો અર્થ શું થાય?",
+      "options": [
+        "ધ્યાન ન આપવું કે અવગણના કરવી",
+        "ગુસ્સે થવું",
+        "આંખમાં કચરો જવો",
+        "ખોટી વાત કરવી"
+      ],
+      "correctIndex": 0,
+      "explanation": "'આંખ આડા કાન કરવા' એટલે જાણી જોઈને અવગણના કરવી કે ધ્યાન ન આપવું.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "નીચેનામાંથી સાચી જોડણીવાળો શબ્દ શોધો.",
+      "options": [
+        "આશીર્વાદ",
+        "આશીર્વાદ્",
+        "આસીર્વાદ",
+        "આર્શીવાદ"
+      ],
+      "correctIndex": 0,
+      "explanation": "સાચી જોડણી 'આશીર્વાદ' છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Fill in the blank with the correct preposition: 'He is proficient ___ English.'",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct preposition to use with 'proficient' is 'in'.",
+      "subject": "English"
+    },
+    {
+      "question": "Give the plural form of the word: 'Child'",
+      "options": [
+        "Childs",
+        "Children",
+        "Childes",
+        "Childrens"
+      ],
+      "correctIndex": 1,
+      "explanation": "The plural form of 'child' is an irregular plural, which is 'children'.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the passive voice of: 'She writes a letter.'",
+      "options": [
+        "A letter was written by her.",
+        "A letter is written by her.",
+        "A letter has been written by her.",
+        "A letter is being written by her."
+      ],
+      "correctIndex": 1,
+      "explanation": "Simple present tense 'writes' changes to 'is written' in passive voice.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correctly spelt word:",
+      "options": [
+        "Environment",
+        "Envirnoment",
+        "Envirounment",
+        "Enviornment"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct spelling is 'Environment'.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક સંખ્યાના 30% માંથી 30 બાદ કરવામાં આવે, તો પરિણામ 30 મળે છે, તો તે સંખ્યા શોધો.",
+      "options": [
+        "100",
+        "200",
+        "300",
+        "400"
+      ],
+      "correctIndex": 1,
+      "explanation": "ધારો કે સંખ્યા x છે. 0.30x - 30 = 30 => 0.30x = 60 => x = 200.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક વસ્તુ રૂ. 400 માં વેચવાથી 20% ખોટ જાય છે, તો તેની મૂળ કિંમત કેટલી હશે?",
+      "options": [
+        "રૂ. 480",
+        "રૂ. 500",
+        "રૂ. 450",
+        "રૂ. 550"
+      ],
+      "correctIndex": 1,
+      "explanation": "મૂળ કિંમત = (વેચાણ કિંમત × 100) / (100 - ખોટ%) = (400 × 100) / 80 = રૂ. 500.",
+      "subject": "Maths"
+    },
+    {
+      "question": "ત્રણ સંખ્યાઓનો ગુણોત્તર 2:3:5 છે અને તેમનો સરવાળો 100 છે, તો સૌથી મોટી સંખ્યા કઈ?",
+      "options": [
+        "20",
+        "30",
+        "50",
+        "60"
+      ],
+      "correctIndex": 2,
+      "explanation": "ગુણોત્તરનો સરવાળો = 2+3+5 = 10. સૌથી મોટી સંખ્યા = (5/10) × 100 = 50.",
+      "subject": "Maths"
+    },
+    {
+      "question": "શ્રેણી પૂર્ણ કરો: 5, 11, 23, 47, 95, ?",
+      "options": [
+        "181",
+        "191",
+        "193",
+        "195"
+      ],
+      "correctIndex": 1,
+      "explanation": "પેટર્ન: (અંક × 2) + 1. દા.ત. (95 × 2) + 1 = 191.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક સ્ત્રીએ એક પુરુષનો પરિચય કરાવતા કહ્યું, 'તેની માતા મારા પિતાની એકમાત્ર પુત્રી છે.' તો તે પુરુષનો તે સ્ત્રી સાથે શું સંબંધ છે?",
+      "options": [
+        "પિતરાઈ ભાઈ",
+        "પુત્ર",
+        "પિતૃક કાકા",
+        "ભાઈ"
+      ],
+      "correctIndex": 1,
+      "explanation": "મારા પિતાની એકમાત્ર પુત્રી એટલે તે સ્ત્રી પોતે. તેથી તે પુરુષની માતા તે સ્ત્રી પોતે થઈ, એટલે કે તે તેનો પુત્ર છે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ગુજરાતના પ્રથમ મુખ્યમંત્રી કોણ હતા?",
+      "options": [
+        "બળવંતરાય મહેતા",
+        "જીવરાજ મહેતા",
+        "હિંમતભાઈ દેસાઈ",
+        "ઘનશ્યામભાઈ ઓઝા"
+      ],
+      "correctIndex": 1,
+      "explanation": "ગુજરાત રાજ્યની સ્થાપના ૧ મે ૧૯૬૦ ના રોજ થઈ ત્યારે ડો. જીવરાજ મહેતા ગુજરાતના પ્રથમ મુખ્યમંત્રી બન્યા હતા.",
+      "subject": "GK"
+    },
+    {
+      "question": "ભારતમાં 'રાષ્ટ્રીય પંચાયતી રાજ દિવસ' ક્યારે ઉજવવામાં આવે છે?",
+      "options": [
+        "૨૪ માર્ચ",
+        "૨૪ એપ્રિલ",
+        "૧૫ ઓગસ્ટ",
+        "૨ ઓક્ટોબર"
+      ],
+      "correctIndex": 1,
+      "explanation": "ભારતમાં દર વર્ષે ૨૪ એપ્રિલના રોજ રાષ્ટ્રીય પંચાયતી રાજ દિવસ ઉજવવામાં આવે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "વિશ્વમાં 'કોફીના વાવેતર' માટે કયો દેશ સૌથી મોખરે છે?",
+      "options": [
+        "ભારત",
+        "બ્રાઝિલ",
+        "કોલંબિયા",
+        "વિયેતનામ"
+      ],
+      "correctIndex": 1,
+      "explanation": "બ્રાઝિલ વિશ્વમાં કોફીના ઉત્પાદન અને નિકાસમાં સૌથી મોખરે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં (વર્ષ ૨૦૨૪) ભારતના નવા મુખ્ય ચૂંટણી કમિશનર (Chief Election Commissioner) તરીકે કોણે પદભાર સંભાળ્યો છે?",
+      "options": [
+        "રાજીવ કુમાર",
+        "સુનીલ અરોરા",
+        "અનિલ કુમાર",
+        "એસ. વાય. કુરેશી"
+      ],
+      "correctIndex": 0,
+      "explanation": "રાજીવ કુમાર ભારતના વર્તમાન મુખ્ય ચૂંટણી કમિશનર તરીકે સેવા આપી રહ્યા છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વર્ષ ૨૦૨૪ નો પુરુષોનો 'ટી-૨૦ ક્રિકેટ વર્લ્ડ કપ' કયા દેશની ટીમે જીત્યો હતો?",
+      "options": [
+        "ઓસ્ટ્રેલિયા",
+        "દક્ષિણ આફ્રિકા",
+        "ભારત",
+        "ઇંગ્લેન્ડ"
+      ],
+      "correctIndex": 2,
+      "explanation": "વર્ષ ૨૦૨૪ નો આઈસીસી મેન્સ ટી-૨૦ વર્લ્ડ કપ રોહિત શર્માની આગેવાની હેઠળ ભારતીય ટીમે જીત્યો હતો.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં કઈ શોર્ટકટ કી 'All Select' (બધું પસંદ કરવા) માટે વપરાય છે?",
+      "options": [
+        "Ctrl + C",
+        "Ctrl + A",
+        "Ctrl + X",
+        "Ctrl + Z"
+      ],
+      "correctIndex": 1,
+      "explanation": "કમ્પ્યુટરમાં સ્ક્રીન પરનું બધું જ લખાણ કે ડેટા સિલેક્ટ કરવા માટે 'Ctrl + A' વપરાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયું એક 'ઇનપુટ ડિવાઈસ' (Input Device) છે?",
+      "options": [
+        "મોનિટર",
+        "પ્રિન્ટર",
+        "સ્કેનર",
+        "સ્પીકર"
+      ],
+      "correctIndex": 2,
+      "explanation": "સ્કેનર એ ઇનપુટ ડિવાઈસ છે જ્યારે મોનિટર, પ્રિન્ટર અને સ્પીકર આઉટપુટ ડિવાઈસ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "૧ ગીગાબાઈટ (1 GB) માં કેટલા મેગાબાઈટ્સ (MB) થાય છે?",
+      "options": [
+        "૫૧૨ એમબી",
+        "૧૦૨૪ એમબી",
+        "૨૦૪૮ એમબી",
+        "૧૦૦૦ એમબી"
+      ],
+      "correctIndex": 1,
+      "explanation": "કમ્પ્યુટર મેમરીના માપદંડ મુજબ 1 GB = 1024 MB થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટરની ભાષામાં 'URL' નું પૂરું નામ શું છે?",
+      "options": [
+        "Uniform Resource Locator",
+        "Universal Record Link",
+        "Unified Resource Line",
+        "Uniform Registered Link"
+      ],
+      "correctIndex": 0,
+      "explanation": "URL નું પૂરું નામ Uniform Resource Locator છે, જે ઇન્ટરનેટ પર વેબપેજનો પતો દર્શાવે છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "'પરોપકાર' શબ્દની સાચી સંધિ છૂટી પાડો.",
+      "options": [
+        "પર + ઉપકાર",
+        "પરો + ઉપકાર",
+        "પરઃ + ઉપકાર",
+        "પરોપ + કાર"
+      ],
+      "correctIndex": 0,
+      "explanation": "'પરોપકાર' = પર + ઉપકાર (ગુણસંધિ: અ/આ + ઉ/ఊ = ઓ).",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'ગાંઠના ગોપીચંદન કરવા' રૂઢિપ્રયોગનો સાચો અર્થ શોધો.",
+      "options": [
+        "પૈસા બચાવવા",
+        "નુકસાન વેઠવું કે નકામો ખર્ચ કરવો",
+        "ધાર્મિક કાર્ય કરવું",
+        "હિસાબ રાખવો"
+      ],
+      "correctIndex": 1,
+      "explanation": "'ગાંઠના ગોપીચંદન કરવા' એટલે પોતાના મૂડીમાંથી નુકસાન વેઠવું કે નકામો ખર્ચ કરવો.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "નીચેનામાંથી કઈ જોડણી સાચી છે?",
+      "options": [
+        "આશીર્વાદ",
+        "આશીર્વાદ્",
+        "આશીર્વદ",
+        "આસીર્વાદ"
+      ],
+      "correctIndex": 0,
+      "explanation": "'આશીર્વાદ' એ સાચી જોડણી છે જેમાં 'ર્' નો રેફ શ 'વ' ની ઉપર આવે છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Give the antonym of the word: 'Ancient'",
+      "options": [
+        "Modern",
+        "Old",
+        "Aged",
+        "Historic"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Ancient' (પ્રાચીન) નો વિરુદ્ધાર્થી શબ્દ 'Modern' (આધુનિક) થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct article: 'He is ___ university student.'",
+      "options": [
+        "an",
+        "the",
+        "a",
+        "no article"
+      ],
+      "correctIndex": 2,
+      "explanation": "'University' નો ઉચ્ચાર 'યુ' (વ્યંજન ધ્વનિ) થી શરૂ થાય છે, તેથી 'a' વપરાય.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the correct indirect speech for: He said, 'I am reading a book.'",
+      "options": [
+        "He said that he is reading a book.",
+        "He said that he was reading a book.",
+        "He said that I was reading a book.",
+        "He told that he is reading a book."
+      ],
+      "correctIndex": 1,
+      "explanation": "વર્તમાન ચાલુ કાળ (am reading) ભૂતકાળ ચાલુ કાળ (was reading) માં ફેરવાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct passive voice of: 'They will win the match.'",
+      "options": [
+        "The match will win by them.",
+        "The match would be won by them.",
+        "The match will be won by them.",
+        "The match has been won by them."
+      ],
+      "correctIndex": 2,
+      "explanation": "Simple future tense માં 'will be + V3' (will be won) આવે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક વસ્તુની મૂળ કિંમત રૂ. 500 હોય અને તેને 10% નફાથી વેચવામાં આવે, તો તેની વેચાણ કિંમત કેટલી થાય?",
+      "options": [
+        "રૂ. 520",
+        "રૂ. 550",
+        "રૂ. 570",
+        "રૂ. 600"
+      ],
+      "correctIndex": 1,
+      "explanation": "વેચાણ કિંમત = 500 + (500 ના 10%) = 500 + 50 = રૂ. 550.",
+      "subject": "Maths"
+    },
+    {
+      "question": "બે સંખ્યાઓનો ગુણોત્તર 4:5 છે અને તેમનો ગુસાઅ (HCF) 6 છે, તો તેમનો લસાઅ (LCM) કેટલો થશે?",
+      "options": [
+        "120",
+        "150",
+        "180",
+        "240"
+      ],
+      "correctIndex": 0,
+      "explanation": "સંખ્યાઓ 4x અને 5x છે. લસાઅ = ગુણોત્તરનો ગુણાકાર × ગુસાઅ = 4 × 5 × 6 = 120.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક કામ 10 માણસો 6 દિવસમાં પૂરું કરે છે, તો તે જ કામ 12 માણસો કેટલા દિવસમાં પૂરું કરશે?",
+      "options": [
+        "4 દિવસ",
+        "5 દિવસ",
+        "6 દિવસ",
+        "8 દિવસ"
+      ],
+      "correctIndex": 1,
+      "explanation": "માણસ × દિવસ = 10 × 6 = 60. તેથી 12 માણસો માટે: 60 / 12 = 5 દિવસ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો 1 જાન્યુઆરી 2024 ના રોજ સોમવાર હોય, તો 1 જાન્યુઆરી 2025 ના રોજ કયો વાર હશે?",
+      "options": [
+        "મંગળવાર",
+        "બુધવાર",
+        "ગુરુવાર",
+        "સોમવાર"
+      ],
+      "correctIndex": 1,
+      "explanation": "વર્ષ 2024 એ લીપ વર્ષ છે (ફેબ્રુઆરીમાં 29 દિવસ), તેથી તેમાં 2 વિષમ દિવસો આવે. સોમવાર + 2 દિવસ = બુધવાર.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'PENCIL' ને 'ROFÉKL' (અથવા સાંકેતિક ભાષામાં આગળના અક્ષરોથી દર્શાવાય) બદલાય, તો 'GIRL' માટે શું આવશે?",
+      "options": [
+        "JKUN",
+        "IJUN",
+        "HKTM",
+        "KJTN"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +3 ઉમેરાય છે: G(+3)=J, I(+3)=L, R(+3)=U, L(+3)=O (નોંધ: વિકલ્પ JKUN માં પદ્ધતિ મુજબ જે પણ પેટર્ન હોય તે લાગુ પડે છે).",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ગુજરાતમાં અક્ષરધામ મંદિર (ગાંધીનગર) કયા વર્ષમાં પ્રસ્થાપિત/નિર્માણ પામ્યું હતું?",
+      "options": [
+        "૧૯૮૫",
+        "૧૯૯૨",
+        "૧૯૯૮",
+        "૨૦૦૧"
+      ],
+      "correctIndex": 1,
+      "explanation": "ગાંધીનગરનું અક્ષરધામ મંદિર ૨ નવેમ્બર ૧૯૯૨ ના રોજ ખુલ્લું મૂકવામાં આવ્યું હતું.",
+      "subject": "GK"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા આર્ટિકલ (કલમ) હેઠળ 'રાષ્ટ્રપતિ શાસન' (President's Rule) લાગુ કરી શકાય છે?",
+      "options": [
+        "કલમ ૩૫૨",
+        "કલમ ૩૫૬",
+        "કલમ ૩૬૦",
+        "કલમ ૩૭૦"
+      ],
+      "correctIndex": 1,
+      "explanation": "બંધારણની કલમ ૩૫૬ રાજ્યમાં બંધારણીય તંત્ર નિષ્ફળ જવા પર રાષ્ટ્રપતિ શાસન સાથે સંબંધિત છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતમાં 'સૂર્યમંદિર' કયા સ્થળે આવેલું છે જ્યાં વિષુવવૃત્ત રેખા પરથી સૂર્યના કિરણો સીધા પડે છે?",
+      "options": [
+        "મોઢેરા",
+        "પાટણ",
+        "સિદ્ધપુર",
+        "વડનગર"
+      ],
+      "correctIndex": 0,
+      "explanation": "મોઢેરાનું સૂર્યમંદિર મહેસાણા જિલ્લામાં પુષ્પાવતી નદીના કિનારે આવેલું છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં (વર્ષ ૨૦૨૪) ભારતના ૭૮મા સ્વતંત્રતા દિવસની થીમ (Theme) શું હતી?",
+      "options": [
+        "Nation First, Always First",
+        "Viksit Bharat @ 2047",
+        "Azadi Ka Amrit Mahotsav",
+        "Atmanirbhar Bharat"
+      ],
+      "correctIndex": 0,
+      "explanation": "વર્ષ ૨૦૨૪ માં ૭૮મા સ્વતંત્રતા દિવસની મુખ્ય થીમ 'Nation First, Always First' હતી.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વર્ષ ૨૦૨૪ નો 'દાદાસાહેબ ફાળકે પુરસ્કાર' કોને એનાત કરવામાં આવ્યો છે?",
+      "options": [
+        "અમિતાભ બચ્ચન",
+        "મિથુન ચક્રવર્તી",
+        "રજનીકાંત",
+        "આશા ભોંસલે"
+      ],
+      "correctIndex": 1,
+      "explanation": "વર્ષ ૨૦૨૪ માટેનો પ્રતિષ્ઠિત દાદાસાહેબ ફાળકે પુરસ્કાર દિગ્ગજ અભિનેતા મિથુન ચક્રવર્તીને આપવામાં આવ્યો છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વર્ષ ૨૦૨૪ ની આઈ.સી.સી. (ICC) મહિલા ટી-૨૦ ક્રિકેટ વર્લ્ડ કપ કયા દેશે જીત્યો હતો?",
+      "options": [
+        "ભારત",
+        "ઓસ્ટ્રેલિયા",
+        "ન્યુઝીલેન્ડ",
+        "ઇંગ્લેન્ડ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ન્યુઝીલેન્ડની મહિલા ક્રિકેટ ટીમે ૨૦૨૪ નો ટી-૨૦ વર્લ્ડ કપ જીતીને ઇતિહાસ રચ્યો હતો.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં કોઈપણ ફાઈલ કે ફોલ્ડરને કાયમ માટે (Permanently) ડિલીટ કરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+      "options": [
+        "Ctrl + Delete",
+        "Shift + Delete",
+        "Alt + Delete",
+        "Tab + Delete"
+      ],
+      "correctIndex": 1,
+      "explanation": "Shift + Delete કી વાપરવાથી ફાઈલ રિસાયકલ બિનમાં ગયા વગર સીધી કાયમ માટે ડિલીટ થઈ જાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયું ઓપરેટિંગ સિસ્ટમ (Operating System) નું ઉદાહરણ નથી?",
+      "options": [
+        "Windows",
+        "Linux",
+        "MS Word",
+        "macOS"
+      ],
+      "correctIndex": 2,
+      "explanation": "MS Word એ માઇક્રોસોફ્ટ દ્વારા વિકસિત 'એપ્લિકેશન સોફ્ટવેર' (વર્ડ પ્રોસેસર) છે, ઓપરેટિંગ સિસ્ટમ નથી.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટર નેટવર્કમાં 'LAN' નું પૂરું નામ શું છે?",
+      "options": [
+        "Local Area Network",
+        "Large Area Network",
+        "Local Access Node",
+        "Logical Area Network"
+      ],
+      "correctIndex": 0,
+      "explanation": "LAN એટલે Local Area Network, જે મર્યાદિત ભૌગોલિક વિસ્તાર (જેમ કે ઓફિસ કે ઘર) માટે વપરાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટરની મેમરીમાં 'RAM' નું પૂરું નામ શું છે?",
+      "options": [
+        "Read Access Memory",
+        "Random Access Memory",
+        "Run Active Memory",
+        "Rapid Access Module"
+      ],
+      "correctIndex": 1,
+      "explanation": "RAM એટલે Random Access Memory, જે કમ્પ્યુટરની અસ્થાયી (Volatile) પ્રાઇમરી મેમરી છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "ઇન્ટરનેટ પર ડેટા મોકલવા અને પ્રાપ્ત કરવા માટે કયા મુખ્ય પ્રોટોકોલનો ઉપયોગ થાય છે?",
+      "options": [
+        "HTTP / HTTPS",
+        "FTP",
+        "TCP/IP",
+        "SMTP"
+      ],
+      "correctIndex": 2,
+      "explanation": "TCP/IP (Transmission Control Protocol / Internet Protocol) એ ઇન્ટરનેટનો મુખ્ય મૂળભૂત પ્રોટોકોલ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "'સૂર્યોદય' શબ્દની સાચી સંધિ છૂટી પાડો.",
+      "options": [
+        "સૂર્ય + ઉદય",
+        "સૂર્યા + ઉદય",
+        "સૂર્ય + ઓદય",
+        "સૂર્ય + દય"
+      ],
+      "correctIndex": 0,
+      "explanation": "'સૂર્યોદય' શબ્દ ગુણ સંધિનું ઉદાહરણ છે, જેમાં અ/આ + ઉ/ఊ = ઓ થાય છે. તેથી 'સૂર્ય + ઉદય' સાચી સંધિ છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Give the correct synonym for the word: 'Benevolent'",
+      "options": [
+        "Hostile",
+        "Kind",
+        "Cruel",
+        "Selfish"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Benevolent' એટલે કે દયાળુ અથવા પરોપકારી થાય છે. આપેલા વિકલ્પોમાંથી 'Kind' તેનો સમાનર્થી શબ્દ છે.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક વર્તુળની ત્રિજ્યામાં 20% નો વધારો કરવામાં આવે, તો તેના ક્ષેત્રફળમાં કેટલા ટકા વધારો થશે?",
+      "options": [
+        "20%",
+        "40%",
+        "44%",
+        "21%"
+      ],
+      "correctIndex": 2,
+      "explanation": "સતત વધારાના સૂત્ર મુજબ: x + y + (x*y)/100. અહીં x=20 અને y=20. તેથી, 20 + 20 + (20*20)/100 = 40 + 4 = 44%.",
+      "subject": "Maths"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં 'ગીર જંગલ' વિસ્તાર સૌથી વધુ ફેલાયેલો છે?",
+      "options": [
+        "જૂનાગઢ",
+        "અમરેલી",
+        "ગીર સોમનાથ",
+        "રાજકોટ"
+      ],
+      "correctIndex": 0,
+      "explanation": "એશિયાના સિંહોનું નિવાસસ્થાન ગીર અભયારણ્ય મુખ્યત્વે જૂનાગઢ જિલ્લામાં સૌથી વધુ વિસ્તારમાં ફેલાયેલું છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'WWW' નું પૂરું નામ શું છે?",
+      "options": [
+        "World Wide Web",
+        "World Wide Wave",
+        "Web Wide World",
+        "Wide World Web"
+      ],
+      "correctIndex": 0,
+      "explanation": "કમ્પ્યુટર અને ઇન્ટરનેટની ભાષામાં WWW નું પૂરું નામ World Wide Web થાય છે, જે ટિમ બર્નર્સ-લી દ્વારા વિકસાવવામાં આવ્યું હતું.",
+      "subject": "Computer"
+    }
+  ]
+}

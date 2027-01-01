@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:44:18.743Z",
+  "updatedAt": "2027-01-01T20:43:38.763Z",
   "papers": [
     {
       "examId": "cce",
@@ -13,6 +13,13 @@
       "date": "2026-12-31",
       "shift": "morning",
       "file": "data/cce/2026-12-31-morning.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "cce",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/cce/2027-01-02-morning.json",
       "totalQuestions": 100
     },
     {
@@ -58,10 +65,24 @@
       "totalQuestions": 200
     },
     {
+      "examId": "gpsc",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/gpsc/2027-01-02-morning.json",
+      "totalQuestions": 200
+    },
+    {
       "examId": "gram_sevak",
       "date": "2026-12-31",
       "shift": "evening",
       "file": "data/gram_sevak/2026-12-31-evening.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "gram_sevak",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/gram_sevak/2027-01-02-morning.json",
       "totalQuestions": 100
     },
     {
@@ -93,6 +114,13 @@
       "totalQuestions": 100
     },
     {
+      "examId": "gsssb",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/gsssb/2027-01-02-morning.json",
+      "totalQuestions": 100
+    },
+    {
       "examId": "jr_clerk",
       "date": "2026-12-31",
       "shift": "morning",
@@ -114,10 +142,24 @@
       "totalQuestions": 100
     },
     {
+      "examId": "jr_clerk",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/jr_clerk/2027-01-02-morning.json",
+      "totalQuestions": 100
+    },
+    {
       "examId": "mphw_fhw",
       "date": "2027-01-01",
       "shift": "evening",
       "file": "data/mphw_fhw/2027-01-01-evening.json",
+      "totalQuestions": 200
+    },
+    {
+      "examId": "mphw_fhw",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/mphw_fhw/2027-01-02-morning.json",
       "totalQuestions": 200
     },
     {
@@ -149,6 +191,13 @@
       "totalQuestions": 100
     },
     {
+      "examId": "other",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/other/2027-01-02-morning.json",
+      "totalQuestions": 100
+    },
+    {
       "examId": "psi",
       "date": "2026-12-31",
       "shift": "morning",
@@ -160,6 +209,13 @@
       "date": "2027-01-01",
       "shift": "evening",
       "file": "data/psi/2027-01-01-evening.json",
+      "totalQuestions": 200
+    },
+    {
+      "examId": "psi",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/psi/2027-01-02-morning.json",
       "totalQuestions": 200
     },
     {
@@ -184,10 +240,24 @@
       "totalQuestions": 100
     },
     {
+      "examId": "talati",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/talati/2027-01-02-morning.json",
+      "totalQuestions": 100
+    },
+    {
       "examId": "tet",
       "date": "2026-12-31",
       "shift": "evening",
       "file": "data/tet/2026-12-31-evening.json",
+      "totalQuestions": 150
+    },
+    {
+      "examId": "tet",
+      "date": "2027-01-02",
+      "shift": "morning",
+      "file": "data/tet/2027-01-02-morning.json",
       "totalQuestions": 150
     }
   ]

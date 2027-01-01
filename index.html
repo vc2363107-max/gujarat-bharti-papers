@@ -502,6 +502,96 @@
     .footer-link-btn { background: none; border: none; color: #93c5fd; font-size: 0.86rem; font-weight: 600; cursor: pointer; text-decoration: underline; }
     .footer-link-btn:hover { color: #ffffff; }
     .footer-note { font-size: 0.8rem; color: #94a3b8; max-width: 780px; }
+    .about-card {
+      margin-top: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+    .about-card h2 {
+      font-size: 1.15rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .about-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 8px;
+    }
+    .about-card p:last-child { margin-bottom: 0; }
+    .paid-reasoning-card {
+      margin: 0 0 18px;
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 55%, #ffedd5 100%);
+      border: 1.5px solid #f59e0b;
+      border-radius: 16px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      box-shadow: 0 6px 20px rgba(217, 119, 6, 0.12);
+    }
+    .paid-reasoning-copy { flex: 1 1 300px; }
+    .paid-price-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #92400e; color: #fef3c7;
+      font-size: 0.78rem; font-weight: 800; padding: 4px 11px;
+      border-radius: 999px; margin-bottom: 7px;
+    }
+    .paid-reasoning-title {
+      font-size: 1.15rem; font-weight: 800; color: #78350f; margin: 0 0 6px;
+    }
+    .paid-reasoning-desc {
+      font-size: 0.88rem; color: #451a03; margin: 0 0 6px; line-height: 1.5; font-weight: 600;
+    }
+    .paid-login-note {
+      font-size: 0.8rem; color: #92400e; font-weight: 700; margin: 0;
+    }
+    .paid-coming-btn {
+      background: #78350f; color: #fef3c7; border: 1.5px dashed #d97706;
+      border-radius: 12px; padding: 12px 18px; font-size: 0.9rem; font-weight: 800;
+      cursor: pointer; white-space: nowrap; opacity: 0.92;
+      transition: opacity 0.15s ease;
+    }
+    .paid-coming-btn:hover { opacity: 1; }
+    .about-disclaimer-pill {
+      margin-top: 10px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      border-radius: 10px;
+      padding: 10px 13px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .footer-copyright {
+      margin-top: 6px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(148, 163, 184, 0.25);
+      max-width: 860px;
+      width: 100%;
+      font-size: 0.8rem;
+      line-height: 1.55;
+      color: #cbd5e1;
+    }
+    .footer-copyright-title {
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 4px;
+      font-size: 0.84rem;
+    }
+    .footer-copyright-warn {
+      color: #94a3b8;
+      font-size: 0.77rem;
+    }
 
     /* Modal */
     .modal-backdrop {
@@ -1191,8 +1281,6 @@
       state.otpResendSec = 30;
       state.otpTimerId = setInterval(() => {
         state.otpResendSec -= 1;
-        const el = document.getElementById('otp-resend-sec');
-        if (el) el.textContent = String(Math.max(0, state.otpResendSec));
         if (state.otpResendSec <= 0) {
           clearOtpTimer();
           if (state.modal === 'login') render();
@@ -1347,8 +1435,6 @@
       state.emailResendSec = 60;
       state.emailTimerId = setInterval(() => {
         state.emailResendSec -= 1;
-        const el = document.getElementById('email-resend-sec');
-        if (el) el.textContent = String(Math.max(0, state.emailResendSec));
         if (state.emailResendSec <= 0) {
           clearEmailTimer();
           if (state.modal === 'login') render();
@@ -2947,7 +3033,7 @@ ${renderAdSlot('infeed', 'ad-infeed', 'Home In-Feed • Responsive')}
       ` : `
         <button type="button" class="btn-header-ghost" data-action="open-results">📊 મારા પરિણામો (${completedCount})</button>
         <button type="button" class="btn-google" data-action="open-login">
-          🔐 Login (Google / Email / OTP)
+          🔐 Google થી Login કરો
         </button>
       `;
 
@@ -3005,6 +3091,18 @@ ${renderAdSlot('header', 'ad-banner-top', 'Home Header • 728×90 / 320×50 Res
             <button type="button" class="quiz-entry-btn" data-action="open-quiz">▶️ ક્વિઝ રમો (Quiz Mode)</button>
           </section>
 
+          <section id="paid-reasoning-section" class="paid-reasoning-card" aria-labelledby="paid-reasoning-heading">
+            <div class="paid-reasoning-copy">
+              <div class="paid-price-badge">💎 માત્ર ₹49 — એક જ વખત / One-time ₹49 subscription only</div>
+              <h2 id="paid-reasoning-heading" class="paid-reasoning-title">🧠 Paid Reasoning / પેઈડ રીઝનિંગ</h2>
+              <p class="paid-reasoning-desc">
+                દરરોજ Reasoning Practice + દર અઠવાડિયે Reasoning Paper PDF — Paid users માટે FREE (Daily reasoning practice + weekly reasoning paper PDF free after one-time ₹49 subscription).
+              </p>
+              <p class="paid-login-note">🔐 Login જરૂરી છે / Login required — Paid Reasoning વાપરવા માટે તમારું એકાઉન્ટ Login હોવું જરૂરી છે.</p>
+            </div>
+            <button type="button" class="paid-coming-btn" data-action="paid-coming-soon">⏳ Coming Soon — Payment setup soon</button>
+          </section>
+
           <div class="controls-bar">
             <div class="search-wrap">
               <input type="search" id="exam-search" class="search-input"
@@ -3059,6 +3157,16 @@ ${renderAdSlot('sidebar', 'ad-sidebar-box', 'Home Sidebar • 300×250 Responsiv
               </div>
             </aside>
           </div>
+
+          <section id="about-section" class="about-card" aria-labelledby="about-heading">
+            <h2 id="about-heading">📘 અમારા વિશે / About Gujarat Bharti Paper</h2>
+            <p>
+              <strong>ગુજરાત ભરતી પેપર (Gujarat Bharti Paper)</strong> ગુજરાત સરકારની વિવિધ ભરતી પરીક્ષાઓ — જેમ કે <strong>Police Constable, PSI, CCE, Talati, GPSC, GSSSB, TET/TAT, Forest Guard, Gram Sevak, MPHW/FHW, Junior Clerk</strong> વગેરે — ની તૈયારી કરતા વિદ્યાર્થીઓ માટે <strong>દરરોજ સવારે અને સાંજે 100% મફત (FREE) પૂર્ણ લંબાઈના મોક પેપર અને Quiz Mode</strong> પૂરા પાડે છે.
+            </p>
+            <p>
+              આ પ્લેટફોર્મ માત્ર <strong>પ્રેક્ટિસ અને શૈક્ષણિક હેતુ (practice &amp; education only)</strong> માટે બનાવેલ છે. <strong>Gujarat Bharti Paper કોઈપણ સરકારી સંસ્થા, ભરતી બોર્ડ કે સરકારી વિભાગ સાથે જોડાયેલ નથી (NOT affiliated with any government body, board, or department).</strong> અહીં આપેલા તમામ પ્રશ્નો માત્ર અભ્યાસ અને સ્વ-મૂલ્યાંકન માટેની પ્રેક્ટિસ સામગ્રી છે; વિદ્યાર્થીઓએ પરીક્ષાની પેટર્ન, અભ્યાસક્રમ, તારીખો અને અન્ય તમામ વિગતો હંમેશા સંબંધિત બોર્ડની <strong>સત્તાવાર જાહેરાત (official notifications)</strong> પરથી ચકાસવી જરૂરી છે.
+            </p>
+          </section>
         </main>
 
         ${renderFooter()}
@@ -3323,13 +3431,19 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
           <div class="footer-inner">
             <div style="font-weight:800; color:#ffffff;">ગુજરાત ભરતી પેપર • Gujarat Bharti Paper</div>
             <div class="footer-links">
-              <button type="button" class="footer-link-btn" data-action="modal" data-modal="about">અમારા વિશે (About)</button>
+              <button type="button" class="footer-link-btn" data-action="scroll-about">અમારા વિશે (About)</button>
               <button type="button" class="footer-link-btn" data-action="modal" data-modal="privacy">ગોપનીયતા નીતિ (Privacy Policy)</button>
               <button type="button" class="footer-link-btn" data-action="modal" data-modal="disclaimer">અસ્વીકરણ (Disclaimer)</button>
               <button type="button" class="footer-link-btn" data-action="modal" data-modal="contact">સંપર્ક (Contact)</button>
             </div>
             <div class="footer-note">
-              ⚠️ <strong>નોંધ:</strong> પરીક્ષાની પેટર્ન, ગુણભાર અને અભ્યાસક્રમ હંમેશા સંબંધિત ભરતી બોર્ડની સત્તાવાર જાહેરાત પરથી ચકાસી લેવા (<strong>Pattern verify from official notification</strong>). આ વેબસાઈટ માત્ર વિદ્યાર્થીઓના મફત અભ્યાસ અને પ્રેક્ટિસ માટે છે.
+              ⚠️ <strong>Disclaimer / અસ્વીકરણ:</strong> આ વેબસાઈટ માત્ર પ્રેક્ટિસ અને અભ્યાસ (practice/education only) માટે છે — કોઈપણ સરકારી સંસ્થા કે ભરતી બોર્ડ સાથે જોડાયેલ નથી (not affiliated with any government body/board). પરીક્ષાની પેટર્ન, અભ્યાસક્રમ અને તારીખો હંમેશા સત્તાવાર જાહેરાત (official notifications) પરથી ચકાસવી.
+            </div>
+            <div class="footer-copyright">
+              <div class="footer-copyright-title">© 2027 Gujarat Bharti Paper (gujaratbhartipaper.in). All rights reserved.</div>
+              <div class="footer-copyright-warn">
+                ⚠️ આ વેબસાઈટની કોઈપણ સામગ્રી, પ્રશ્નો, ડિઝાઇન કે લોગો પૂર્વ લેખિત પરવાનગી વિના કોપી, પુનઃપ્રકાશિત કે વ્યવસાયિક ઉપયોગ (commercial use) માટે વાપરવાની સખત મનાઈ છે. Unauthorized copying, reproduction, republication, or commercial use of this website's content, questions, design, or logo without prior written permission is strictly prohibited and may lead to legal action / DMCA takedown.
+              </div>
             </div>
           </div>
         </footer>
@@ -3407,95 +3521,23 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
           ? `<div class="modal-alert ${state.loginAlert.tone || 'warn'}">${escapeHtml(state.loginAlert.message)}</div>`
           : '';
 
-        let otpBody = '';
-        if (state.otpStep === 'verify') {
-          otpBody = `
-            <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
-                <strong style="font-size:0.88rem; color:var(--primary);">📱 OTP ચકાસો (${maskPhoneNumber(state.otpPhone)})</strong>
-                <button type="button" class="footer-link-btn" style="color:var(--primary-mid);font-size:0.78rem;" data-action="otp-change-num">નંબર બદલો</button>
-              </div>
-              <input type="text" id="otp-code-input" class="otp-field" inputmode="numeric" maxlength="6" placeholder="______" value="${escapeHtml(state.otpCode)}" />
-              <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                <button type="button" class="btn btn-success" style="flex:1;" data-action="verify-otp" ${state.otpBusy ? 'disabled style="opacity:.6;"' : ''}>
-                  ${state.otpBusy ? 'ચકાસી રહ્યા છીએ...' : '✅ OTP વેરિફાય કરો'}
-                </button>
-                <button type="button" class="btn btn-outline" data-action="send-otp" ${(state.otpResendSec > 0 || state.otpBusy) ? 'disabled style="opacity:.5;cursor:not-allowed;"' : ''}>
-                  ${state.otpResendSec > 0 ? `ફરી મોકલો (<span id="otp-resend-sec">${state.otpResendSec}</span>s)` : '🔄 ફરીથી OTP મોકલો'}
-                </button>
-              </div>
-            </div>
-          `;
-        } else {
-          otpBody = `
-            <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
-              <strong style="font-size:0.9rem; color:var(--text);">📱 Mobile OTP થી Login કરો</strong>
-              <div class="phone-input-group">
-                <span class="phone-prefix">+91</span>
-                <input type="tel" id="otp-phone-input" class="phone-field" inputmode="numeric" maxlength="10" placeholder="10 અંકનો મોબાઈલ નંબર" value="${escapeHtml(state.otpPhone)}" />
-              </div>
-              <button type="button" class="btn btn-primary" style="width:100%;" data-action="send-otp" ${state.otpBusy ? 'disabled style="opacity:.6;"' : ''}>
-                ${state.otpBusy ? 'OTP મોકલી રહ્યા છીએ...' : '📩 OTP મોકલો (Send OTP)'}
-              </button>
-            </div>
-          `;
-        }
-
         return `
           <div class="modal-backdrop" data-action="close-modal-bg">
             <div class="modal-box">
-              <h3>🔐 ગુજરાત ભરતી પેપર — Login</h3>
-              <p style="font-size:0.84rem;">તમારા બધા ટેસ્ટના સ્કોર અને પરિણામો ક્લાઉડમાં સુરક્ષિત રાખવા માટે Login કરો. <strong>Login વૈકલ્પિક છે</strong> — Guest તરીકે બધા પૂર્ણ પેપર મફત આપી શકો છો.</p>
+              <h3>🔐 Google થી Login કરો</h3>
+              <p style="font-size:0.86rem;">તમારા બધા ટેસ્ટના સ્કોર અને પરિણામો ક્લાઉડમાં સુરક્ષિત રાખવા માટે તમારા Google એકાઉન્ટથી Login કરો. <strong>Login વૈકલ્પિક છે</strong> — Guest તરીકે બધા પૂર્ણ પેપર મફત આપી શકો છો.</p>
               ${alertHtml}
 
-              <button type="button" class="btn btn-outline" style="width:100%; padding:11px; border-color:#cbd5e1; color:#0f172a;" data-action="google-login">
+              <button type="button" class="btn btn-outline" style="width:100%; padding:12px; border-color:#cbd5e1; color:#0f172a; font-size:0.95rem;" data-action="google-login">
                 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.09A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.28 14.29a7.2 7.2 0 0 1 0-4.58V6.62H1.29a12 12 0 0 0 0 10.76l3.99-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.29 6.62l3.99 3.09c.95-2.85 3.6-4.96 6.72-4.96z"/></svg>
                 Google થી Login કરો (મફત અને ઝડપી)
               </button>
 
-              <div class="login-divider">અથવા Email (મફત)</div>
-              <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
-                <strong style="font-size:0.9rem; color:var(--text);">✉️ Email થી Login કરો (મફત • Password વગર)</strong>
-                <input type="email" id="email-login-input" class="email-field" placeholder="તમારું Email દાખલ કરો (દા.ત. name@gmail.com)" value="${escapeHtml(state.emailInput)}" />
-                <button type="button" class="btn btn-primary" style="width:100%;" data-action="send-email-link" ${(state.emailBusy || state.emailResendSec > 0) ? 'disabled style="opacity:.6;cursor:not-allowed;"' : ''}>
-                  ${state.emailBusy
-                    ? 'Login Link મોકલી રહ્યા છીએ...'
-                    : (state.emailResendSec > 0
-                      ? `ફરીથી મોકલો (<span id="email-resend-sec">${state.emailResendSec}</span>s)`
-                      : '📩 Login Link મોકલો')}
-                </button>
-              </div>
-
-              <div class="login-divider">અથવા Mobile OTP</div>
-              ${otpBody}
-
-              <p style="font-size:0.75rem; color:#64748b; margin-top:12px;">
-                🔒 <strong>ગોપનીયતા નોંધ:</strong> Email અને મોબાઈલ નંબર ફક્ત Login માટે જ વપરાય છે અને Login સંપૂર્ણપણે વૈકલ્પિક (Optional) છે.
+              <p style="font-size:0.76rem; color:#64748b; margin-top:12px;">
+                🔒 <strong>ગોપનીયતા નોંધ:</strong> Login માત્ર Google એકાઉન્ટ દ્વારા થાય છે અને સંપૂર્ણપણે વૈકલ્પિક (Optional) છે.
               </p>
               <div class="modal-actions">
                 <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">Guest તરીકે ચાલુ રાખો</button>
-              </div>
-            </div>
-          </div>
-        `;
-      }
-
-      if (state.modal === 'email-confirm') {
-        const alertHtml = state.loginAlert
-          ? `<div class="modal-alert ${state.loginAlert.tone || 'info'}">${escapeHtml(state.loginAlert.message)}</div>`
-          : '';
-        return `
-          <div class="modal-backdrop" data-action="close-modal-bg">
-            <div class="modal-box">
-              <h3>✉️ Email Login પૂર્ણ કરો</h3>
-              ${alertHtml}
-              <p style="font-size:0.86rem;">તમે આ Login Link અલગ બ્રાઉઝર/ડિવાઇસમાં ખોલી છે. સુરક્ષા માટે તમારું Email સરનામું દાખલ કરો:</p>
-              <input type="email" id="email-login-input" class="email-field" placeholder="તમારું Email દાખલ કરો" value="${escapeHtml(state.emailInput)}" />
-              <div class="modal-actions">
-                <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">રદ કરો</button>
-                <button type="button" class="btn btn-success btn-sm" data-action="confirm-email-link" ${state.emailBusy ? 'disabled style="opacity:.6;"' : ''}>
-                  ${state.emailBusy ? 'ચકાસી રહ્યા છીએ...' : '✅ Login પૂર્ણ કરો'}
-                </button>
               </div>
             </div>
           </div>
@@ -3535,7 +3577,7 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
               ${rowsHtml}
               <p style="font-size:0.75rem; color:#64748b; margin-top:10px;">🔒 ગોપનીયતા: Login વૈકલ્પિક છે; Login કરવાથી માત્ર નામ, ઈમેઈલ, ફોટો અને તમારા સ્કોર જ સચવાય છે.</p>
               <div class="modal-actions">
-                ${!state.user ? `<button type="button" class="btn btn-primary btn-sm" data-action="open-login">🔐 Login કરો (Google / Email / OTP)</button>` : ''}
+                ${!state.user ? `<button type="button" class="btn btn-primary btn-sm" data-action="open-login">🔐 Google થી Login કરો</button>` : ''}
                 <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">બંધ કરો</button>
               </div>
             </div>
@@ -3550,7 +3592,7 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
         },
         privacy: {
           title: 'ગોપનીયતા નીતિ (Privacy Policy)',
-          body: 'Login સંપૂર્ણપણે વૈકલ્પિક (Optional) છે — તમે Guest તરીકે પણ બધા પૂર્ણ પેપર મફત આપી શકો છો. Login કરવાથી ફક્ત તમારું નામ, ઈમેઈલ/મોબાઈલ નંબર (ફક્ત Login માટે), ફોટો અને તમારા સ્કોર/પરિણામો Firebase માં સચવાય છે. Guest મોડમાં સ્કોર માત્ર તમારા બ્રાઉઝર (localStorage) માં રહે છે. જાહેરાતો અને કૂકીઝ (Ads & Cookies): સાઈટને મફત ચલાવવા માટે Google AdSense જેવી થર્ડ-પાર્ટી જાહેરાત સેવાઓ કૂકીઝ (third-party cookies) નો ઉપયોગ કરીને સંબંધિત જાહેરાતો બતાવી શકે છે; તમે Google Ad Settings માંથી personalized ads બંધ કરી શકો છો. પરીક્ષા (પેપર) ચાલુ હોય ત્યારે અને Login સ્ક્રીન પર કોઈ જાહેરાત બતાવવામાં આવશે નહીં. (English: Login is optional; only your name, email/phone for auth, photo, and exam scores are stored. Third-party ad vendors including Google AdSense may use cookies to serve ads based on prior visits; zero ads are shown during an exam or on the login modal.)'
+          body: 'Login સંપૂર્ણપણે વૈકલ્પિક (Optional) છે — તમે Guest તરીકે પણ બધા પૂર્ણ પેપર મફત આપી શકો છો. Login માત્ર Google એકાઉન્ટ દ્વારા થાય છે; Google Login કરવાથી ફક્ત તમારું નામ, Google ઈમેઈલ, ફોટો અને તમારા સ્કોર/પરિણામો Firebase માં સચવાય છે. Guest મોડમાં સ્કોર માત્ર તમારા બ્રાઉઝર (localStorage) માં રહે છે. જાહેરાતો અને કૂકીઝ (Ads & Cookies): સાઈટને મફત ચલાવવા માટે Google AdSense જેવી થર્ડ-પાર્ટી જાહેરાત સેવાઓ કૂકીઝ (third-party cookies) નો ઉપયોગ કરીને સંબંધિત જાહેરાતો બતાવી શકે છે; તમે Google Ad Settings માંથી personalized ads બંધ કરી શકો છો. પરીક્ષા (પેપર) ચાલુ હોય ત્યારે અને Login સ્ક્રીન પર કોઈ જાહેરાત બતાવવામાં આવશે નહીં. (English: Login is optional via Google Sign-In only, or use Guest mode; only your Google name, email, photo, and exam scores are stored. Third-party ad vendors including Google AdSense may use cookies to serve ads based on prior visits; zero ads are shown during an exam or on the login modal.)'
         },
         disclaimer: {
           title: 'અસ્વીકરણ (Disclaimer)',
@@ -3624,26 +3666,7 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
       app.innerHTML = html + renderModal() + renderAdOverlay();
       hydrateAdSlots();
 
-      const emailEl = document.getElementById('email-login-input');
-      if (emailEl) {
-        emailEl.addEventListener('input', (e) => {
-          state.emailInput = e.target.value;
-        });
-      }
-      const phoneEl = document.getElementById('otp-phone-input');
-      if (phoneEl) {
-        phoneEl.addEventListener('input', (e) => {
-          state.otpPhone = e.target.value.replace(/\D/g, '').slice(0, 10);
-          if (e.target.value !== state.otpPhone) e.target.value = state.otpPhone;
-        });
-      }
-      const otpEl = document.getElementById('otp-code-input');
-      if (otpEl) {
-        otpEl.addEventListener('input', (e) => {
-          state.otpCode = e.target.value.replace(/\D/g, '').slice(0, 6);
-          if (e.target.value !== state.otpCode) e.target.value = state.otpCode;
-        });
-      }
+
 
       const searchEl = document.getElementById('exam-search');
       if (searchEl) {
@@ -3670,6 +3693,9 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
       switch (action) {
         case 'home': goHome(); break;
         case 'open-quiz': if (typeof window.openQuizMode === 'function') window.openQuizMode(); break;
+        case 'paid-coming-soon':
+          showToast('⏳ Paid Reasoning માટે Payment setup ટૂંક સમયમાં શરૂ થશે (Coming Soon). હાલમાં કોઈ ચુકવણી લેવામાં આવતી નથી.', 'info');
+          break;
         case 'open-login':
           state.modal = 'login';
           state.loginAlert = null;
@@ -3730,6 +3756,12 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
         case 'retry': startPaper(state.activeExamId, state.activeShift); break;
         case 'rev-filter': state.reviewFilter = target.getAttribute('data-rf'); state.reviewPage = 0; render(); break;
         case 'rev-page': state.reviewPage = Number(target.getAttribute('data-page')); render(); window.scrollTo({ top: 260, behavior: 'smooth' }); break;
+        case 'scroll-about': {
+          const aboutEl = document.getElementById('about-section');
+          if (aboutEl) { aboutEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+          else { state.modal = 'about'; render(); }
+          break;
+        }
         case 'modal': state.modal = target.getAttribute('data-modal'); render(); break;
         case 'close-modal':
         case 'close-modal-bg': state.modal = null; render(); break;

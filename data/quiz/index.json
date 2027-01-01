@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2027-01-01T06:59:44.612Z",
+  "date": "2027-01-01",
+  "shift": "morning",
+  "categories": {
+    "gk": {
+      "file": "data/quiz/gk.json",
+      "totalQuestions": 150,
+      "date": "2027-01-01",
+      "shift": "morning",
+      "generatedAt": "2027-01-01T06:55:08.319Z"
+    },
+    "history": {
+      "file": "data/quiz/history.json",
+      "totalQuestions": 150,
+      "date": "2027-01-01",
+      "shift": "morning",
+      "generatedAt": "2027-01-01T06:57:05.262Z"
+    },
+    "tech": {
+      "file": "data/quiz/tech.json",
+      "totalQuestions": 150,
+      "date": "2027-01-01",
+      "shift": "morning",
+      "generatedAt": "2027-01-01T06:58:21.200Z"
+    },
+    "gujarat_gk": {
+      "file": "data/quiz/gujarat_gk.json",
+      "totalQuestions": 150,
+      "date": "2027-01-01",
+      "shift": "morning",
+      "generatedAt": "2027-01-01T06:59:44.608Z"
+    }
+  }
+}

@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2027-01-01T06:59:44.612Z",
+  "updatedAt": "2027-01-01T07:44:18.742Z",
   "date": "2027-01-01",
-  "shift": "morning",
+  "shift": "evening",
   "categories": {
     "gk": {
       "file": "data/quiz/gk.json",
       "totalQuestions": 150,
       "date": "2027-01-01",
-      "shift": "morning",
-      "generatedAt": "2027-01-01T06:55:08.319Z"
+      "shift": "evening",
+      "generatedAt": "2027-01-01T07:39:52.669Z"
     },
     "history": {
       "file": "data/quiz/history.json",
       "totalQuestions": 150,
       "date": "2027-01-01",
-      "shift": "morning",
-      "generatedAt": "2027-01-01T06:57:05.262Z"
+      "shift": "evening",
+      "generatedAt": "2027-01-01T07:41:45.557Z"
     },
     "tech": {
       "file": "data/quiz/tech.json",
       "totalQuestions": 150,
       "date": "2027-01-01",
-      "shift": "morning",
-      "generatedAt": "2027-01-01T06:58:21.200Z"
+      "shift": "evening",
+      "generatedAt": "2027-01-01T07:43:10.638Z"
     },
     "gujarat_gk": {
       "file": "data/quiz/gujarat_gk.json",
       "totalQuestions": 150,
       "date": "2027-01-01",
-      "shift": "morning",
-      "generatedAt": "2027-01-01T06:59:44.608Z"
+      "shift": "evening",
+      "generatedAt": "2027-01-01T07:44:18.738Z"
     }
   }
 }

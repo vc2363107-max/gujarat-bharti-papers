@@ -561,6 +561,141 @@
       transition: opacity 0.15s ease;
     }
     .paid-coming-btn:hover { opacity: 1; }
+
+    /* 4-Point Update: Exam Routes, PYQ, Percentile, Notifications */
+    .exam-card.exam-route-highlight {
+      outline: 3px solid #2563eb;
+      box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.18), 0 12px 28px rgba(37, 99, 235, 0.16);
+      transition: box-shadow 0.3s ease, outline-color 0.3s ease;
+    }
+    .exam-card-subactions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .pyq-btn {
+      background: #fefce8;
+      color: #854d0e;
+      border: 1px solid #fde047;
+    }
+    .pyq-btn:hover { background: #fef9c3; }
+    .exam-route-copy-btn {
+      background: #f8fafc;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+    }
+    .exam-route-copy-btn:hover { background: #eff6ff; border-color: #93c5fd; color: #1d4ed8; }
+    .pyq-status-banner {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin: 10px 0 12px;
+      line-height: 1.5;
+    }
+    .pyq-year-list {
+      display: grid;
+      gap: 9px;
+      margin-top: 10px;
+    }
+    .pyq-year-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 11px 13px;
+    }
+    .pyq-year-badge {
+      display: inline-block;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 3px 9px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-right: 8px;
+    }
+    .pyq-empty-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #64748b;
+      background: #e2e8f0;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .percentile-card {
+      margin: 14px auto 4px;
+      max-width: 580px;
+      background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
+      border: 1.5px solid #93c5fd;
+      border-radius: 14px;
+      padding: 14px 16px;
+      text-align: center;
+    }
+    .quiz-dark .percentile-card {
+      background: linear-gradient(135deg, #172554 0%, #052e16 100%);
+      border-color: #3b82f6;
+      color: #f8fafc;
+    }
+    .percentile-headline {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+    }
+    .quiz-dark .percentile-headline { color: #bfdbfe; }
+    .percentile-band-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .percentile-note {
+      font-size: 0.75rem;
+      color: #475569;
+      font-weight: 600;
+    }
+    .quiz-dark .percentile-note { color: #cbd5e1; }
+    .notify-optin-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      color: #1e3a8a;
+      border: 1.5px solid #93c5fd;
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .notify-optin-btn:hover { background: #eff6ff; border-color: #2563eb; }
+    .notify-optin-btn.notify-on {
+      background: #dcfce7;
+      color: #166534;
+      border-color: #4ade80;
+    }
+    .notify-optin-btn.notify-denied {
+      background: #fee2e2;
+      color: #991b1b;
+      border-color: #fca5a5;
+    }
     .about-disclaimer-pill {
       margin-top: 10px;
       background: #fffbeb;
@@ -1130,7 +1265,222 @@
         result: '4444444444'
       }
     };
-    const SITE_URL = 'https://gujarat-bharti-papers.pages.dev/';
+    const SITE_URL = 'https://gujaratbhartipaper.in/';
+    const EXAM_SLUG_MAP = {
+      constable: 'constable',
+      psi: 'psi',
+      cce: 'cce',
+      talati: 'talati',
+      gpsc: 'gpsc',
+      gsssb: 'gsssb',
+      tet_tat: 'tet-tat',
+      forest: 'forest-guard',
+      gram_sevak: 'gram-sevak',
+      mphw_fhw: 'mphw-fhw',
+      jr_clerk: 'junior-clerk',
+      other_exams: 'high-court-gsrtc'
+    };
+    const DEFAULT_PAGE_TITLE = document.title;
+    const DEFAULT_META_DESC = (document.querySelector('meta[name="description"]') || {}).content || '';
+    const DEFAULT_OG_TITLE = (document.querySelector('meta[property="og:title"]') || {}).content || '';
+    const DEFAULT_OG_DESC = (document.querySelector('meta[property="og:description"]') || {}).content || '';
+
+    function getExamSlug(examId) {
+      return EXAM_SLUG_MAP[examId] || examId;
+    }
+
+    function getExamUrl(examId) {
+      return SITE_URL + '#exam/' + getExamSlug(examId);
+    }
+
+    function findExamBySlugOrId(rawSlug) {
+      try {
+        const clean = decodeURIComponent(String(rawSlug || '')).trim().toLowerCase();
+        if (!clean) return null;
+        for (let i = 0; i < EXAMS.length; i++) {
+          const ex = EXAMS[i];
+          if (ex.id.toLowerCase() === clean || getExamSlug(ex.id).toLowerCase() === clean) {
+            return ex;
+          }
+        }
+      } catch (_) {}
+      return null;
+    }
+
+    function setMetaContent(selector, val) {
+      try {
+        const el = document.querySelector(selector);
+        if (el && typeof val === 'string') el.setAttribute('content', val);
+      } catch (_) {}
+    }
+
+    function updateSeoForExam(ex) {
+      try {
+        if (!ex) {
+          document.title = DEFAULT_PAGE_TITLE;
+          setMetaContent('meta[name="description"]', DEFAULT_META_DESC);
+          setMetaContent('meta[property="og:title"]', DEFAULT_OG_TITLE);
+          setMetaContent('meta[property="og:description"]', DEFAULT_OG_DESC);
+          return;
+        }
+        const title = `${ex.guName} (${ex.enName}) Free Mock Test & PYQ | ગુજરાત ભરતી પેપર`;
+        const desc = `${ex.guName} (${ex.enName}) ના દરરોજ સવારે અને સાંજે મફત પૂર્ણ લંબાઈના (${ex.fullQuestions} પ્રશ્નો / ${ex.fullTimeMin} મિનિટ) ઓનલાઈન મોક પેપર, ટાઈમર, સમજૂતી અને જૂના પેપર (PYQ).`;
+        document.title = title;
+        setMetaContent('meta[name="description"]', desc);
+        setMetaContent('meta[property="og:title"]', title);
+        setMetaContent('meta[property="og:description"]', desc);
+      } catch (_) {}
+    }
+
+    // Estimated Percentile & Rank Band (non-blocking, labelled estimate; Firestore attempts are private per-user)
+    function computeEstimatedPercentile(pctNum) {
+      const p = Math.max(0, Math.min(100, Number(pctNum) || 0));
+      let percentile;
+      if (p <= 0) percentile = 1;
+      else if (p >= 98) percentile = 99;
+      else {
+        // Smooth bell/sigmoid competitive-exam distribution centered around ~48%
+        const z = (p - 48) / 16.5;
+        const est = 100 / (1 + Math.exp(-1.55 * z));
+        percentile = Math.max(1, Math.min(99, Math.round(est)));
+      }
+      let band = 'Keep Practicing (વધુ પ્રેક્ટિસ કરો)';
+      if (percentile >= 95) band = 'Top 5%';
+      else if (percentile >= 90) band = 'Top 10%';
+      else if (percentile >= 80) band = 'Top 20%';
+      else if (percentile >= 70) band = 'Top 30%';
+      else if (percentile >= 50) band = 'Top 50%';
+      return { percentile, band };
+    }
+    window.gbpEstimatePercentile = computeEstimatedPercentile;
+
+    // Point 6: Browser Notifications (Web Notifications API only, opt-in on user tap only)
+    const NOTIFY_PREF_KEY = 'gbp_notify_enabled_v1';
+    const NOTIFY_SENT_KEY = 'gbp_notified_papers_v1';
+    let notifyIntervalId = null;
+
+    function getNotifyStatus() {
+      try {
+        if (typeof window === 'undefined' || !('Notification' in window)) return 'unsupported';
+        const perm = Notification.permission;
+        if (perm === 'denied') return 'denied';
+        const saved = localStorage.getItem(NOTIFY_PREF_KEY) === '1';
+        if (perm === 'granted' && saved) return 'on';
+        return 'off';
+      } catch (_) {
+        return 'unsupported';
+      }
+    }
+
+    async function handleToggleNotifications() {
+      try {
+        if (!('Notification' in window)) {
+          showToast('ℹ️ તમારા બ્રાઉઝરમાં વેબ નોટિફિકેશન સપોર્ટ નથી (Browser Notifications unsupported).', 'warn');
+          return;
+        }
+        const cur = getNotifyStatus();
+        if (cur === 'on') {
+          try { localStorage.setItem(NOTIFY_PREF_KEY, '0'); } catch (_) {}
+          showToast('🔕 નવા પેપરની નોટિફિકેશન બંધ કરી દેવામાં આવી છે (Notifications OFF).', 'info');
+          render();
+          return;
+        }
+        if (Notification.permission === 'denied') {
+          showToast('⚠️ બ્રાઉઝર સેટિંગમાં નોટિફિકેશન બ્લોક છે. કૃપા કરીને Site Settings માં Allow કરો.', 'warn');
+          render();
+          return;
+        }
+        const result = await Notification.requestPermission();
+        if (result === 'granted') {
+          try { localStorage.setItem(NOTIFY_PREF_KEY, '1'); } catch (_) {}
+          showToast('🔔 નવા પેપરની નોટિફિકેશન ચાલુ થઈ ગઈ છે! સાઈટ ખુલ્લી/બેકગ્રાઉન્ડ ટેબમાં હોય ત્યારે સવાર (7 AM) અને સાંજ (7 PM) ના પેપરની જાણ થશે.', 'info');
+          startNotificationWatcher();
+          checkAndSendPaperNotification(true);
+        } else if (result === 'denied') {
+          try { localStorage.setItem(NOTIFY_PREF_KEY, '0'); } catch (_) {}
+          showToast('⚠️ તમે નોટિફિકેશનની પરવાનગી નકારી છે (Notifications denied).', 'warn');
+        } else {
+          showToast('ℹ️ નોટિફિકેશન પરવાનગી પસંદ કરવામાં આવી નથી.', 'info');
+        }
+        render();
+      } catch (_) {
+        showToast('⚠️ નોટિફિકેશન ચાલુ કરવામાં મુશ્કેલી આવી.', 'warn');
+      }
+    }
+
+    function isUserInActivePaperOrQuiz() {
+      try {
+        if (state.view === 'exam') return true;
+        const qo = document.getElementById('quiz-overlay');
+        if (qo && !qo.classList.contains('quiz-hidden')) return true;
+      } catch (_) {}
+      return false;
+    }
+
+    async function checkAndSendPaperNotification(justOptedIn) {
+      try {
+        if (getNotifyStatus() !== 'on') return;
+        if (isUserInActivePaperOrQuiz()) return;
+
+        // Determine latest IST date & shift (from data/index.json if available, else 7 AM / 7 PM IST schedule)
+        let paperDate = getISTDateString();
+        let shift = null;
+        try {
+          const istHour = Number(new Intl.DateTimeFormat('en-GB', {
+            timeZone: 'Asia/Kolkata', hour: '2-digit', hour12: false
+          }).format(new Date()));
+          if (istHour >= 19) shift = 'evening';
+          else if (istHour >= 7) shift = 'morning';
+        } catch (_) {}
+
+        try {
+          if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+            const idxRes = await fetch('./data/index.json?v=' + Math.floor(Date.now() / 300000), { cache: 'no-store' });
+            if (idxRes && idxRes.ok) {
+              const idxData = await idxRes.json();
+              if (idxData && idxData.latestDate) paperDate = String(idxData.latestDate);
+              if (idxData && (idxData.latestShift === 'morning' || idxData.latestShift === 'evening')) {
+                shift = idxData.latestShift;
+              }
+            }
+          }
+        } catch (_) {}
+
+        if (!shift) return;
+        const paperKey = paperDate + '_' + shift;
+        let sentList = [];
+        try {
+          const raw = localStorage.getItem(NOTIFY_SENT_KEY);
+          sentList = raw ? JSON.parse(raw) : [];
+          if (!Array.isArray(sentList)) sentList = [];
+        } catch (_) { sentList = []; }
+
+        if (sentList.includes(paperKey)) return;
+        // Avoid spamming an instant notification on the very click of opting in unless a paper is active;
+        // still mark & send once cleanly so user knows today's paper is live.
+        const shiftText = shift === 'morning' ? 'સવારનું નવું પેપર (Morning Paper)' : 'સાંજનું નવું પેપર (Evening Paper)';
+        const n = new Notification('📘 ગુજરાત ભરતી પેપર — ' + shiftText, {
+          body: (justOptedIn ? 'નોટિફિકેશન ચાલુ છે! ' : '') + 'આજનું ' + shiftText + ' હવે લાઈવ છે. અત્યારે પ્રેક્ટિસ શરૂ કરો.',
+          icon: 'favicon.png',
+          tag: 'gbp-' + paperKey
+        });
+        n.onclick = function () {
+          try { window.focus(); n.close(); } catch (_) {}
+        };
+        sentList.push(paperKey);
+        try { localStorage.setItem(NOTIFY_SENT_KEY, JSON.stringify(sentList.slice(-14))); } catch (_) {}
+      } catch (_) {}
+    }
+
+    function startNotificationWatcher() {
+      try {
+        if (notifyIntervalId) { clearInterval(notifyIntervalId); notifyIntervalId = null; }
+        if (getNotifyStatus() !== 'on') return;
+        notifyIntervalId = setInterval(() => {
+          checkAndSendPaperNotification(false);
+        }, 15 * 60 * 1000);
+      } catch (_) {}
+    }
     const START_AD_SESSION_KEY = 'gbp_start_ad_shown_v1';
 
     let adsenseScriptLoaded = false;
@@ -2521,6 +2871,11 @@
       adOverlay: null, // null | { kind: 'start' | 'post_submit', elapsedSec: 0, onDone: fn }
       adOverlayTimerId: null,
       dailyShareShift: 'morning',
+      pyqExamId: null,
+      pyqLoading: false,
+      pyqData: null,
+      activePyqTitle: null,
+      highlightedExamSlug: null,
       savedScores: loadScores(),
       attemptHistory: loadLocalAttempts()
     };
@@ -2797,10 +3152,249 @@
       }
     }
 
+    const pyqCache = {};
+    const PYQ_PLACEHOLDER_YEARS = [2025, 2024, 2023, 2022, 2021];
+
+    function normalizePyqQuestions(rawList) {
+      if (!Array.isArray(rawList)) return [];
+      const letters = ['A', 'B', 'C', 'D'];
+      const valid = [];
+      for (let i = 0; i < rawList.length; i++) {
+        const item = rawList[i];
+        if (!item || typeof item.question !== 'string' || !item.question.trim()) continue;
+        let optsObj = null;
+        if (Array.isArray(item.options) && item.options.length === 4 && item.options.every(o => typeof o === 'string' && o.trim())) {
+          optsObj = { A: item.options[0].trim(), B: item.options[1].trim(), C: item.options[2].trim(), D: item.options[3].trim() };
+        } else if (item.options && typeof item.options === 'object' && letters.every(k => typeof item.options[k] === 'string' && item.options[k].trim())) {
+          optsObj = { A: item.options.A.trim(), B: item.options.B.trim(), C: item.options.C.trim(), D: item.options.D.trim() };
+        }
+        if (!optsObj) continue;
+        let ansLetter = null;
+        if (typeof item.correctIndex === 'number' && item.correctIndex >= 0 && item.correctIndex <= 3) {
+          ansLetter = letters[item.correctIndex];
+        } else if (typeof item.ans === 'string' && letters.includes(item.ans.trim().toUpperCase())) {
+          ansLetter = item.ans.trim().toUpperCase();
+        }
+        if (!ansLetter) continue;
+        valid.push({
+          q: item.question.trim(),
+          options: optsObj,
+          ans: ansLetter,
+          exp: (typeof item.explanation === 'string' && item.explanation.trim()) ? item.explanation.trim() : 'સત્તાવાર ફાઇનલ આન્સર કી મુજબ સાચો જવાબ.',
+          subject: (typeof item.subject === 'string' && item.subject.trim()) ? item.subject.trim() : 'PYQ'
+        });
+      }
+      return valid;
+    }
+
+    async function fetchPyqForExam(examId) {
+      if (pyqCache[examId]) return pyqCache[examId];
+      try {
+        if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') {
+          return { papers: [] };
+        }
+        const slug = getExamSlug(examId);
+        const candidates = slug === examId ? [slug] : [slug, examId];
+        for (let c = 0; c < candidates.length; c++) {
+          const url = './data/pyq/' + candidates[c] + '.json?v=' + Math.floor(Date.now() / 300000);
+          try {
+            const res = await fetch(url, { cache: 'no-store' });
+            if (!res || !res.ok) continue;
+            const data = await res.json();
+            if (!data || !Array.isArray(data.papers)) continue;
+            const validPapers = [];
+            data.papers.forEach((p, idx) => {
+              if (!p || !p.year) return;
+              const qs = normalizePyqQuestions(p.questions);
+              if (qs.length > 0) {
+                validPapers.push({
+                  idx,
+                  year: p.year,
+                  title: String(p.title || (p.year + ' PYQ Paper')),
+                  durationMinutes: Number(p.durationMinutes) || null,
+                  totalMarks: Number(p.totalMarks) || null,
+                  negativeMarking: typeof p.negativeMarking === 'number' ? p.negativeMarking : null,
+                  questions: qs
+                });
+              }
+            });
+            validPapers.sort((a, b) => Number(b.year) - Number(a.year));
+            const out = { papers: validPapers };
+            pyqCache[examId] = out;
+            return out;
+          } catch (_) {}
+        }
+      } catch (_) {}
+      return { papers: [] };
+    }
+
+    function openPyqModal(examId) {
+      try {
+        state.pyqExamId = examId;
+        state.pyqLoading = true;
+        state.pyqData = null;
+        state.modal = 'pyq';
+        render();
+        fetchPyqForExam(examId).then(data => {
+          if (state.modal === 'pyq' && state.pyqExamId === examId) {
+            state.pyqData = data;
+            state.pyqLoading = false;
+            render();
+          }
+        }).catch(() => {
+          if (state.modal === 'pyq' && state.pyqExamId === examId) {
+            state.pyqData = { papers: [] };
+            state.pyqLoading = false;
+            render();
+          }
+        });
+      } catch (_) {}
+    }
+
+    function startPyqPaper(examId, paperIdx) {
+      try {
+        const pyqObj = state.pyqData;
+        if (!pyqObj || !Array.isArray(pyqObj.papers) || !pyqObj.papers[paperIdx]) return;
+        const paper = pyqObj.papers[paperIdx];
+        if (!paper.questions || paper.questions.length === 0) return;
+
+        clearExamTimer();
+        const baseExam = getExamById(examId);
+        let effectiveExam = getEffectiveExam(baseExam);
+        const durMin = paper.durationMinutes || effectiveExam.fullTimeMin;
+        const neg = typeof paper.negativeMarking === 'number' ? paper.negativeMarking : effectiveExam.negMark;
+        effectiveExam = {
+          ...effectiveExam,
+          fullQuestions: paper.questions.length,
+          fullMarks: paper.totalMarks || (paper.questions.length * effectiveExam.marksPerQ),
+          fullTimeMin: durMin,
+          negMark: neg
+        };
+
+        state.questions = paper.questions;
+        state.timeLeftSec = durMin * 60;
+        state.paperSource = 'pyq_json';
+        state.activeExamId = examId;
+        state.activeExamConfig = effectiveExam;
+        state.activeShift = 'pyq';
+        state.activePyqTitle = paper.title + ' (' + paper.year + ')';
+        state.answers = {};
+        state.currentIndex = 0;
+        state.paletteChunk = 0;
+        state.examStartTimeMs = Date.now();
+        state.autoSubmitted = false;
+        state.reviewFilter = 'all';
+        state.reviewPage = 0;
+        state.modal = null;
+        state.view = 'exam';
+
+        state.timerId = setInterval(() => {
+          state.timeLeftSec -= 1;
+          const timerEl = document.getElementById('live-timer');
+          if (timerEl) {
+            timerEl.textContent = formatTime(Math.max(0, state.timeLeftSec));
+            const box = document.getElementById('timer-box');
+            if (box && state.timeLeftSec <= 300) box.classList.add('low');
+          }
+          if (state.timeLeftSec <= 0) finishExam(true);
+        }, 1000);
+
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch (_) {}
+    }
+
+    function applyExamHashRoute() {
+      try {
+        const hash = String(window.location.hash || '');
+        if (!hash.startsWith('#exam/')) {
+          if (state.highlightedExamSlug) state.highlightedExamSlug = null;
+          updateSeoForExam(null);
+          return;
+        }
+        const slugPart = hash.slice(6).split(/[?#]/)[0];
+        const ex = findExamBySlugOrId(slugPart);
+        if (!ex) {
+          updateSeoForExam(null);
+          return;
+        }
+        const canonicalSlug = getExamSlug(ex.id);
+        updateSeoForExam(ex);
+        if (state.view !== 'home') {
+          clearExamTimer();
+          state.view = 'home';
+          state.modal = null;
+        }
+        if (state.categoryFilter !== 'all' || state.searchQuery) {
+          state.categoryFilter = 'all';
+          state.searchQuery = '';
+        }
+        state.highlightedExamSlug = canonicalSlug;
+        render();
+        setTimeout(() => {
+          try {
+            const card = document.getElementById('exam-route-' + canonicalSlug);
+            if (card) {
+              card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              card.classList.add('exam-route-highlight');
+              setTimeout(() => {
+                card.classList.remove('exam-route-highlight');
+                if (state.highlightedExamSlug === canonicalSlug) state.highlightedExamSlug = null;
+              }, 2600);
+            }
+          } catch (_) {}
+        }, 80);
+      } catch (_) {}
+    }
+
+    function copyExamLink(examId) {
+      try {
+        const ex = getExamById(examId);
+        const slug = getExamSlug(examId);
+        const url = getExamUrl(examId);
+        try {
+          if (window.location.hash !== '#exam/' + slug) {
+            window.history.replaceState(null, '', '#exam/' + slug);
+          }
+          updateSeoForExam(ex);
+        } catch (_) {}
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(() => {
+            showToast(`🔗 ${ex.guName} ની લિંક કોપી થઈ ગઈ! (${url})`, 'info');
+          }).catch(() => fallbackCopyExamLink(url, ex));
+        } else {
+          fallbackCopyExamLink(url, ex);
+        }
+      } catch (_) {}
+    }
+
+    function fallbackCopyExamLink(url, ex) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(`🔗 ${ex.guName} ની લિંક કોપી થઈ ગઈ! (${url})`, 'info');
+      } catch (_) {
+        showToast(`🔗 લિંક: ${url}`, 'info');
+      }
+    }
+
     function goHome() {
       clearExamTimer();
-      state.modal = null;
       state.view = 'home';
+      state.modal = null;
+      state.activePyqTitle = null;
+      try {
+        if (window.location.hash && window.location.hash.startsWith('#exam/')) {
+          window.history.replaceState(null, '', window.location.pathname + window.location.search);
+        }
+      } catch (_) {}
+      updateSeoForExam(null);
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -2877,8 +3471,9 @@
 
     function buildResultShareText() {
       const res = computeResult();
-      const sh = state.activeShift === 'morning' ? 'સવારનું' : 'સાંજનું';
-      return `🎯 મેં આજનું ${res.exam.guName} (${sh} પૂર્ણ પેપર) આપ્યું!\n📊 મારો સ્કોર: ${res.finalScore}/${res.maxScore} (${res.percentage}%) | સાચા: ${res.correct} ✅\n\nતમે પણ ગુજરાત સરકારની તમામ ભરતી પરીક્ષાના મફત પૂર્ણ પેપર આપો 👇\n${SITE_URL}`;
+      const est = computeEstimatedPercentile(res.percentage);
+      const shiftGu = state.activeShift === 'pyq' ? (state.activePyqTitle || 'PYQ જૂનું પેપર') : (state.activeShift === 'morning' ? 'સવારનું પેપર' : 'સાંજનું પેપર');
+      return `🏆 મેં ગુજરાત ભરતી પેપર પર ${res.exam.guName} (${shiftGu}) માં ${res.finalScore}/${res.maxScore} (${res.percentage}%) સ્કોર મેળવ્યો!\n📊 અંદાજિત પર્સેન્ટાઇલ: ${est.percentile}% (${est.band})\n✅ સાચા: ${res.correct} | ❌ ખોટા: ${res.wrong}\n\nશું તમે મારાથી વધારે સ્કોર લાવી શકો છો? મફત મોક ટેસ્ટ આપો:\n${getExamUrl(res.exam.id)}`;
     }
 
     function copyTextSafe(text, successMsg) {
@@ -2968,7 +3563,7 @@
           ` : '';
 
           cardsHtml += `
-            <article class="exam-card">
+            <article id="exam-route-${getExamSlug(ex.id)}" data-exam-slug="${getExamSlug(ex.id)}" class="exam-card ${state.highlightedExamSlug === getExamSlug(ex.id) ? 'exam-route-highlight' : ''}">
               <div class="exam-card-head">
                 <div class="exam-title-wrap">
                   <div class="exam-emoji">${ex.emoji}</div>
@@ -3004,6 +3599,14 @@
               <button type="button" class="btn btn-outline btn-sm" data-action="syllabus" data-exam="${ex.id}">
                 📖 અભ્યાસક્રમ અને પેટર્ન જુઓ (Syllabus)
               </button>
+              <div class="exam-card-subactions">
+                <button type="button" class="btn btn-sm pyq-btn" data-action="open-pyq" data-exam="${ex.id}">
+                  📚 PYQ / જૂના પેપર
+                </button>
+                <button type="button" class="btn btn-sm exam-route-copy-btn" data-action="copy-exam-link" data-exam="${ex.id}">
+                  🔗 Link copy કરો
+                </button>
+              </div>
             </article>
           `;
 
@@ -3079,6 +3682,9 @@ ${renderAdSlot('header', 'ad-banner-top', 'Home Header • 728×90 / 320×50 Res
               <div class="stat-chip">📂 12 ભરતી વિભાગો</div>
               <div class="stat-chip">📝 100 / 150 / 200 પૂર્ણ પ્રશ્નો</div>
               <div class="stat-chip">🚫 પેપર દરમિયાન 0 જાહેરાત</div>
+              <button type="button" id="notify-optin-btn" class="notify-optin-btn ${getNotifyStatus() === 'on' ? 'notify-on' : (getNotifyStatus() === 'denied' ? 'notify-denied' : '')}" data-action="toggle-notify">
+                ${getNotifyStatus() === 'on' ? '🔔 નોટિફિકેશન ચાલુ છે (ON)' : (getNotifyStatus() === 'denied' ? '🔕 નોટિફિકેશન બ્લોક છે (Denied)' : '🔔 New Paper Notification ચાલુ કરો')}
+              </button>
             </div>
           </section>
 
@@ -3177,7 +3783,7 @@ ${renderAdSlot('sidebar', 'ad-sidebar-box', 'Home Sidebar • 300×250 Responsiv
       const exam = state.activeExamConfig || getExamById(state.activeExamId);
       const q = state.questions[state.currentIndex];
       const chosen = state.answers[state.currentIndex];
-      const shiftLabel = state.activeShift === 'morning' ? '☀️ સવારનું પેપર (Morning)' : '🌙 સાંજનું પેપર (Evening)';
+      const shiftLabel = state.activeShift === 'pyq' ? ('📚 ' + (state.activePyqTitle || 'જૂનું પેપર (PYQ)')) : (state.activeShift === 'morning' ? '☀️ સવારનું પેપર (Morning)' : '🌙 સાંજનું પેપર (Evening)');
       const isLow = state.timeLeftSec <= 300;
       const totalQ = state.questions.length;
 
@@ -3347,6 +3953,17 @@ ${renderAdSlot('result', 'ad-banner-top', 'Result Page • 728×90 / Responsive'
               <div class="res-stat skip"><span class="val">${res.unattempted}</span><span class="lbl">છોડેલા / Option E</span></div>
               <div class="res-stat"><span class="val">-${res.negativeDeduction}</span><span class="lbl">નેગેટિવ માર્ક્સ</span></div>
             </div>
+
+            ${(() => {
+              const est = computeEstimatedPercentile(res.percentage);
+              return `
+                <div class="percentile-card">
+                  <div class="percentile-band-pill">🏆 અંદાજિત રેન્ક બેન્ડ: ${est.band}</div>
+                  <div class="percentile-headline">તમે અંદાજે ${est.percentile}% વિદ્યાર્થીઓ કરતા આગળ છો • You scored better than ~${est.percentile}% of students</div>
+                  <div class="percentile-note">📊 અંદાજિત / Estimated percentile (સ્કોર ટકાવારીના વિતરણ પર આધારિત અંદાજ)</div>
+                </div>
+              `;
+            })()}
 
             <div style="margin-top:12px; padding-top:12px; border-top:1px solid var(--border);">
               <div style="font-size:0.84rem; font-weight:700; color:#334155; margin-bottom:6px;">🎉 તમારો સ્કોર મિત્રો સાથે શેર કરો (Share Your Score):</div>
@@ -3544,6 +4161,60 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
         `;
       }
 
+      if (state.modal === 'pyq') {
+        const ex = getExamById(state.pyqExamId);
+        const slug = getExamSlug(ex.id);
+        let bodyHtml = '';
+        if (state.pyqLoading) {
+          bodyHtml = `<p style="text-align:center; padding:18px 0; font-weight:700; color:#475569;">⏳ જૂના પેપર (PYQ) તપાસી રહ્યા છીએ...</p>`;
+        } else if (state.pyqData && Array.isArray(state.pyqData.papers) && state.pyqData.papers.length > 0) {
+          bodyHtml = `
+            <div class="pyq-year-list">
+              ${state.pyqData.papers.map((p, i) => `
+                <div class="pyq-year-row">
+                  <div>
+                    <span class="pyq-year-badge">${escapeHtml(p.year)}</span>
+                    <strong>${escapeHtml(p.title)}</strong>
+                    <div style="font-size:0.78rem; color:#64748b; margin-top:3px;">📝 ${p.questions.length} પ્રશ્નો • 🚫 પેપર દરમિયાન 0 જાહેરાત</div>
+                  </div>
+                  <button type="button" class="btn btn-primary btn-sm" data-action="start-pyq" data-exam="${ex.id}" data-pyq-idx="${i}">📝 પેપર આપો</button>
+                </div>
+              `).join('')}
+            </div>
+          `;
+        } else {
+          bodyHtml = `
+            <div class="pyq-status-banner">
+              ⏳ <strong>જૂના પેપર ઉમેરાઈ રહ્યા છે / Previous Year Papers are being added</strong><br/>
+              <span style="font-weight:600; font-size:0.82rem;">અસલી જૂના પેપર (Real PYQs) ચકાસણી બાદ <code>data/pyq/${escapeHtml(slug)}.json</code> માં ઉમેરવામાં આવશે. અહીં કોઈ નકલી કે પ્રેક્ટિસ પ્રશ્નો PYQ તરીકે બતાવવામાં આવતા નથી.</span>
+            </div>
+            <div class="pyq-year-list">
+              ${PYQ_PLACEHOLDER_YEARS.map(yr => `
+                <div class="pyq-year-row">
+                  <div>
+                    <span class="pyq-year-badge">${yr}</span>
+                    <span style="font-weight:700; color:#334155;">${escapeHtml(ex.guName)} — ${yr} પેપર</span>
+                  </div>
+                  <span class="pyq-empty-pill">ઉમેરાઈ રહ્યું છે / Coming Soon</span>
+                </div>
+              `).join('')}
+            </div>
+          `;
+        }
+        return `
+          <div class="modal-backdrop" data-action="close-modal-bg">
+            <div class="modal-box" style="max-width:600px;">
+              <h3>📚 ${ex.emoji} ${escapeHtml(ex.guName)} — PYQ / જૂના પેપર</h3>
+              <p style="font-size:0.84rem; margin-bottom:8px;">વર્ષ મુજબ જૂના પ્રશ્નપત્રો (Year-wise Previous Year Papers) • પેપર ચાલુ હોય ત્યારે 0 જાહેરાત.</p>
+              ${bodyHtml}
+              <div class="modal-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">બંધ કરો</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
       if (state.modal === 'results') {
         const list = state.attemptHistory || [];
         const modeNote = state.user
@@ -3693,6 +4364,10 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
       switch (action) {
         case 'home': goHome(); break;
         case 'open-quiz': if (typeof window.openQuizMode === 'function') window.openQuizMode(); break;
+        case 'open-pyq': openPyqModal(target.getAttribute('data-exam')); break;
+        case 'start-pyq': startPyqPaper(target.getAttribute('data-exam'), Number(target.getAttribute('data-pyq-idx'))); break;
+        case 'copy-exam-link': copyExamLink(target.getAttribute('data-exam')); break;
+        case 'toggle-notify': handleToggleNotifications(); break;
         case 'paid-coming-soon':
           showToast('⏳ Paid Reasoning માટે Payment setup ટૂંક સમયમાં શરૂ થશે (Coming Soon). હાલમાં કોઈ ચુકવણી લેવામાં આવતી નથી.', 'info');
           break;
@@ -3770,6 +4445,12 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
 
     render();
     initFirebaseIfConfigured();
+    window.addEventListener('hashchange', applyExamHashRoute);
+    applyExamHashRoute();
+    if (getNotifyStatus() === 'on') {
+      startNotificationWatcher();
+      setTimeout(() => checkAndSendPaperNotification(false), 4500);
+    }
     if (!window.location.search.includes('oobCode=')) {
       openInterstitialAd('start');
     }
@@ -3795,7 +4476,7 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
     (function () {
       'use strict';
 
-      const QUIZ_SITE_URL = 'https://gujarat-bharti-papers.pages.dev/';
+      const QUIZ_SITE_URL = 'https://gujaratbhartipaper.in/';
       const QUIZ_SETTINGS_KEY = 'gbp_quiz_settings_v1';
       const QUIZ_LB_KEY = 'gbp_quiz_leaderboard_v1';
       const QUIZ_LAST_IDS_KEY = 'gbp_quiz_last_ids_v1';
@@ -4294,10 +4975,14 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
         const totalServed = qState.questions.length || QUIZ_TARGET_QUESTIONS;
         const pct = Math.round((qState.score / totalServed) * 100);
         const name = qState.playerName || 'ખેલાડી';
+        const est = (typeof window.gbpEstimatePercentile === 'function')
+          ? window.gbpEstimatePercentile(pct)
+          : { percentile: Math.max(1, Math.min(99, pct)), band: pct >= 90 ? 'Top 10%' : 'Top 50%' };
         return '🎯 ગુજરાત ભરતી ક્વિઝ પરિણામ!\n'
           + '👤 નામ: ' + name + '\n'
           + '📚 વિષય: ' + cat.gu + ' (' + diff.gu + ')\n'
           + '🏆 સ્કોર: ' + qState.score + '/' + totalServed + ' (' + pct + '%)\n'
+          + '📊 અંદાજિત પર્સેન્ટાઇલ: ' + est.percentile + '% (' + est.band + ')\n'
           + '⏱️ સમય: ' + formatDuration(qState.totalTimeTakenSec) + '\n\n'
           + 'શું તમે મારાથી વધુ સ્કોર કરી શકો? અત્યારે મફત ક્વિઝ રમો:\n'
           + QUIZ_SITE_URL;
@@ -4600,6 +5285,18 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
                 </div>
               </div>
               <div class="quiz-pill" style="margin-bottom:14px;">⏱️ લીધેલો સમય: ${formatDuration(qState.totalTimeTakenSec)}</div>
+              ${(() => {
+                const est = (typeof window.gbpEstimatePercentile === 'function')
+                  ? window.gbpEstimatePercentile(pct)
+                  : { percentile: Math.max(1, Math.min(99, pct)), band: pct >= 90 ? 'Top 10%' : 'Top 50%' };
+                return `
+                  <div class="percentile-card" style="margin-bottom:14px;">
+                    <div class="percentile-band-pill">🏆 અંદાજિત રેન્ક બેન્ડ: ${est.band}</div>
+                    <div class="percentile-headline">તમે અંદાજે ${est.percentile}% વિદ્યાર્થીઓ કરતા આગળ છો • Better than ~${est.percentile}% of students</div>
+                    <div class="percentile-note">📊 અંદાજિત / Estimated percentile (સ્કોર વિતરણ આધારિત)</div>
+                  </div>
+                `;
+              })()}
               <div class="quiz-btn-row">
                 <button type="button" class="quiz-btn quiz-btn-ghost" data-qact="open-review">📋 Review (${totalQ} પ્રશ્નો)</button>
                 <button type="button" class="quiz-btn quiz-btn-ghost" data-qact="open-lb" data-from="result">🏆 લીડરબોર્ડ</button>

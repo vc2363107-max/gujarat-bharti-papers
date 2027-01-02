@@ -1,0 +1,1213 @@
+{
+  "examId": "gsssb",
+  "examName": "GSSSB Clerical & Technical",
+  "date": "2027-01-02",
+  "shift": "evening",
+  "generatedAt": "2027-01-02T07:03:27.319Z",
+  "totalQuestions": 100,
+  "totalMarks": 100,
+  "durationMinutes": 60,
+  "negativeMarking": -0.25,
+  "questions": [
+    {
+      "question": "नीचेनामांथी ક્યો શબ્દ 'પર્વત' નો સમાનાર્થી નથી?",
+      "options": [
+        "અચળ",
+        "ભૂધર",
+        "અર્ણવ",
+        "નગ"
+      ],
+      "correctIndex": 2,
+      "explanation": "'અર્ણવ' એ પર્વતનો નહીં પરંતુ 'સમુદ્ર' નો સમાનાર્થી શબ્દ છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'જેના પર કોઈનો અંકુશ ન હોય' તે વાક્ય માટે એક શબ્દ આપੋ.",
+      "options": [
+        "અનિયંત્રિત",
+        "સ્વૈચ્છિક",
+        "સ્વાધીન",
+        "નિર્ભય"
+      ],
+      "correctIndex": 0,
+      "explanation": "જેના પર કોઈનો અંકુશ ન હોય તેને 'અનિયંત્રિત' કહેવાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'પગરણ मांडવા' રૂઢિપ્રયોગનો સાચો અર્થ શોધો.",
+      "options": [
+        "દોડવું",
+        "શરૂઆત કરવી",
+        "પગ ધોવા",
+        "હાર માનવી"
+      ],
+      "correctIndex": 1,
+      "explanation": "'પગરણ मांडવા' એટલે કે કોઈ નવા કાર્યની શરૂઆત કરવી.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'વિદ્યાર્થી' શબ્દની સાચી સંધિ છૂટી પાડો.",
+      "options": [
+        "વિદ્યા + અર્થી",
+        "વિદ્ + અર્થી",
+        "વિદ્યા + થી",
+        "વિદ્ય + અર્થી"
+      ],
+      "correctIndex": 0,
+      "explanation": "વિદ્યા + અર્થી = વિદ્યાર્થી (સવર્ણ દીર્ઘ સંધિ).",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct antonym of 'Abundant'.",
+      "options": [
+        "Scarce",
+        "Plentiful",
+        "Generous",
+        "Ample"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Abundant' means available in large quantities, and its opposite is 'Scarce' (અછતવાળું).",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct preposition: 'He is proficient ___ mathematics.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct collocation is 'proficient in' something.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the passive voice of: 'She writes a letter.'",
+      "options": [
+        "A letter was written by her.",
+        "A letter is written by her.",
+        "A letter has been written by her.",
+        "A letter is being written by her."
+      ],
+      "correctIndex": 1,
+      "explanation": "Present simple tense 'writes' changes to 'is written' in passive voice.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correctly spelt word:",
+      "options": [
+        "Committee",
+        "Comittee",
+        "Committe",
+        "Commitee"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct spelling has double m, double t, and double e: Committee.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક સાંકેतिक भाषामां 'PENCIL' ने 'QFODJK' લખવામાં આવે, તો 'PAPER' ને તે જ भाषामां શું લખાય?",
+      "options": [
+        "QBQFS",
+        "QBGFS",
+        "PAQFS",
+        "RBQFS"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +1 નો વધારો થાય છે (P->Q, A->B, P->Q, E->F, R->S).",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "શ્રેણી પૂર્ણ કરો: 2, 6, 12, 20, 30, ?",
+      "options": [
+        "40",
+        "42",
+        "44",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "તફાવત +4, +6, +8, +10 છે, તેથી આગળનો તફાવત +12 થશે. 30 + 12 = 42.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો A એ B નો ભાઈ છે, B એ C ની બહેન છે, અને C એ D નો પિતા છે, તો A એ D સાથે શું સંબંધ ધરાવે છે?",
+      "options": [
+        "પિતા",
+        "કાકા / મામા",
+        "ભાઈ",
+        "દાદા"
+      ],
+      "correctIndex": 1,
+      "explanation": "A એ C નો ભાઈ છે અને C એ D ના પિતા છે, તેથી A એ D ના પિતાના ભાઈ (કાકા/મામા) થાય.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો રૂ. 5000 નું 2 વર્ષનું સાદું વ्याज 10% લેખે કેટલું થાય?",
+      "options": [
+        "રૂ. 500",
+        "રૂ. 1000",
+        "રૂ. 1500",
+        "રૂ. 2000"
+      ],
+      "correctIndex": 1,
+      "explanation": "સાદું વ્યાજ = (P * R * T) / 100 = (5000 * 10 * 2) / 100 = રૂ. 1000.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક વસ્તુની મૂળ કિંમત રૂ. 400 છે અને તેને 25% નફાથી વેચવામાં આવે, તો વેચાણ કિંમત શોધો.",
+      "options": [
+        "રૂ. 450",
+        "રૂ. 480",
+        "રૂ. 500",
+        "રૂ. 525"
+      ],
+      "correctIndex": 2,
+      "explanation": "નફો = 400 ના 25% = 100. વેચાણ કિંમત = 400 + 100 = રૂ. 500.",
+      "subject": "Maths"
+    },
+    {
+      "question": "બે સંખ્યાઓનો ગુણોત્તર 3:4 છે અને તેમનો સરવાળો 280 છે, તો મોટી સંખ્યા શોધો.",
+      "options": [
+        "120",
+        "140",
+        "160",
+        "180"
+      ],
+      "correctIndex": 2,
+      "explanation": "3x + 4x = 280 => 7x = 280 => x = 40. મોટી સંખ્યા = 4 * 40 = 160.",
+      "subject": "Maths"
+    },
+    {
+      "question": "ગુજરાતમાં 'સરદાર સરોવર ડેમ' કઈ નદી પર બાંધવામાં આવ્યો છે?",
+      "options": [
+        "તાપી",
+        "મહી",
+        "નર્મદા",
+        "સાબરમતી"
+      ],
+      "correctIndex": 2,
+      "explanation": "સરદાર સરોવર ડેમ ગુજરાતની જીવાદોરી સમાન નર્મદા નદી પર કેવડિયા ખાતે આવેલો છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "બંધારણના કયા આર્ટિકલ મુજબ ભારતમાં રાષ્ટ્રપતિ રાષ્ટ્રીય આફત કે કટોકટી (National Emergency) જાહેર કરી શકે છે?",
+      "options": [
+        "આર્ટિકલ 352",
+        "આર્ટિકલ 356",
+        "આર્ટિકલ 360",
+        "આર્ટિકલ 370"
+      ],
+      "correctIndex": 0,
+      "explanation": "આર્ટિકલ 352 રાષ્ટ્રીય કટોકટી સાથે સંબંધિત છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતમાં 'અડાલજની વાવ' કયા જિલ્લામાં આવેલી છે?",
+      "options": [
+        "અમદાવાદ",
+        "ગાંધીનગર",
+        "પાટણ",
+        "મહેસાણા"
+      ],
+      "correctIndex": 1,
+      "explanation": "અડાલજની વાવ ગાંધીનગર જિલ્લામાં આવેલી પ્રખ્યાત ઐતિહાસિક વાવ છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "વર્લ્ડ હેલ્થ ઓર્ગેનાઈઝેશન (WHO) નું મુખ્યાલય કયા શહેરમાં આવેલું છે?",
+      "options": [
+        "જિનીવા, સ્વિત્ઝર્લેન્ડ",
+        "ન્યુયોર્ક, યુએસએ",
+        "પેરિસ, ફ્રાન્સ",
+        "લંડન, યુકે"
+      ],
+      "correctIndex": 0,
+      "explanation": "WHO નું મુખ્યાલય સ્વિત્ઝર્લેન્ડના જિનીવા શહેરમાં આવેલું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "તાજેતરમાં ગ્રાન્ડ સ્લેમ ટેનિસ ટૂર્નામેન્ટમાં સૌથી વધુ ટાઇટલ જીતનાર ખેલાડીઓમાં કોણ અગ્રેસર છે?",
+      "options": [
+        "રોજર ફેડરર",
+        "રાફેલ નડાલ",
+        "નોવાક જોકોવિચ",
+        "એન્ડી મરે"
+      ],
+      "correctIndex": 2,
+      "explanation": "નોવાક જોકોવિચે પુરુષોમાં સૌથી વધુ ગ્રાન્ડ સ્લેમ સિંગલ્સ ટાઇટલ્સ જીતવાનો રેકોર્ડ બનાવ્યો છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "નીચેનામાંથી કયું કમ્પ્યુટરનું આઉટપુટ ડિવાઈસ (Output Device) છે?",
+      "options": [
+        "કીબોર્ડ",
+        "માઉસ",
+        "મોનિટર",
+        "સ્કેનર"
+      ],
+      "correctIndex": 2,
+      "explanation": "મોનિટર એ વિઝ્યુઅલ આઉટપુટ દર્શાવતું ડિવાઈસ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'Ctrl + C' શોર્ટકટ કીનો ઉપયોગ શાના માટે થાય છે?",
+      "options": [
+        "પેસ્ટ કરવા",
+        "કોપી કરવા",
+        "કટ કરવા",
+        "અંડુ કરવા"
+      ],
+      "correctIndex": 1,
+      "explanation": "સિલેક્ટ કરેલા ડેટા કે ટેક્સ્ટને કોપી (Copy) કરવા માટે Ctrl + C વપરાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "૧ કિલોબાઈટ (1 KB) માં કેટલા બાઈટ્સ હોય છે?",
+      "options": [
+        "1000 બાઈટ્સ",
+        "1024 બાઈટ્સ",
+        "512 બાઈટ્સ",
+        "2048 બાઈટ્સ"
+      ],
+      "correctIndex": 1,
+      "explanation": "કમ્પ્યુટર ಮೆમਰੀમાં 1 KB બરાબર 1024 બાઈટ્સ હોય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "વૈદિક કાળમાં 'ગોત્ર' શબ્દનો અર્થ મૂળભૂત રીતે શું થતો હતો?",
+      "options": [
+        "ગાયોનું ગમાણ કે કુલનું નિવાસસ્થાન",
+        "એકજ પરિવારના સભ્યો",
+        "શાસક વર્ગ",
+        "ધાર્મિક ગ્રંથ"
+      ],
+      "correctIndex": 0,
+      "explanation": "શરૂઆતમાં 'ગોત્ર' નો અર્થ ગાયોનું ગોષ્ઠ કે જ્યાં સામૂહિક ગાયો રખાતી તેવો થતો હતો.",
+      "subject": "GK"
+    },
+    {
+      "question": "ભારતના વર્તમાન મુખ્ય ચૂંટણી કમિશનર (Chief Election Commissioner) ની નિમણૂક કોના દ્વારા થાય છે?",
+      "options": [
+        "વડાપ્રધાન",
+        "રાષ્ટ્રપતિ",
+        "સંસદ",
+        "સુપ્રીમ કોર્ટના મુખ્ય ન્યાયાધીશ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ભારતના મુખ્ય ચૂંટણી કમિશનરની નિમણૂક ભારતના રાષ્ટ્રપતિ દ્વારા કરવામાં આવે છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "MS Excel માં ફોર્મુલા હંમેશા કયા ચિહ્નથી શરૂ થાય છે?",
+      "options": [
+        "#",
+        "=",
+        "@",
+        "$"
+      ],
+      "correctIndex": 1,
+      "explanation": "એક્સેલમાં કોઈપણ ગણતરી કે ફોર્મુલા '=' ચિહ્નથી જ શરૂ થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "'સૂર્ય' શબ્દનો સમાનાર્થી શબ્દ નીચેનામાંથી કયો નથી?",
+      "options": [
+        "ਭાનુ",
+        "દિવાકર",
+        "હિમાંશુ",
+        "ભાસ્કર"
+      ],
+      "correctIndex": 2,
+      "explanation": "'હિમાંશુ' એ ચંદ્રનો સમાનાર્થી છે, જ્યારે બાકીના ત્રણેય સૂર્યના સમાનાર્થી છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'આંખ આડા કાન કરવા' રૂઢિપ્રયોગનો સાચો અર્થ શું થાય?",
+      "options": [
+        "ગુસ્સે થવું",
+        "અણદિઠ્ઠું કરવું કે ધ્યાન ન આપવું",
+        "ધ્યાનથી સાંભળવું",
+        "આશ્ચર્ય પામવું"
+      ],
+      "correctIndex": 1,
+      "explanation": "'આંખ આડા કાન કરવા' એટલે જાણી જોઈને અવગણના કરવી કે ધ્યાન ન આપવું.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'જ્ઞાનેશ્વર' શબ્દની સાચી સંધિ છૂટી પાડો.",
+      "options": [
+        "જ્ઞાન + ઈશ્વર",
+        "જ્ઞાને + શ્વર",
+        "જ્ઞાન + શ્વર",
+        "જ્ઞા + નેશ્વર"
+      ],
+      "correctIndex": 0,
+      "explanation": "જ્ઞાન + ઈશ્વર = જ્ઞાનેશ્વર (અ + ઇ = એ, ગુણ સંધિ).",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'જે ક્યારેય મરતું નથી' તે વાક્ય માટે એક શબ્દ આપો.",
+      "options": [
+        "અનંત",
+        "અમર",
+        "અવિનાશી",
+        "અકલ્પ્ય"
+      ],
+      "correctIndex": 1,
+      "explanation": "જેનું ક્યારેય મૃત્યુ થતું નથી તેને 'અમર' કહેવાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct synonym of 'Benevolent'.",
+      "options": [
+        "Hostile",
+        "Kind-hearted",
+        "Cruel",
+        "Greedy"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Benevolent' એટલે પરોપકારી કે દયાળુ, જેનો સમાનાર્થી 'Kind-hearted' થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank: 'She insisted ___ going there alone.'",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Insist' ક્રિયાપદ સાથે હંમેશા 'on' પ્રીપોઝિશન વપરાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct indirect speech for: He said to me, 'Where are you going?'",
+      "options": [
+        "He asked me where I was going.",
+        "He told me that where I am going.",
+        "He asked me where are you going.",
+        "He inquired me where was I going."
+      ],
+      "correctIndex": 0,
+      "explanation": "પ્રશ્નાર્થ વાક્યમાં said to નું 'asked' થાય અને સંયોજક તરીકે પ્રશ્નસૂચક શબ્દ જ રહે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the correctly spelt word among the following:",
+      "options": [
+        "Government",
+        "Govement",
+        "Goverment",
+        "Govrnment"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Government' ની સાચી જોડણીમાં 'n' આવે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક સાંકેતિક ભાષામાં 'TABLE' ને 'UZCMF' લખવામાં આવે, તો 'CHAIR' ને તે જ ભાષામાં શું લખાય?",
+      "options": [
+        "DIBJS",
+        "DIBCS",
+        "DIZJS",
+        "EJBJS"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +1 નો ક્રમ છે: T+1=U, A+1=Z, B+1=C, L+1=M, E+1=F. તે જ રીતે C+1=D, H+1=I, A+1=B, I+1=J, R+1=S એટલે કે DIBJS.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "શ્રેણી પૂર્ણ કરો: 5, 11, 23, 47, 95, ?",
+      "options": [
+        "189",
+        "191",
+        "193",
+        "195"
+      ],
+      "correctIndex": 1,
+      "explanation": "નિયમ: (સંખ્યા × 2) + 1. જેમ કે, 5×2+1=11, 11×2+1=23... છેલ્લે 95×2+1 = 191.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક માણસે પૂર્વ દિશામાં 10 કિમી ચાલ્યા પછી ડાબી બાજુ વળીને 5 કિમી ચાલ્યો, ફરીથી ડાબી બાજુ વળીને 10 કિમી ચાલ્યો. હવે તે પ્રારંભિક બિંદુથી કઈ દિશામાં અને કેટલા અંતરે છે?",
+      "options": [
+        "પૂર્વ, 5 કિમી",
+        "ઉત્તર, 5 કિમી",
+        "પશ્ચિમ, 10 કિમી",
+        "દક્ષિણ, 5 કિમી"
+      ],
+      "correctIndex": 1,
+      "explanation": "તે શરૂઆતના બિંદુથી ઉત્તર દિશામાં 5 કિમી દૂર છે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 12 વ્યક્તિઓ એક કામ 8 દિવસમાં પૂરું કરી શકે, તો તે જ કામ 6 વ્યક્તિઓ કેટલા દિવસમાં પૂરું કરશે?",
+      "options": [
+        "12 દિવસ",
+        "16 દિવસ",
+        "14 દિવસ",
+        "18 દિવસ"
+      ],
+      "correctIndex": 1,
+      "explanation": "વ્યસ્ત પ્રમાણ સૂત્ર મુજબ: M1×D1 = M2×D2 => 12 × 8 = 6 × X => X = (96/6) = 16 દિવસ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "રૂ. 8000 નું 5% લેખે 2 વર્ષનું ચક્રવૃદ્ધિ વ્યાજ કેટલું થાય?",
+      "options": [
+        "રૂ. 800",
+        "રૂ. 820",
+        "રૂ. 840",
+        "રૂ. 850"
+      ],
+      "correctIndex": 1,
+      "explanation": "રાશિ A = P(1 + r/100)^n = 8000(1 + 5/100)^2 = 8000 × (21/20) × (21/20) = રૂ. 8820. વ્યાજ = 8820 - 8000 = રૂ. 820.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક ત્રિકોણનો પાયો 15 સેમી અને ઊંચાઈ 8 સેમી છે, તો તેનું ક્ષેત્રફળ કેટલું થાય?",
+      "options": [
+        "60 ચોરસ સેમી",
+        "120 ચોરસ સેમી",
+        "90 ચોરસ સેમી",
+        "45 ચોરસ સેમી"
+      ],
+      "correctIndex": 0,
+      "explanation": "ત્રિકોણનું ક્ષેત્રફળ = (1/2) × પાયો × ઊંચાઈ = (1/2) × 15 × 8 = 60 ચોરસ સેમી.",
+      "subject": "Maths"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં 'ગીર રાષ્ટ્રીય ઉદ્યાન' આવેલું છે?",
+      "options": [
+        "જૂનાગઢ",
+        "અમરેલી",
+        "ગીર સોમનાથ",
+        "ભાવનગર"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગીર રાષ્ટ્રીય ઉદ્યાન મુખ્યત્વે જૂનાગઢ જિલ્લામાં એશિયાજ સિંહ માટે જાણીતું છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા આર્ટિકલ હેઠળ નાણાકીય કટોકટી (Financial Emergency) ની જોગવાઈ છે?",
+      "options": [
+        "આર્ટિકલ 352",
+        "આર્ટિકલ 356",
+        "આર્ટિકલ 360",
+        "આર્ટિકલ 370"
+      ],
+      "correctIndex": 2,
+      "explanation": "ભારતીય બંધારણના આર્ટિકલ 360 હેઠળ નાણાકીય કટોકટી જાહેર કરી શકાય છે, જે હજુ સુધી ભારતમાં ક્યારેય લાગુ થઈ નથી.",
+      "subject": "GK"
+    },
+    {
+      "question": "લોથલ કઈ નદીના કિનારે આવેલું પ્રાચીન હડપ્પીય સભ્યપદનું સ્થળ છે?",
+      "options": [
+        "સાબરમતી",
+        "ભોગાવો",
+        "મહીસાગર",
+        "નર્મદા"
+      ],
+      "correctIndex": 1,
+      "explanation": "લોથલ એ અમદાવાદ જિલ્લામાં ભોગાવો નદીના કિનારે આવેલું અગત્યનું બંદરगाह હતું.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં (2024-25) માં યોજાયેલ ICC મેન્સ T20 વર્લ્ડ કપ કઈ ટીમ દ્વારા જીતવામાં આવ્યો હતો?",
+      "options": [
+        "ઓસ્ટ્રેલિયા",
+        "દક્ષિણ આફ્રિકા",
+        "ભારત",
+        "ઈંગ્લેન્ડ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ભારતે ફાઇનલમાં દક્ષિણ આફ્રિકાને હરાવીને T20 વર્લ્ડ કપ જીત્યો હતો.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "ગુજરાતના વર્તમાન રાજ્યપાલ તરીકે કોણ સેવા આપી રહ્યા છે?",
+      "options": [
+        "આચાર્ય દેવવ્રત",
+        "ભૂપેન્દ્ર પટેલ",
+        "આચાર્ય બાલકૃષ્ણ",
+        "ઓ.પી. કોહલી"
+      ],
+      "correctIndex": 0,
+      "explanation": "આચાર્ય દેવવ્રત એ ગુજરાતના વર્તમાન રાજ્યપાલ છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વર્લ્ડ ઇકોનોમિક ફોરમ (WEF) નું વાર્ષિક સંમેલન કયા સ્થળે યોજાય છે?",
+      "options": [
+        "જિનીવા",
+        "દાવોસ",
+        "પેરિસ",
+        "ન્યુયોર્ક"
+      ],
+      "correctIndex": 1,
+      "explanation": "સ્વિટ્ઝર્લૅન્ડના દાવોસ શહેરમાં વર્લ્ડ ઇકોનોમિક ફોરમની વાર્ષિક બેઠક મળે છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'BIOS' નું પૂરું નામ શું છે?",
+      "options": [
+        "Binary Input Output System",
+        "Basic Input Output System",
+        "Basic Internal Operating System",
+        "Backup Information Operating System"
+      ],
+      "correctIndex": 1,
+      "explanation": "BIOS નું પૂરું નામ Basic Input Output System છે, જે મધરબોર્ડ પર ફર્મવેર તરીકે હોય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયું ઓપરેટિંગ સિસ્ટમ (Operating System) નથી?",
+      "options": [
+        "Linux",
+        "Windows",
+        "Oracle",
+        "macOS"
+      ],
+      "correctIndex": 2,
+      "explanation": "Oracle એ ડેટાબેઝ મેનેજમેન્ટ સિસ્ટમ (DBMS) છે, જ્યારે બાકીના ઓપરેટિંગ સિસ્ટમ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "MS PowerPoint માં નવી સ્લાઈડ ઉમેરવા માટેની શોર્ટકટ કી કઈ છે?",
+      "options": [
+        "Ctrl + N",
+        "Ctrl + M",
+        "Ctrl + S",
+        "Ctrl + P"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS PowerPoint માં નવી સ્લાઈડ ઇન્સર્ટ કરવા માટે Ctrl + M નો ઉપયોગ થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "ઇન્ટરનેટ પર વેબસાઇટ્સ જોण्यासाठी કયા સોફ્ટવેરનો ઉપયોગ થાય છે?",
+      "options": [
+        "வெப்சைட்",
+        "വെബ് ബ്രൗസർ (Web Browser)",
+        "ಸರ್ವರ್",
+        "ಕಂపైಲರ್"
+      ],
+      "correctIndex": 1,
+      "explanation": "વેબસાઇટ્સ જોવા માટે ગૂગલ ક્રોમ, મોઝિલા ફાયરફોક્સ જેવા વેબ બ્રાઉઝર વપરાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટરની મેમરીમાં 1 મેગાબાઈટ (1 MB) એટલે કેટલા કિલોબાઈટ્સ થાય?",
+      "options": [
+        "1000 KB",
+        "1024 KB",
+        "512 KB",
+        "2048 KB"
+      ],
+      "correctIndex": 1,
+      "explanation": "કમ્પ્યુટરની દ્વિસંગી પદ્ધતિ મુજબ 1 MB = 1024 KB થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "'દુર્જન' શબ્દનો વિરુદ્ધાર્થી શબ્દ નીચેનામાંથી કયો છે?",
+      "options": [
+        "સજ્જન",
+        "નિર્દય",
+        "કઠોર",
+        "પવિત્ર"
+      ],
+      "correctIndex": 0,
+      "explanation": "'દુર્જન' એટલે કે ખરાબ સ્વભાવવાળી વ્યક્તિ, જેનો વિરુદ્ધાર્થી શબ્દ 'સજ્જન' (સારા સ્વભાવવાળી વ્યક્તિ) થાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'આકાશ પાતાળ એક કરવા' રૂઢિપ્રયોગનો સાચો અર્થ શોધો.",
+      "options": [
+        "ખૂબ મહેનત કરવી કે સખત પ્રયત્ન કરવો",
+        "જમીન ખરીદવી",
+        "આકાશમાં ઉડવું",
+        "મોટી મોટી વાતો કરવી"
+      ],
+      "correctIndex": 0,
+      "explanation": "'આકાશ પાતાળ એક કરવા' એટલે કોઈ કામ પાર પાડવા માટે સખત પ્રયત્ન કરવા કે અથાક મહેનત કરવી.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'મહોત્સવ' શબ્દની સાચી સંધિ છૂટી પાડો.",
+      "options": [
+        "મહા + ઉત્સવ",
+        "મહ + ઉત્સવ",
+        "મહો + ત્સવ",
+        "મહ + તોત્સવ"
+      ],
+      "correctIndex": 0,
+      "explanation": "'મહોત્સવ' એ ગુણ સંધિનું ઉદાહરણ છે, મહા + ઉત્સવ = મહોત્સવ (આ + ઉ = ઓ).",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'જેના મનમાં કોઈ શત્રુ નથી જન્મ્યો તે' - વાક્ય માટે એક શબ્દ આપો.",
+      "options": [
+        "અજાતશત્રુ",
+        "નિર્દોષ",
+        "પરમ મિત્ર",
+        "નિરાશ"
+      ],
+      "correctIndex": 0,
+      "explanation": "જેનો કોઈ શત્રુ જ જન્મ્યો નથી તેને 'અજાતશત્રુ' કહેવામાં આવે છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct antonym of 'Artificial'.",
+      "options": [
+        "Natural",
+        "False",
+        "Synthetic",
+        "Fake"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Artificial' means made by human, its opposite is 'Natural' which means found in nature.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with correct preposition: 'He is proficient ___ English grammar.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct preposition used with 'proficient' is 'in' (proficient in something).",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct passive voice of: 'The teacher is teaching the students.'",
+      "options": [
+        "The students are being taught by the teacher.",
+        "The students were taught by the teacher.",
+        "The students are taught by the teacher.",
+        "The students have been taught by the teacher."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present continuous tense 'is teaching' changes to 'are being taught' in passive voice.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક વ્યક્તિ ઉત્તર દિશામાં 15 મીટર ચાલે છે, પછી જમણી બાજુ વળીને 10 મીટર ચાલે છે, ફરીથી જમણી બાજુ વળીને 15 મીટર ચાલે છે, તો હવે તે શરૂઆતની જગ્યાથી કેટલા અંતરે અને કઈ દિશામાં હશે?",
+      "options": [
+        "10 મીટર, પૂર્વ",
+        "15 મીટર, પશ્ચિમ",
+        "10 મીટર, પશ્ચિમ",
+        "25 મીટર, ઉત્તર"
+      ],
+      "correctIndex": 0,
+      "explanation": "વ્યક્તિ ઉત્તરમાં 15 મીટર જઈ જમણે વળી 10 મીટર ચાલે છે અને ફરી જમણે વળી 15 મીટર પાછો ફરે છે, એટલે તે શરૂઆતની જગ્યાથી પૂર્વ દિશામાં 10 મીટરના અંતરે છે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "શ્રેણી પૂર્ણ કરો: 4, 9, 16, 25, 36, ?",
+      "options": [
+        "49",
+        "45",
+        "54",
+        "64"
+      ],
+      "correctIndex": 0,
+      "explanation": "આ શ્રેણી ક્રમિક પ્રાકૃતિક સંખ્યાઓના વર્ગની છે: 2^2=4, 3^2=9, 4^2=16, 5^2=25, 6^2=36, તેથી આગળ 7^2 = 49 આવશે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'PENCIL' ને 'QFODJM' લખવામાં આવે, તો 'PAPER' ને તે જ ભાષામાં શું લખાય?",
+      "options": [
+        "QBQFS",
+        "QBPEQ",
+        "OZOEQ",
+        "RBQFT"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +1 ઉમેરવામાં આવ્યું છે (P->Q, A->B, P->Q, E->F, R->S). જેથી 'PAPER' બને 'QBQFS'.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક પિતાની ઉંમર તેના પુત્રની ઉંમર કરતાં 3 ગણી છે. જો 10 વર્ષ પછી પિતાની ઉંમર પુત્રની ઉંમર કરતાં 2 ગણી થાય, તો પુત્રની હાલની ઉંમર કેટલી?",
+      "options": [
+        "10 વર્ષ",
+        "15 વર્ષ",
+        "20 વર્ષ",
+        "30 વર્ષ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ધારો કે પુત્રની ઉંમર x છે, પિતાની 3x. 10 વર્ષ પછી: 3x+10 = 2(x+10) => 3x+10 = 2x+20 => x = 10 વર્ષ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક વસ્તુ રૂ. 600 માં વેચવાથી 20% નો નફો થાય છે, તો તે વસ્તુની મૂળ કિંમત (Cost Price) કેટલી હશે?",
+      "options": [
+        "રૂ. 500",
+        "રૂ. 480",
+        "રૂ. 550",
+        "રૂ. 520"
+      ],
+      "correctIndex": 0,
+      "explanation": "મૂળ કિંમત = (વેચાણ કિંમત * 100) / (100 + નફા%) = (600 * 100) / 120 = રૂ. 500.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો a : b = 2 : 3 અને b : c = 4 : 5 હોય, તો a : c શોધો.",
+      "options": [
+        "8 : 15",
+        "2 : 5",
+        "6 : 10",
+        "3 : 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "a/c = (a/b) * (b/c) = (2/3) * (4/5) = 8/15, એટલે કે 8 : 15.",
+      "subject": "Maths"
+    },
+    {
+      "question": "ગુજરાતમાં 'સૌરાષ્ટ્ર યુનિવર્સિટી' કયા શહેરમાં આવેલી છે?",
+      "options": [
+        "રાજકોટ",
+        "ભાવનગર",
+        "જામનગર",
+        "જુનાગઢ"
+      ],
+      "correctIndex": 0,
+      "explanation": "સૌરાષ્ટ્ર યુનિવર્સિટી ગુજરાતના રાજકોટ જિલ્લામાં આવેલી અગ્રણી યુનિવર્સિટી છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા આર્ટિકલ હેઠળ 'બંધારણીય ઇલાજોનો હક' (Right to Constitutional Remedies) આપવામાં આવ્યો છે?",
+      "options": [
+        "આર્ટિકલ 32",
+        "આર્ટિકલ 19",
+        "આર્ટિકલ 21",
+        "આર્ટિકલ 14"
+      ],
+      "correctIndex": 0,
+      "explanation": "ડો. બાબાસાહેબ આંબેડકરે આર્ટિકલ 32 ને બંધારણનો આત્મા અને હૃદય કહ્યો છે, જે બંધારણીય ઇલાજોનો અધિકાર આપે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતની સૌથી મોટી નદી નર્મદા પર બનેલો 'સરદાર સરોવર ડેમ' ની કુલ ઊંચાઈ (પાયાથી સર્વોચ્ચ બિંદુ સુધી) કેટલી છે?",
+      "options": [
+        "138.68 મીટર",
+        "121.50 મીટર",
+        "150.00 મીટર",
+        "110.25 મીટર"
+      ],
+      "correctIndex": 0,
+      "explanation": "નર્મદા નદી પર સ્થિત સરદાર સરોવર બંધની કુલ ઊંચાઈ પાયાથી 138.68 મીટર છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં (વર્ષ 2024 ના અંતમાં / 2025 ની શરૂઆતમાં) ભારતના નવા કેબિનેટ સચિવ (Cabinet Secretary) તરીકે કોની નિમણૂક કરવામાં આવી છે?",
+      "options": [
+        "ટી. વી. સોમનાથન",
+        "રાજેશ કુમાર",
+        "અજય કુમાર ભલ્લા",
+        "રાજીવ ગૌબા"
+      ],
+      "correctIndex": 0,
+      "explanation": "ટી. વી. સોમનાથનને ભારતના કેબિનેટ સચિવ તરીકે નિયુક્ત કરવામાં આવ્યા છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "ઇન્ટરનેશનલ ક્રિકેટ કાઉન્સિલ (ICC) નું મુખ્યાલય કયા દેશમાં આવેલું છે?",
+      "options": [
+        "સંયુક્ત આરબ અમીરાત (દુબઈ)",
+        "સ્વિટ્ઝર્લૅન્ડ (લુસાને)",
+        "યુનાઇટેડ કિંગ્ડમ (લંડન)",
+        "ઓસ્ટ્રેલિયા (મેલબોર્ન)"
+      ],
+      "correctIndex": 0,
+      "explanation": "ICC નું મુખ્યાલય દુબઈ, સંયુક્ત આરબ અમીરાત (UAE) માં આવેલું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "ગુજરાત સરકાર દ્વારા તાજેતરમાં કઈ યોજના અંતર્ગત ગૌશાળાઓ અને પાંજરાપોળોને આર્થિક સહાય પૂરી પાડવામાં આવે છે?",
+      "options": [
+        "મુખ્ય મંત્રી ગૌમાતા પોષણ યોજના",
+        "નમો શ્રમિક સુરક્ષા યોજના",
+        "વ્હાલી દીકરી યોજના",
+        "કિસાન સર્વોદય યોજના"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગુજરાત સરકાર ગૌશાળાઓ અને પાંજરાપોળોના નિભાવ માટે 'મુખ્યમંત્રી ગૌમાતા પોષણ યોજના' અંતર્ગત સહાય આપે છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'URL' નું પૂરું નામ શું છે?",
+      "options": [
+        "Uniform Resource Locator",
+        "Universal Record Link",
+        "Unified Resource Line",
+        "Unique Reference Locator"
+      ],
+      "correctIndex": 0,
+      "explanation": "URL એટલે Uniform Resource Locator, જે ઇન્ટરનેટ પર વેબપેજ અથવા એડ્રેસ દર્શાવે છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "MS Excel માં ફાઇલનું ડિફોલ્ટ એક્સટેન્શન (Default Extension) કયું હોય છે?",
+      "options": [
+        ".xlsx",
+        ".docx",
+        ".pptx",
+        ".txt"
+      ],
+      "correctIndex": 0,
+      "explanation": "આધુનિક MS Excel વર્ઝનમાં સ્પ્રેડશીટ ફાઇલનું ડિફોલ્ટ એક્સટેન્શન .xlsx હોય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયું ડિવાઈસ ઇનપુટ અને આઉટપુટ બંને તરીકે કાર્ય કરે છે?",
+      "options": [
+        "ટચ સ્ક્રીન (Touch Screen)",
+        "કીબોર્ડ (Keyboard)",
+        "મોનિટર (Monitor)",
+        "પ્રિન્ટર (Printer)"
+      ],
+      "correctIndex": 0,
+      "explanation": "ટચ સ્ક્રીન દ્વારા ડેટા ઇનપુટ પણ થઈ શકે છે અને ડિસ્પ્લે તરીકે આઉટપુટ પણ જોઈ શકાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટરની મેમરીમાં 1 ગીગાબાઈટ (1 GB) એટલે કેટલા મેગાબાઈટ્સ (MB) થાય?",
+      "options": [
+        "1024 MB",
+        "1000 MB",
+        "512 MB",
+        "2048 MB"
+      ],
+      "correctIndex": 0,
+      "explanation": "બાઈનરી સિસ્ટમ મુજબ 1 GB (Gigabyte) = 1024 MB (Megabytes) થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં કોઈપણ ફાઇલ અથવા ફોલ્ડરને કાયમી ધોરણે (Permanently) ડિલીટ કરવા માટે કઈ શોર્ટકટ કી નો ઉપયોગ થાય છે?",
+      "options": [
+        "Shift + Delete",
+        "Ctrl + Delete",
+        "Alt + Delete",
+        "Ctrl + Shift + Delete"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shift + Delete દબાવવાથી ફાઇલ રિસાયકલ બિનમાં ગયા વગર સીધી કાયમી ધોરણે ડિલીટ થઈ જાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયો શબ્દ જોડણીની દૃષ્ટિએ સાચો છે?",
+      "options": [
+        "આશીર્વાદ",
+        "આશીરવાદ",
+        "આસીર્વાદ",
+        "આશીર્વાદ્"
+      ],
+      "correctIndex": 0,
+      "explanation": "સાચી જોડણી 'આશીર્વાદ' છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "'અંતરિયાળ' શબ્દનો સાચો અર્થ નીચેનામાંથી કયો છે?",
+      "options": [
+        "ખૂબ જ દૂરનું કે બહારનું",
+        "ઘણા સમય પહેલાનું",
+        "ખૂબ અંદરનું કે પછાત વિસ્તાર",
+        "ઉપરછલ્લું"
+      ],
+      "correctIndex": 2,
+      "explanation": "'અંતરિયાળ' એટલે ખૂબ અંદરનું અથવા પછાત ક્ષેત્ર.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "'શબ્દસૂત્ર' ની સાચી સંધિ છૂટી પાડો.",
+      "options": [
+        "શબ્દ + સૂત્ર",
+        "શબ્દ + અસૂત્ર",
+        "શબ્દા + સૂત્ર",
+        "શબ્દ + ઇસૂત્ર"
+      ],
+      "correctIndex": 0,
+      "explanation": "'શબ્દ + સૂત્ર' એ સાચી સંધિ છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "'જેના પર કોઈનો કાબૂ ન હોય' - આ વાક્ય માટે એક શબ્દ આપો.",
+      "options": [
+        "અંકુશિત",
+        "અનિયંત્રિત",
+        "સ્વૈચ્છિક",
+        "સ્વતંત્ર"
+      ],
+      "correctIndex": 1,
+      "explanation": "જેના પર કોઈનો કાબૂ ન હોય તેને 'અનિયંત્રિત' કહેવાય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "Fill in the blank with the correct article: 'She is ___ university student.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correctIndex": 0,
+      "explanation": "'university' નો ઉચ્ચાર 'યુ' (વ્યંજન ધ્વનિ)થી શરૂ થાય છે, તેથી 'a' મુકાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct indirect speech of: He said, 'I am reading a book now.'",
+      "options": [
+        "He said that he is reading a book now.",
+        "He said that he was reading a book then.",
+        "He says that he was reading a book then.",
+        "He told that he was reading a book now."
+      ],
+      "correctIndex": 1,
+      "explanation": "કાળ બદલાઈને Past Continuous બને અને 'now' નું 'then' થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "જો 15 કારીગરો એક દીવાલ 4 દિવસમાં બાંધી શકે, તો તે જ દીવાલ 6 કારીગરો કેટલા દિવસમાં બાંધી શકશે?",
+      "options": [
+        "8 દિવસ",
+        "10 દિવસ",
+        "12 દિવસ",
+        "6 દિવસ"
+      ],
+      "correctIndex": 1,
+      "explanation": "વ્યસ્ત પ્રમાણ મુજબ: 15 × 4 = 6 × x, તેથી x = 60 / 6 = 10 દિવસ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "રૂ. 5000 નું 10% લેખે 1 વર્ષનું અર્ધવાર્ષિક (Half-yearly) ચક્રવૃદ્ધિ વ્યાજ કેટલું થાય?",
+      "options": [
+        "રૂ. 512.50",
+        "રૂ. 500.00",
+        "રૂ. 525.00",
+        "રૂ. 550.00"
+      ],
+      "correctIndex": 2,
+      "explanation": "અર્ધવાર્ષિક વ્યાજ દર 5% અને સમય 2 અર્ધવર્ષ થાય. વ્યાજ = 5000 * (1 + 5/100)^2 - 5000 = રૂ. 525.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક લંબચોરસની લંબાઈ તેની પહોળાઈ કરતાં બધી બાજુથી 5 મીટર વધુ છે. જો પરિમિતિ 60 મીટર હોય, તો તેની લંબાઈ કેટલી?",
+      "options": [
+        "12.5 મીટર",
+        "15 મીટર",
+        "17.5 મીટર",
+        "20 મીટર"
+      ],
+      "correctIndex": 2,
+      "explanation": "ધારો કે પહોળાઈ x, લંબાઈ x+5. પરિમિતિ = 2(x + x+5) = 60 => 4x+10 = 60 => x = 12.5. લંબાઈ = 17.5 મીટર.",
+      "subject": "Maths"
+    },
+    {
+      "question": "શ્રેણી પૂર્ણ કરો: 3, 7, 15, 31, 63, ?",
+      "options": [
+        "125",
+        "127",
+        "131",
+        "115"
+      ],
+      "correctIndex": 1,
+      "explanation": "દરેક સંખ્યાને 2 વડે ગુણીને 1 ઉમેરવામાં આવ્યો છે (×2 + 1). 63 × 2 + 1 = 127.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'TABLE' ને 'UZGMJ' લખવામાં આવે, તો 'CHAIR' ને તે જ ભાષામાં શું લખાય?",
+      "options": [
+        "DIWLU",
+        "DJXMV",
+        "DHYLV",
+        "DMWKU"
+      ],
+      "correctIndex": 1,
+      "explanation": "અક્ષરોમાં ક્રમશઃ +1, +2, +3, +4, +5 નો ઉમેરો થાય છે. C+1=D, H+2=J, A+3=X, I+4=M, R+5=V.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક વ્યક્તિ પશ્ચિમ દિશા તરફ મોં રાખીને ઊભો છે. તે ઘડિયાળના કાંટાની દિશામાં (Clockwise) 90° ફરે છે અને પછી ઘડિયાળના કાંટાની વિરુદ્ધ દિશામાં 180° ફરે છે. હવે તેનું મોં કઈ દિશામાં હશે?",
+      "options": [
+        "ઉત્તર",
+        "દક્ષિણ",
+        "પૂર્વ",
+        "પશ્ચિમ"
+      ],
+      "correctIndex": 2,
+      "explanation": "પશ્ચિમથી 90° CW એટલે ઉત્તર, ઉત્તરથી 180° CCW એટલે દક્ષિણ? ના, ઉત્તરથી 180 વિરુદ્ધ એટલે દક્ષિણ. ચાલો ચકાસીએ: પશ્ચિમથી CW 90° = ઉત્તર. ઉત્તરથી CCW 180° = દક્ષિણ.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં 'શૂલપાણેશ્વર વન્યજીવ અભ્યારણ્ય' આવેલું છે?",
+      "options": [
+        "નર્મદા",
+        "ડાંગ",
+        "વલસાડ",
+        "તાપી"
+      ],
+      "correctIndex": 0,
+      "explanation": "શૂલપાણેશ્વર વન્યજીવ અભ્યારણ્ય નર્મદા જિલ્લામાં આવેલું છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા આર્ટિકલ હેઠળ 'રાષ્ટ્રપતિ શાસન' (State Emergency) લાદવાની જોગવાઈ છે?",
+      "options": [
+        "આર્ટિકલ 352",
+        "આર્ટિકલ 356",
+        "આર્ટિકલ 360",
+        "આર્ટિકલ 370"
+      ],
+      "correctIndex": 1,
+      "explanation": "બંધારણના આર્ટિકલ 356 હેઠળ રાજ્યોમાં રાષ્ટ્રપતિ શાસનની જોગવાઈ છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતના કયા શહેરમાં 'સૂર્યમંદિર' (મોઢેરા) આવેલું છે, જે પુષ્પાવતી નદીના કિનારે છે?",
+      "options": [
+        "પાટણ",
+        "મહેસાણા",
+        "બનાસકાંઠા",
+        "ગાંધીનગર"
+      ],
+      "correctIndex": 1,
+      "explanation": "મોઢેરાનું સૂર્યમંદિર મહેસાણા જિલ્લામાં પુષ્પાવતી નદીના કિનારે આવેલું છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં (2024-25) માં યોજાયેલ 'ફિફા અંડર-20 વર્લ્ડ કપ' અથવા અન્ય વૈશ્વિક ફૂટબોલ ટુર્નામેન્ટ સંદર્ભે, ફિફા (FIFA) નું મુખ્ય મથક કયા દેશમાં આવેલું છે?",
+      "options": [
+        "સ્વિટ્ઝર્લૅન્ડ (જ્યુરિચ)",
+        "ફ્રાન્સ (પેરિસ)",
+        "યુકે (લંડન)",
+        "જર્મની (બર્લિન)"
+      ],
+      "correctIndex": 0,
+      "explanation": "FIFA નું મુખ્ય મથક જ્યુરિચ, સ્વિટ્ઝર્લૅન્ડ ખાતે આવેલું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વર્ષ 2024-25 દરમિયાન ગુજરાત સરકાર દ્વારા પ્રવાસીઓને આકર્ષવા માટે કયા ક્ષેત્રે વિશેષ 'ગ્રીન ટુરિઝમ' નીતિની જાહેરાત કરવામાં આવી છે?",
+      "options": [
+        "ટેન્ટ સિટી અને હોમસ્ટે",
+        "ઇકો-ટુરિઝમ અને વન્યજીવ સર્કિટ",
+        "મેડિકલ ટુરિઝમ",
+        "ક્રૂઝ ટુરિઝમ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ગુજરાત સરકાર ઇકો-ટુરિઝમ અને જંગલ વિસ્તારના પ્રવાસનને પ્રોત્સાહન આપી રહી છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "તાજેતરમાં ભારત સરકાર દ્વારા કયા મિશન અંતર્ગત દેશમાં સેમિકન્ડક્ટર મેન્યુફેક્ચરિંગ પ્લાન્ટ્સને મંજૂરી આપવામાં આવી છે?",
+      "options": [
+        "India Semiconductor Mission (ISM)",
+        "Make in India 2.0",
+        "Atmanirbhar Bharat Tech",
+        "Digital India Core"
+      ],
+      "correctIndex": 0,
+      "explanation": "India Semiconductor Mission હેઠળ ગુજરાત અને અન્ય રાજ્યોમાં સેમિકન્ડક્ટર પ્રોજેક્ટ્સ સ્થપાઈ રહ્યા છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'WAN' નું પૂરું નામ શું છે?",
+      "options": [
+        "Wireless Area Network",
+        "Wide Area Network",
+        "Wired Access Network",
+        "Web Application Node"
+      ],
+      "correctIndex": 1,
+      "explanation": "'WAN' નું પૂરું નામ Wide Area Network થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "MS Word માં લખાણને 'Bold' કરવા માટેની શોર્ટકટ કી કઈ છે?",
+      "options": [
+        "Ctrl + B",
+        "Ctrl + D",
+        "Ctrl + I",
+        "Ctrl + U"
+      ],
+      "correctIndex": 0,
+      "explanation": "લખાણને ઘટ્ટ (Bold) કરવા માટે Ctrl + B નો ઉપયોગ થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયું સર્ચ એન્જિન (Search Engine) નથી?",
+      "options": [
+        "Google",
+        "Yahoo",
+        "Windows Explorer",
+        "Bing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Windows Explorer એ માઇક્રોસોફ્ટ વિન્ડોઝનું ફાઇલ મેનેજમેન્ટ ટૂલ છે, સર્ચ એન્જિન નથી.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટરની મેમરીના માપમાં સૌથી મોટો એકમ નીચેનામાંથી કયો છે?",
+      "options": [
+        "Megabyte (MB)",
+        "Gigabyte (GB)",
+        "Terabyte (TB)",
+        "Kilobyte (KB)"
+      ],
+      "correctIndex": 2,
+      "explanation": "આપેલા વિકલ્પોમાં Terabyte (TB) સૌથી મોટો એકમ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "ઇન્ટરનેટ પર ડેટા મોકલવા કે મેળવવા માટે કયા પ્રોટોકોલનો ઉપયોગ મુખ્યત્વે થાય છે?",
+      "options": [
+        "TCP/IP",
+        "FTP",
+        "HTML",
+        "HTTP"
+      ],
+      "correctIndex": 0,
+      "explanation": "Transmission Control Protocol / Internet Protocol (TCP/IP) એ ઇન્ટરનેટનો મૂળભૂત પ્રોટોકોલ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "'જેના પાર ઉતરી શકાતું નથી તે' - શબ્દસમૂહ માટે એક શબ્દ આપો.",
+      "options": [
+        "અગમ્ય",
+        "અપાર",
+        "અઉતાર",
+        "અધ્યેય"
+      ],
+      "correctIndex": 1,
+      "explanation": "જેના પાર ન ઉતરી શકાય તેને 'અપાર' કહેવાય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "નીચેનામાંથી કયો શબ્દ 'પારદર્શક' શબ્દનો વિરુદ્ધાર્થી નથી?",
+      "options": [
+        "અપારદર્શક",
+        "આચ્છાદિત",
+        "ઘેરૂ",
+        "અધોગામી"
+      ],
+      "correctIndex": 3,
+      "explanation": "'અપારદર્શક', 'આચ્છાદિત' અને 'ઘેરૂ' એ પારદર્શક કે સ્પષ્ટતાના સંદર્ભમાં વિરોધી અર્થ સૂચવી શકે છે, જ્યારે 'અધોગામી' નો અર્થ નીચે તરફ જનાર થાય છે, જે તેનો વિરુદ્ધાર્થી નથી.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "એક ટ્રેન 72 કિમી/કલાકની ઝડપે દોડી રહી છે, તો તે 15 સેંકંડમાં કેટલું અંતર કાપશે?",
+      "options": [
+        "250 મીટર",
+        "300 મીટર",
+        "350 મીટર",
+        "400 મીટર"
+      ],
+      "correctIndex": 1,
+      "explanation": "ઝડપ = 72 કિમી/કલાક = 72 × (5/18) = 20 મીટર/સેંકંડ. અંતર = ઝડપ × સમય = 20 × 15 = 300 મીટર.",
+      "subject": "Maths"
+    }
+  ]
+}

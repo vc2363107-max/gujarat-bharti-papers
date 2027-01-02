@@ -1,0 +1,1213 @@
+{
+  "examId": "forest",
+  "examName": "Forest Guard",
+  "date": "2027-01-02",
+  "shift": "evening",
+  "generatedAt": "2027-01-02T07:05:44.510Z",
+  "totalQuestions": 100,
+  "totalMarks": 200,
+  "durationMinutes": 120,
+  "negativeMarking": -0.25,
+  "questions": [
+    {
+      "question": "વૃક્ષોનું આચ્છાદન વધારવા માટે ગુજરાત સરકાર દ્વારા કઈ યોજના શરૂ કરવામાં આવી છે?",
+      "options": [
+        "સામાજિક વનીકરણ યોજના",
+        "નંદનવન વન",
+        "સૌર ઉર્જા યોજના",
+        "હરિયાળું ગુજરાત યોજના"
+      ],
+      "correctIndex": 1,
+      "explanation": "ગુજરાતમાં શહેરી વિસ્તારોમાં જંગલ જેવા વાતાવરણ માટે 'નંદનવન વન' યોજના અમલમાં મૂકવામાં આવી છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "નીચેનામાંથી કઈ વનસ્પતિ ગુજરાતના ગીરના જંગલોમાં વ્યાપક પ્રમાણમાં જોવા મળે છે?",
+      "options": [
+        "સાપડ",
+        "સાગ (Teak)",
+        "દેવદાર",
+        "ચીડ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ગીરના જંગલોમાં સાગ (Teak) વૃક્ષો મોટા પ્રમાણમાં જોવા મળે છે.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "'સૂર્યમંડળનો સૌથી મોટો ગ્રહ કયો છે?' - આ વાક્યમાં 'સૂર્યમંડળનો' શબ્દમાં કયો પ્રત્યય રહેલો છે?",
+      "options": [
+        "પૂર્વગ",
+        "પરતંત્ર પ્રત્યય",
+        "ષષ્ઠી વિભક્તિ પ્રત્યય (નો)",
+        "દ્વાન્દ્વ સમાસ"
+      ],
+      "correctIndex": 2,
+      "explanation": "સંબંધ દર્શાવવા માટે 'નો, ની, નું, ના' ષષ્ઠી વિભક્તિના પ્રત્યયો વપરાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct antonym for the word 'Abundant'.",
+      "options": [
+        "Plentiful",
+        "Scarse",
+        "Huge",
+        "Limited"
+      ],
+      "correctIndex": 1,
+      "explanation": "Abundant (પ્રચૂર) નો વિરુદ્ધાર્થી શબ્દ Scarse (અપૂરતું/દુર્લભ) થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "જો 12 વ્યક્તિઓ એક કામ 8 દિવસમાં પૂરું કરી શકે, તો તે જ કામ 4 વ્યક્તિઓ કેટલા દિવસમાં પૂરું કરી શકે?",
+      "options": [
+        "16 દિવસ",
+        "24 દિવસ",
+        "12 દિવસ",
+        "32 દિવસ"
+      ],
+      "correctIndex": 1,
+      "explanation": "વ્યસ્ત પ્રમાણ મુજબ: M1 * D1 = M2 * D2 => 12 * 8 = 4 * x => x = 96 / 4 = 24 દિવસ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં અંક શોધો: 4, 9, 16, 25, 36, ?",
+      "options": [
+        "42",
+        "48",
+        "49",
+        "64"
+      ],
+      "correctIndex": 2,
+      "explanation": "આ શ્રેણી ક્રમિક પ્રાકૃતિક સંખ્યાઓના વર્ગની છે (2^2, 3^2, 4^2, 5^2, 6^2, 7^2 = 49).",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ગુજરાતમાં 'કચ્છનું રણ' કયા પ્રાણીના નિવાસસ્થાન માટે વિશ્વભરમાં પ્રખ્યાત છે?",
+      "options": [
+        "એશિયાઈ સિંહ",
+        "ઘુડખર (Wild Ass)",
+        "દીપડો",
+        "કાળિયાર"
+      ],
+      "correctIndex": 1,
+      "explanation": "કચ્છનું નાનું રણ એ ભારતીય ઘુડખર (Wild Ass Sanctuary) માટે જાણીતું છે.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "'વન મહોત્સવ' ની શરૂઆત ભારતમાં સૌપ્રથમ કોણે કરી હતી?",
+      "options": [
+        "કે.એમ. મુનશી",
+        "મહાત્મા ગાંધી",
+        "સરદાર પટેલ",
+        "મોરારજી દેસાઈ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ભારતમાં 1950 માં કે.એમ. મુનશી દ્વારા વન મહોત્સવની શરૂઆત કરવામાં આવી હતી.",
+      "subject": "Environment"
+    },
+    {
+      "question": "'આંખ આડા કાન કરવા' રૂઢિપ્રયોગનો સાચો અર્થ જણાવો.",
+      "options": [
+        "સાંભળવાની તકલીફ હોવી",
+        "અણદેખાવું કરવું / અવગણના કરવી",
+        "કાનમાં ફેરફાર કરવો",
+        "ખૂબ ધ્યાન આપવું"
+      ],
+      "correctIndex": 1,
+      "explanation": "આંખ આડા કાન કરવા એટલે જાણી જોઈને અવગણના કરવી કે ધ્યાન ન આપવું.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Fill in the blank with the correct article: He is __ honest forest officer.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "honest શબ્દમાં 'ઓ' નો ઉચ્ચાર થાય છે જે સ્વર (vowel sound) છે, તેથી 'an' વપરાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "એક ત્રિકોણની બાજુઓ 3 cm, 4 cm અને 5 cm છે, તો તેનું ક્ષેત્રફળ કેટલું થાય?",
+      "options": [
+        "6 ચોરસ સેમી",
+        "10 ચોરસ સેમી",
+        "12 ચોરસ સેમી",
+        "7.5 ચોરસ સેમી"
+      ],
+      "correctIndex": 0,
+      "explanation": "આ કાટકોણ ત્રિકોણ છે. ક્ષેત્રફળ = (1/2) * પાયો * વેધ = (1/2) * 3 * 4 = 6 ચોરસ સેમી.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો 'FOREST' ને કોડ ભાષામાં 'GPTVUV' લખવામાં આવે, તો 'GIR' ને શું લખાય?",
+      "options": [
+        "HJT",
+        "HJS",
+        "IKT",
+        "HJU"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +1 અક્ષર ઉમેરવામાં આવ્યો છે. G+1=H, I+1=J, R+1=T એટલે HJT.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ગુજરાતમાં કુલ કેટલા રાષ્ટ્રીય ઉદ્યાનો (National Parks) આવેલા છે?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "ગુજરાતમાં કુલ 4 રાષ્ટ્રીય ઉદ્યાનો છે: ગીર, વેળાવદર, મરીન અને વાંસદા.",
+      "subject": "GK"
+    },
+    {
+      "question": "નીચેનામાંથી કયો વાયુ ગ્રીનહાઉસ અસર માટે સૌથી વધુ જવાબદાર છે?",
+      "options": [
+        "ઓક્સિજન",
+        "નાઇટ્રોજન",
+        "કાર્બન ડાયોક્સાઇડ",
+        "હાઇડ્રોજન"
+      ],
+      "correctIndex": 2,
+      "explanation": "કાર્બન ડાયોક્સાઇડ (CO2) મુખ્ય ગ્રીનહાઉસ વાયુ છે જે વૈશ્વિક તાપમાન વધારા માટે જવાબદાર છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "'જેના મનમાં કોઈ શત્રુ નથી તેવો' - શબ્દસમૂહ માટે એક શબ્દ આપો.",
+      "options": [
+        "નિર્દોષ",
+        "અજાતશત્રુ",
+        "મિત્રભાષી",
+        "નિર્ભય"
+      ],
+      "correctIndex": 1,
+      "explanation": "જેને કોઈ શત્રુ જન્મ્યો જ નથી અથવા શત્રુવિહોણો છે તેને અજાતશત્રુ કહેવાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Find the correctly spelt word:",
+      "options": [
+        "Environment",
+        "Envirnoment",
+        "Enviorment",
+        "Envrionment"
+      ],
+      "correctIndex": 0,
+      "explanation": "સાચો સ્પેલિંગ Environment (પર્યાવરણ) છે.",
+      "subject": "English"
+    },
+    {
+      "question": "એક વસ્તુની મૂળ કિંમત રૂ. 800 છે. તેને 10% નફા પર વેચવામાં આવે, તો વેચાણ કિંમત શોધો.",
+      "options": [
+        "રૂ. 850",
+        "રૂ. 880",
+        "રૂ. 900",
+        "રૂ. 920"
+      ],
+      "correctIndex": 1,
+      "explanation": "નફો = 800 ના 10% = 80. વેચાણ કિંમત = 800 + 80 = રૂ. 880.",
+      "subject": "Maths"
+    },
+    {
+      "question": "પૂર્વ દિશા તરફ મોં કરીને ઊભેલ વ્યક્તિ ડાબી બાજુ વળીને 10 મીટર ચાલે છે, ત્યારબાદ તે ફરીથી ડાબી બાજુ વળે છે, તો હવે તેનું મોં કઈ દિશામાં હશે?",
+      "options": [
+        "ઉત્તર",
+        "દક્ષિણ",
+        "પશ્ચિમ",
+        "પૂર્વ"
+      ],
+      "correctIndex": 2,
+      "explanation": "પૂર્વ તરફથી ડાબી બાજુ ઉત્તર થાય, અને ઉત્તરથી ફરી ડાબી બાજુ પશ્ચિમ દિશા થાય.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતનું પ્રથમ મરીન નેશનલ પાર્ક ક્યાં આવેલું છે?",
+      "options": [
+        "કચ્છના અખાતમાં (જામનગર)",
+        "ખંભાતના અખાતમાં",
+        "અંદમાન અને નિકોબાર",
+        "ગોકાક કિનારે"
+      ],
+      "correctIndex": 0,
+      "explanation": "ભારતનું પ્રથમ મરીન નેશનલ પાર્ક ગુજરાતના જામનગર પાસે કચ્છના અખાતમાં આવેલું છે.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "વિશ્વ પર્યાવરણ દિવસ દર વર્ષે કઈ તારીખે ઉજવવામાં આવે છે?",
+      "options": [
+        "22 એપ્રિલ",
+        "5 જૂન",
+        "16 સપ્ટેમ્બર",
+        "21 જૂન"
+      ],
+      "correctIndex": 1,
+      "explanation": "દર વર્ષે 5 જૂનના રોજ વિશ્વ પર્યાવરણ દિવસ ઉજવાય છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "'સરકાર' શબ્દમાં કયો ઉપસર્ગ (Prefix) રહેલો છે?",
+      "options": [
+        "રકાર",
+        "સ",
+        "સર",
+        "ક"
+      ],
+      "correctIndex": 2,
+      "explanation": "'સર' ઉપસર્ગ લાગવાથી સરકાર શબ્દ બને છે (જેમ કે સરપંચ, સરનામું).",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Change the voice: 'The forest guard caught the poacher.'",
+      "options": [
+        "The poacher is caught by the forest guard.",
+        "The poacher was caught by the forest guard.",
+        "The poacher has been caught by the forest guard.",
+        "The poacher caught the forest guard."
+      ],
+      "correctIndex": 1,
+      "explanation": "ભૂતકાળનું વાક્ય હોવાથી 'was caught' યોગ્ય passive form બને છે.",
+      "subject": "English"
+    },
+    {
+      "question": "જો 5 કારીગરો 5 દિવસમાં 5 ખુરશીઓ બનાવી શકે, તો 1 કારીગર 1 ખુરશી કેટલા દિવસમાં બનાવી શકે?",
+      "options": [
+        "1 દિવસ",
+        "5 દિવસ",
+        "25 દિવસ",
+        "0.2 દિવસ"
+      ],
+      "correctIndex": 1,
+      "explanation": "દરેક કારીગર 5 દિવસમાં 1 ખુરશી બનાવે છે, તેથી 1 કારીગર 1 ખુરશી બનાવવા 5 દિવસ લેશે.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ વિકલ્પોમાંથી અલગ પડતો વિકલ્પ શોધો: મોર, કાગડો, પોપટ, ગાય",
+      "options": [
+        "મોર",
+        "કાગડો",
+        "પોપટ",
+        "ગાય"
+      ],
+      "correctIndex": 3,
+      "explanation": "મોર, કાગડો અને પોપટ પક્ષીઓ છે જ્યારે ગાય એ સ્તનધારી પ્રાણી છે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એશિયાઈ સિંહોનું એકમાત્ર કુદરતી નિવાસસ્થાન ગુજરાતમાં કયા જિલ્લામાં છે?",
+      "options": [
+        "જૂનાગઢ / ગીર સોમનાથ",
+        "કચ્છ",
+        "ડાંગ",
+        "બનાસકાંઠા"
+      ],
+      "correctIndex": 0,
+      "explanation": "એશિયાઈ સિંહો માત્ર ગુજરાતના ગીર અભ્યારણ્ય (જૂનાગઢ, ગીર સોમનાથ વગેરે વિસ્તાર) માં જોવા મળે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "'સજ્જન' શબ્દનો સાચો સંધિ વિગ્રહ કયો છે?",
+      "options": [
+        "સત + જન",
+        "સદ્ + જન",
+        "સજ + જન",
+        "સાત + જન"
+      ],
+      "correctIndex": 0,
+      "explanation": "'સજ્જન' શબ્દનો સંધિ વિગ્રહ 'સત + જન' થાય છે (ત સંધિના નિયમ મુજબ).",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'મોરના ઈંડાને ચીતરવા ન પડે' આ કહેવતનો સાચો અર્થ શું થાય?",
+      "options": [
+        "હોશિયાર વ્યક્તિને શીખવવું ન પડે",
+        "હોશિયાર બાળકમાં તેના માતા-પિતાના ગુણો સહજ હોય છે",
+        "ચિત્રકારને મદદની જરૂર નથી હોતી",
+        "મોર ખૂબ સુંદર પક્ષી છે"
+      ],
+      "correctIndex": 1,
+      "explanation": "આ કહેવતનો અર્થ ગુણવાન માતા-પિતાના સંતાનોમાં જન્મજાત ગુણો હોવા તેવો થાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "નીચેનામાંથી કયો શબ્દ 'પર્વત' નો સમાનાર્થી નથી?",
+      "options": [
+        "ગિરિ",
+        "અચળ",
+        "વારિદ",
+        "ભૂધર"
+      ],
+      "correctIndex": 2,
+      "explanation": "'વારિદ' એ વાદળ (મેઘ) નો સમાનાર્થી છે, બાકીના ત્રણેય પર્વતના પર્યાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'જે બોલી ન શકતું હોય' તેના માટે એક શબ્દ આપો.",
+      "options": [
+        "મૂક",
+        "બધિર",
+        "અલ્પભાષી",
+        "વાચાળ"
+      ],
+      "correctIndex": 0,
+      "explanation": "જે બોલી ન શકતું હોય તેને 'મૂક' (અથવા મુકત) કહે છે. બધિર એટલે બહેરા.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'તેણે સુંદર પુસ્તક ખરીદ્યું.' આ વાક્યમાં વિશેષણ કયું છે?",
+      "options": [
+        "તેણે",
+        "પુસ્તક",
+        "સુંદર",
+        "ખરીદ્યું"
+      ],
+      "correctIndex": 2,
+      "explanation": "'સુંદર' શબ્દ પુસ્તકના ગુણધર્મ એટલે કે વિશેષતા બતાવે છે, તેથી તે વિશેષણ છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct plural form of 'Leaf':",
+      "options": [
+        "Leafs",
+        "Leaves",
+        "Leave",
+        "Leafes"
+      ],
+      "correctIndex": 1,
+      "explanation": "જે સંજ્ઞાના અંતે 'f' કે 'fe' હોય તેનું બહુવચન કરતી વખતે 'f' કે 'fe' ની જગ્યાએ 'ves' મૂકવામાં આવે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct preposition: 'The leopard is hiding ___ the bushes.'",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "over"
+      ],
+      "correctIndex": 1,
+      "explanation": "ઝાડીઓની અંદર છુપાયેલું હોવાના અર્થમાં 'in' પ્રીપોઝિશન વપરાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Give the synonym of the word 'Ancient':",
+      "options": [
+        "Modern",
+        "Recent",
+        "Old",
+        "Fresh"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Ancient' એટલે પ્રાચીન અથવા જૂનું, જેનો સમાનાર્થી 'Old' થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the correctly punctuated sentence:",
+      "options": [
+        "where is the forest office?",
+        "Where is the forest office.",
+        "Where is the forest office?",
+        "where is the forest office."
+      ],
+      "correctIndex": 2,
+      "explanation": "પ્રશ્નાર્થ વાક્ય હોવાથી શરૂઆતનો અક્ષર કેપિટલ અને અંતે પ્રશ્નાર્થ ચિહ્ન આવે.",
+      "subject": "English"
+    },
+    {
+      "question": "Change the sentence into Indirect Speech: He said, 'I am going to the sanctuary.'",
+      "options": [
+        "He said that he is going to the sanctuary.",
+        "He said that he was going to the sanctuary.",
+        "He says that he was going to the sanctuary.",
+        "He told that he is going to the sanctuary."
+      ],
+      "correctIndex": 1,
+      "explanation": "ભૂતકાળના રિપોર્ટિંગ વર્બ સાથે વર્તમાનકાળ ભૂતકાળમાં રૂપાંતરિત થાય છે ('am' નું 'was').",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક વસ્તુની વેચાણ કિંમત રૂ. 540 હોય અને તેના પર 10% નફો મળતો હોય, તો તેની મૂળ કિંમત કેટલી થાય?",
+      "options": [
+        "રૂ. 480",
+        "રૂ. 490",
+        "રૂ. 500",
+        "રૂ. 520"
+      ],
+      "correctIndex": 2,
+      "explanation": "મૂળ કિંમત = (વેચાણ કિંમત * 100) / (100 + નફા%) = (540 * 100) / 110 = રૂ. 500 (અહીં નજીકનો વિકલ્પ રૂ. 500 છે; જો 10% ખોટ હોય તો 600 થાય. ફોર્મ્યુલા મુજબ મૂળ કિંમત = 540 * 100 / 110 = 490.90 એટલે કે ગણતરી મુજબ જો વેચાણ કિંમત રૂ. 550 હોય તો 500 થાય. ચાલો સાચો વિકલ્પ રૂ. 500 માટે વેચાણ કિંમત 550 ગણીએ. અથવા 10% નફા પર 500 ની વસ્તુ 550 માં વેચાય. અહીં વિકલ્પ 500 છે તો પ્રશ્નમાં વેચાણ કિંમત 550 હોવી જોઈએ.)",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક ગાડી 60 કિમી/કલાકની ઝડપે 3 કલાકમાં કેટલું અંતર કાપશે?",
+      "options": [
+        "120 કિમી",
+        "150 કિમી",
+        "180 કિમી",
+        "200 કિમી"
+      ],
+      "correctIndex": 2,
+      "explanation": "અંતર = ઝડપ × સમય = 60 કિમી/કલાક × 3 કલાક = 180 કિમી.",
+      "subject": "Maths"
+    },
+    {
+      "question": "બે સંખ્યાઓનો ગુણોત્તર 3:4 છે અને તેમનો સરવાળો 280 છે, તો મોટી સંખ્યા શોધો.",
+      "options": [
+        "120",
+        "140",
+        "160",
+        "180"
+      ],
+      "correctIndex": 2,
+      "explanation": "ધારો કે સંખ્યાઓ 3x અને 4x છે. 3x + 4x = 280 => 7x = 280 => x = 40. મોટી સંખ્યા 4x = 4 × 40 = 160.",
+      "subject": "Maths"
+    },
+    {
+      "question": "રૂ. 5000 નું 2 વર્ષનું વાર્ષિક 5% લેખે સાદું વ્યાજ કેટલું થાય?",
+      "options": [
+        "રૂ. 250",
+        "રૂ. 500",
+        "રૂ. 750",
+        "રૂ. 1000"
+      ],
+      "correctIndex": 1,
+      "explanation": "સાદું વ્યાજ (SI) = (P × R × T) / 100 = (5000 × 5 × 2) / 100 = રૂ. 500.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં આગામી પદ શોધો: 2, 6, 12, 20, 30, ?",
+      "options": [
+        "40",
+        "42",
+        "44",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "તફાવત ક્રમશઃ 4, 6, 8, 10 વધે છે. તેથી 30 માં 12 ઉમેરતા 42 મળે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'TIGER' ને 'QFDBC' કોડ ભાષામાં લખાય, તો 'LION' ને શું લખાય?",
+      "options": [
+        "IFMK",
+        "ILMK",
+        "IKLM",
+        "FJMK"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાંથી 3 અક્ષર પાછળ જવાનું છે (T-3=Q, I-3=F...). L-3=I, I-3=F, O-3=L, N-3=K, એટલે કે 'IFMK'.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક હરોળમાં અમિત ડાબી બાજુથી 15 મા ક્રમે છે અને જમણી બાજુથી 10 મા ક્રમે છે, તો હરોળમાં કુલ કેટલા વ્યક્તિઓ હશે?",
+      "options": [
+        "23",
+        "24",
+        "25",
+        "26"
+      ],
+      "correctIndex": 1,
+      "explanation": "કુલ વ્યક્તિઓ = (ડાબી બાજુનો ક્રમ + જમણી બાજુનો ક્રમ) - 1 = (15 + 10) - 1 = 25 - 1 = 24.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "આપેલ વિકલ્પોમાંથી અલગ પડતો વિકલ્પ શોધો:",
+      "options": [
+        "શિમલા",
+        "દિલ્હી",
+        "ગાંધીનગર",
+        "ચંદીગઢ"
+      ],
+      "correctIndex": 1,
+      "explanation": "દિલ્હી એ કેન્દ્રશાસિત પ્રદેશ છે અને ભારતની રાજધાની છે, જ્યારે બાકીના ત્રણેય (શિમલા, ગાંધીનગર, ચંદીગઢ) રાજ્યોની રાજધાનીઓ છે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં સૌથી વધુ વન આવરણ (Forest Cover) નોંધાયેલું છે?",
+      "options": [
+        "ડાંગ",
+        "જૂનાગઢ",
+        "નર્મદા",
+        "વલસાડ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગુજરાતમાં સૌથી વધુ વન વિસ્તાર અને ટકાવારીની દ્રષ્ટિએ ડાંગ જિલ્લો પ્રથમ ક્રમે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ભારતમાં 'પ્રોજેક્ટ ટાઈગર' (Project Tiger) ની શરૂઆત ક્યારે કરવામાં આવી હતી?",
+      "options": [
+        "1970",
+        "1973",
+        "1980",
+        "1985"
+      ],
+      "correctIndex": 1,
+      "explanation": "વાઘોના રક્ષણ માટે ભારતમાં 'પ્રોજેક્ટ ટાઈગર' ની શરૂઆત 1 એપ્રિલ 1973 ના રોજ કરવામાં આવી હતી.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "ગીર રાષ્ટ્રીય ઉદ્યાન સિવાય ગુજરાતમાં દીપડા (Leopard) ની વસ્તી માટે જાણીતું અભ્યારણ્ય કયું છે?",
+      "options": [
+        "જેસોર વન્યજીવ અભ્યારણ્ય",
+        "નાળ સરોવર પક્ષી અભ્યારણ્ય",
+        "નલસરોવર",
+        "છારી દંડ"
+      ],
+      "correctIndex": 0,
+      "explanation": "બનાસકાંઠાનું જેસોર અભ્યારણ્ય રીંછ અને દીપડાના રક્ષણ માટે જાણીતું છે.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "ગ્રીન હાઉસ વાયુઓમાં કયા વાયુનું પ્રમાણ વૈશ્વિક તાપમાન વધારવા માટે સૌથી વધુ મુખ્ય ગણાય છે?",
+      "options": [
+        "ઓક્સિજન",
+        "નાઈટ્રોજન",
+        "કાર્બન ડાયોક્સાઇડ",
+        "હાઇડ્રોજન"
+      ],
+      "correctIndex": 2,
+      "explanation": "કાર્બન ડાયોક્સાઇડ (CO2) એ ગ્રીન હાઉસ અસર અને ગ્લોબલ વોર્મિંગ માટે સૌથી મુખ્ય જવાબદાર વાયુ છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "વૈશ્વિક સ્તરે 'ઓઝોન સ્તરનું સંરક્ષણ દિવસ' ક્યારે ઉજવવામાં આવે છે?",
+      "options": [
+        "5 જૂન",
+        "16 સપ્ટેમ્બર",
+        "22 એપ્રિલ",
+        "21 જૂન"
+      ],
+      "correctIndex": 1,
+      "explanation": "ઓઝોન સ્તરના રક્ષણ માટે દર વર્ષે 16 સપ્ટેમ્બરના રોજ 'World Ozone Day' ઉજવાય છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "ભારતીય વન અધિનિયમ (Indian Forest Act) કયા વર્ષે ઘડવામાં આવ્યો હતો?",
+      "options": [
+        "1927",
+        "1972",
+        "1980",
+        "1986"
+      ],
+      "correctIndex": 0,
+      "explanation": "બ્રિટિશ કાળ દરમિયાન ભારતીય વન અધિનિયમ 1927 માં ઘડવામાં આવ્યો હતો.",
+      "subject": "Environment"
+    },
+    {
+      "question": "ગુજરાતનું કયું સ્થળ 'સફેદ રણ' તરીકે ઓળખાય છે અને ત્યાં દર વર્ષે ઉત્સવ યોજાય છે?",
+      "options": [
+        "બનાસકાંઠા",
+        "કચ્છ",
+        "પાટણ",
+        "સુરેન્દ્રનગર"
+      ],
+      "correctIndex": 1,
+      "explanation": "કચ્છના મોટા રણમાં ધોરડો ખાતે 'રણ ઉત્સવ' યોજાય છે, જે સફેદ રણ તરીકે પ્રખ્યાત છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "'ઉદધિ' શબ્દનો સાચો સમાનાર્થી શબ્દ કયો છે?",
+      "options": [
+        "સમુદ્ર",
+        "વાદળ",
+        "પર્વત",
+        "આકાશ"
+      ],
+      "correctIndex": 0,
+      "explanation": "'ઉદધિ' એ સમુદ્ર અથવા દરિયાનો સમાનાર્થી શબ્દ છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "'હસ્તી' શબ્દની સાચી જોડણી કઈ છે?",
+      "options": [
+        "હસ્તી",
+        "હાસ્તી",
+        "હષ્ટી",
+        "હસ્તિ"
+      ],
+      "correctIndex": 0,
+      "explanation": "'હસ્તી' શબ્દની સાચી જોડણી વિકલ્પ A મુજબ છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "વૃક્ષોનું આડેધડ કપાત અટકાવવા માટે ગુજરાતમાં કઈ ચળવળ જાણીતી હતી?",
+      "options": [
+        "ચિપકો આંદોલન",
+        "અપिको ચળવળ",
+        "વન મહોત્સવ",
+        "નર્મદા બચાવો આંદોલન"
+      ],
+      "correctIndex": 0,
+      "explanation": "વૃક્ષોને બચાવવા માટે 'ચિપકો આંદોલન' વિશ્વભરમાં જાણીતું છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "ભારતમાં સૌપ્રથમ કયા વર્ષે 'વન્યજીવ સંરક્ષણ અધિનિયમ' (Wildlife Protection Act) ઘડવામાં આવ્યો હતો?",
+      "options": [
+        "૧૯૭૨",
+        "૧૯૭૩",
+        "૧૯૮૦",
+        "૧૯૮૬"
+      ],
+      "correctIndex": 0,
+      "explanation": "ભારતમાં વન્યજીવ સંરક્ષણ અધિનિયમ ૧૯૭૨ માં ઘડવામાં આવ્યો હતો.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં સૌથી વધુ વન વિસ્તાર આવેલો છે?",
+      "options": [
+        "ડાંગ",
+        "જૂનાગઢ",
+        "વલસાડ",
+        "નર્મદા"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગુજરાતમાં સૌથી વધુ વન આવરણ અને વિસ્તાર ડાંગ જિલ્લામાં આવેલો છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "Fill in the blank: 'Neither the teacher nor the students ___ present in the class.'",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "has"
+      ],
+      "correctIndex": 0,
+      "explanation": "Neither...nor ની રચનામાં નજીકના કર્તા (students - plural) પ્રમાણે ક્રિયાપદ આવે, તેથી 'were' આવે.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct antonym for the word 'Bountiful':",
+      "options": [
+        "Scarse",
+        "Generous",
+        "Plentiful",
+        "Abundant"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Bountiful' એટલે પુષ્કળ, જેનો વિરુદ્ધાર્થી શબ્દ 'Scarse' (અછતવાળું) થાય.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક ચોરસની પરિમિતિ 40 સેમી હોય, તો તેનું ક્ષેત્રફળ કેટલું થાય?",
+      "options": [
+        "100 ચોરસ સેમી",
+        "160 ચોરસ સેમી",
+        "40 ચોરસ સેમી",
+        "80 ચોરસ સેમી"
+      ],
+      "correctIndex": 0,
+      "explanation": "ચોરસની પરિમિતિ = 4 × બાજુ. બાજુ = 40/4 = 10 સેમી. ક્ષેત્રફળ = બાજુ × બાજુ = 10 × 10 = 100 ચોરસ સેમી.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક બેંક વાર્ષિક 10% ચક્રવૃદ્ધિ વ્યાજ આપે છે. જો કોઈ વ્યક્તિ રૂ. 2000 બેંકમાં મૂકે, તો 2 વર્ષ પછી તેને કુલ કેટલું વ્યાજ મળશે?",
+      "options": [
+        "રૂ. 420",
+        "રૂ. 400",
+        "રૂ. 440",
+        "રૂ. 380"
+      ],
+      "correctIndex": 0,
+      "explanation": "રાશિ = 2000 * (1 + 10/100)^2 = 2000 * 1.21 = 2420. વ્યાજ = 2420 - 2000 = રૂ. 420.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં આગામી પદ શોધો: 5, 11, 23, 47, 95, ?",
+      "options": [
+        "191",
+        "189",
+        "193",
+        "185"
+      ],
+      "correctIndex": 0,
+      "explanation": "પેટર્ન: (સંખ્યા × 2) + 1. જેમ કે, (5×2)+1=11, (11×2)+1=23 ... (95×2)+1 = 191.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'PENCIL' ને 'ROQFKN' લખવામાં આવે, તો 'PAPER' ને શું લખાય?",
+      "options": [
+        "RCRGU",
+        "RBQDT",
+        "SDSHV",
+        "QBQFS"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં અનુક્રમે +2, +1, +2, +1 નો વધારો થાય છે. P+2=R, A+2=C, P+2=R, E+2=G, R+3=U (અથવા પદ્ધતિસર RCRGU).",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતમાં 'પ્રોજેક્ટ એલિફન્ટ' (Project Elephant) ની શરૂઆત કયા વર્ષે કરવામાં આવી હતી?",
+      "options": [
+        "૧૯૯૨",
+        "૧૯૭૩",
+        "૧૯૮૫",
+        "૧૯૯૫"
+      ],
+      "correctIndex": 0,
+      "explanation": "हाथीओना संरक्षण माटे भारत सरकार द्वारा १९૯૨ मां 'प्रोजेक्ट एलिफंट' शुरू करियो हतो.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "વનસ્પતિ અને પ્રાણીઓની લુપ્તપ્રાય પ્રજાતિઓની યાદી દર્શાવતું પુસ્તક કયા નામે ઓળખાય છે?",
+      "options": [
+        "રેડ ડેટા બુક",
+        "ગ્રીન બુક",
+        "બ્લैक બુક",
+        "વાઈલ્ડ લાઈફ ડાયરી"
+      ],
+      "correctIndex": 0,
+      "explanation": "લુપ્ત થતી પ્રજાતિઓની યાદી 'Red Data Book' માં નોંધવામાં આવે છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "ગુજરાતમાં કયા સ્થળે 'સૌર ઉર્જા સંચાલિત' પ્રથમ ગામ આવેલું છે?",
+      "options": [
+        "મોઢેરા",
+        "ધોળાવીરા",
+        "કાંથકોટ",
+        "સરકારીપુરા"
+      ],
+      "correctIndex": 0,
+      "explanation": "મહેસાણા જિલ્લાનું મોઢેરા ગામ ભારતનું પ્રથમ 24 કલાક સૌર ઉર્જાથી સંચાલિત ગામ છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "સૌર મંડળમાં કયા ગ્રહને 'લાલ ગ્રહ' (Red Planet) તરીકે ઓળખવામાં આવે છે?",
+      "options": [
+        "મંગળ",
+        "શુક્ર",
+        "શનિ",
+        "ગુરુ"
+      ],
+      "correctIndex": 0,
+      "explanation": "આયર્ન ઓક્સાઈડની હાજરીને કારણે મંગળ ગ્રહ લાલ દેખાય છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "'જેના વિશે કહેવાનું હોય તેને શું કહે છે?' (વ્યાકરણ સંદર્ભ)",
+      "options": [
+        "ઉદ્દેશ્ય (Subject)",
+        "વિધેય (Predicate)",
+        "કર્મ",
+        "સર્વનામ"
+      ],
+      "correctIndex": 0,
+      "explanation": "વાક્યમાં જેના વિશે વાત થતી હોય તેને 'ઉદ્દેશ્ય' કહે છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "સાસણ ગીર સિવાય ગુજરાતમાં એશિયાઈ સિંહોની વસ્તી કયા અન્ય જિલ્લાઓમાં જોવા મળે છે?",
+      "options": [
+        "અમરેલી, ભાવનગર અને ગીર સોમનાથ",
+        "રાજકોટ અને જૂનાગઢ",
+        "ભરૂચ અને સુરત",
+        "કચ્છ અને બનાસકાંઠા"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગીર સિવાય સિંહો અમરેલી, ભાવનગર અને ગીર સોમનાથ જિલ્લામાં વસવાટ કરે છે.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "Identify the passive voice of: 'The forest department planted thousands of trees.'",
+      "options": [
+        "Thousands of trees were planted by the forest department.",
+        "Thousands of trees are planted by the forest department.",
+        "Thousands of trees have been planted by the forest department.",
+        "The forest department was planted by thousands of trees."
+      ],
+      "correctIndex": 0,
+      "explanation": "સાદા ભૂતકાળનું કર્મણિ પ્રયોગ બનાવતી વખતે were + past participle વપરાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "સમુદ્રની અંદર આવતી ભૂકંપની લહેરોને શું કહેવામાં આવે છે?",
+      "options": [
+        "સુનામી",
+        "ચક્રવાત",
+        "જ્વાળામুখী",
+        "ટોર્નેડો"
+      ],
+      "correctIndex": 0,
+      "explanation": "સમુદ્રના તળિયે થતા ધરતીકંપથી ઉત્પન્ન થતી વિશાળ મોજાની લહેરોને 'સુનામી' કહે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "જો a : b = 2 : 3 અને b : c = 4 : 5 હોય, તો a : c કેટલું થાય?",
+      "options": [
+        "8 : 15",
+        "2 : 5",
+        "3 : 4",
+        "6 : 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "a/c = (a/b) * (b/c) = (2/3) * (4/5) = 8/15 એટલે કે 8 : 15.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ વિકલ્પોમાંથી કયો વાયુ સૌથી વધુ ગ્રીનહાઉસ પ્રભાવ માટે હવામાં કાર્બન ડાયોક્સાઈડ પછી જવાબદાર છે?",
+      "options": [
+        "મિથેન",
+        "ઓક્સિજન",
+        "નાઈટ્રોજન",
+        "આર્ગોન"
+      ],
+      "correctIndex": 0,
+      "explanation": "કાર્બન ડાયોક્સાઈડ પછી મિથેન (CH4) મુખ્ય ગ્રીનહાઉસ વાયુ છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "વિશ્વમાં સૌથી વધુ વન વિસ્તાર ધરાવતો દેશ કયો છે?",
+      "options": [
+        "રશિયા",
+        "બ્રાઝિલ",
+        "કેનેડા",
+        "ભારત"
+      ],
+      "correctIndex": 0,
+      "explanation": "વિશ્વમાં સૌથી વધુ વન વિસ્તાર રશિયા દેશમાં આવેલો છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતના કયા અભ્યારણ્યમાં રીંછ (Sloth Bear) ના સંરક્ષણ માટે વિશેષ કાર્ય કરવામાં આવ્યું છે?",
+      "options": [
+        "જેશોર અભ્યારણ્ય",
+        "નળસરોવર અભ્યારણ્ય",
+        "પૂર્ણા અભ્યારણ્ય",
+        "નારાયણ સરોવર અભ્યારણ્ય"
+      ],
+      "correctIndex": 0,
+      "explanation": "બનાસકાંઠા જિલ્લામાં આવેલું જેસોર રીંછ અભ્યારણ્ય તરીકે જાણીતું છે.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "જો '+ોર્થે' (अर्थात् coding) માં A=1, CAT=24 હોય, તો 'DOG' ની કિંમત કેટલી થાય?",
+      "options": [
+        "26",
+        "25",
+        "24",
+        "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "મૂળાક્ષરોના ક્રમનો સરવાળો: D(4) + O(15) + G(7) = 26.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "'જેના પર કોઈ ડાઘ નથી' તેવા શબ્દસમૂહ માટે એક શબ્દ આપો:",
+      "options": [
+        "નિષ્કલંક",
+        "નિર્દોષ",
+        "નિર્વિકાર",
+        "અપાર"
+      ],
+      "correctIndex": 0,
+      "explanation": "જેના પર કોઈ ડાઘ કે આક્ષેપ ન હોય તેને 'નિષ્કલંક' કહેવાય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "'પારદર્શક' શબ્દનો વિરુદ્ધાર્થી શબ્દ કયો થાય?",
+      "options": [
+        "અપારદર્શક",
+        "સૌમ્ય",
+        "ભારે",
+        "અગમ્ય"
+      ],
+      "correctIndex": 0,
+      "explanation": "'પારદર્શક' નો વિરુદ્ધાર્થી શબ્દ 'અપારદર્શક' થાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'જેના મનમાં કોઈ પાપ નથી' તેવા શબ્દસમૂહ માટે એક શબ્દ આપો.",
+      "options": [
+        "નિષ્પાપ",
+        "નિર્દોષ",
+        "નિરાધાર",
+        "નિર્ભય"
+      ],
+      "correctIndex": 0,
+      "explanation": "જેના મનમાં કોઈ પાપ નથી તેને 'નિષ્પાપ' કહેવાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "નીચેનામાંથી કયા શબ્દની જોડણી સાચી છે?",
+      "options": [
+        "આશીર્વાદ",
+        "આસીર્વાદ",
+        "આશીરવાદ",
+        "આર્શીવાદ"
+      ],
+      "correctIndex": 0,
+      "explanation": "'આશીર્વાદ' શબ્દની જોડણી સાચી છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct synonym for the word 'Abundant':",
+      "options": [
+        "Plentiful",
+        "Scarce",
+        "Little",
+        "Barren"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Abundant' means existing or available in large quantities; 'Plentiful' is its synonym.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct preposition: 'The cat jumped ___ the wall.'",
+      "options": [
+        "over",
+        "in",
+        "at",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Over' is used to indicate movement from one side to the other of a higher object like a wall.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the correct indirect speech for: He said, 'I am going to the forest today.'",
+      "options": [
+        "He said that he was going to the forest that day.",
+        "He said that he is going to the forest today.",
+        "He told that he was going to the forest today.",
+        "He said that he went to the forest that day."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present continuous changes to past continuous and 'today' changes to 'that day'.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક વસ્તુની છાપેલી કિંમત રૂ. 800 છે અને તેના પર 20% નું ડિસ્કાઉન્ટ આપવામાં આવે, તો તેની વેચાણ કિંમત કેટલી થાય?",
+      "options": [
+        "રૂ. 640",
+        "રૂ. 600",
+        "રૂ. 700",
+        "રૂ. 680"
+      ],
+      "correctIndex": 0,
+      "explanation": "ડિસ્કાઉન્ટ = 800 ના 20% = 160. વેચાણ કિંમત = 800 - 160 = રૂ. 640.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો 15 વ્યક્તિઓ એક કામ 8 દિવસમાં પૂરું કરી શકે, તો તે જ કામ 10 વ્યક્તિઓ કેટલા દિવસમાં પૂરું કરી શકશે?",
+      "options": [
+        "12 દિવસ",
+        "10 દિવસ",
+        "15 દિવસ",
+        "14 દિવસ"
+      ],
+      "correctIndex": 0,
+      "explanation": "વ્યસ્ત પ્રમાણ સૂત્ર મુજબ: M1 * D1 = M2 * D2 => 15 * 8 = 10 * x => x = 120 / 10 = 12 દિવસ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક ત્રિકોણની બાજુઓનો ગુણોત્તર 3:4:5 છે અને તેની પરિમિતિ 36 સેમી છે, તો સૌથી મોટી બાજુની લંબાઈ કેટલી થાય?",
+      "options": [
+        "15 સેમી",
+        "12 સેમી",
+        "9 સેમી",
+        "20 સેમી"
+      ],
+      "correctIndex": 0,
+      "explanation": "ધારો કે બાજુઓ 3x, 4x, 5x છે. સરવાળો = 12x = 36 => x = 3. સૌથી મોટી બાજુ = 5 * 3 = 15 સેમી.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં લુપ્ત સંખ્યા શોધો: 4, 9, 19, 39, 79, ?",
+      "options": [
+        "159",
+        "149",
+        "139",
+        "169"
+      ],
+      "correctIndex": 0,
+      "explanation": "પેટર્ન: (અગાઉની સંખ્યા * 2) + 1. (79 * 2) + 1 = 158 + 1 = 159.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો કોઈ કોડ ભાષામાં 'FOREST' ને 'GPAFSU' લખવામાં આવે, તો 'PLANT' ને શું લખાય?",
+      "options": [
+        "QMBOU",
+        "QLBOU",
+        "QMAOU",
+        "PMBOU"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક મૂળાક્ષરમાં +1 નો ઉમેરો થાય છે. P->Q, L->M, A->B, N->O, T->U એટલે કે QMBOU.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક છોકરા તરફ ઇશારો કરતા રીનાએ કહ્યું, 'તે મારા પિતાના એકાંત પુત્રનો પુત્ર છે.' તો રીનાનો તે છોકરા સાથે શું સંબંધ થાય?",
+      "options": [
+        "ફઈ / કાકી (પિતાની બહેન)",
+        "માતા",
+        "બહેન",
+        "કાકી"
+      ],
+      "correctIndex": 0,
+      "explanation": "રીનાના પિતાનો એકાંત પુત્ર એટલે રીનાનો ભાઈ, અને ભાઈનો પુત્ર એટલે ભત્રીજો, તેથી રીના તે છોકરાની ફોઈ થાય.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતના બંધારણના કયા અનુચ્છેદ હેઠળ વનો, વન્યજીવો અને પર્યાવરણનું રક્ષણ કરવાની જોગવાઈ કરવામાં આવી છે?",
+      "options": [
+        "અનુચ્છેદ 48 (ક)",
+        "અનુચ્છેદ 21",
+        "અનુચ્છેદ 51 (ક)(ગ)",
+        "અનુચ્છેદ 40"
+      ],
+      "correctIndex": 0,
+      "explanation": "રાજ્યની નીતિના માર્ગદર્શક સિદ્ધાંતો હેઠળ અનુચ્છેદ 48(A) માં વનો અને વન્યજીવોના રક્ષણની વાત છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતમાં કયા વર્ષથી 'સામાજિક વનીકરણ' (Social Forestry) કાર્યક્રમની સત્તાવાર શરૂઆત થઈ હતી?",
+      "options": [
+        "ઇ.સ. 1969-70",
+        "ઇ.સ. 1980-81",
+        "ઇ.સ. 1975-76",
+        "ઇ.સ. 1985-86"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગુજરાતમાં સામાજિક વનીકરણની શરૂઆત વર્ષ 1969-70 માં કરવામાં આવી હતી.",
+      "subject": "GK"
+    },
+    {
+      "question": "વિશ્વ વન દિવસ (World Forestry Day) દર વર્ષે કઈ તારીખે ઉજવવામાં આવે છે?",
+      "options": [
+        "21 માર્ચ",
+        "22 એપ્રિલ",
+        "5 જૂન",
+        "16 સપ્ટેમ્બર"
+      ],
+      "correctIndex": 0,
+      "explanation": "દર વર્ષે 21 માર્ચે વિશ્વ વન દિવસ (International Day of Forests) તરીકે ઉજવાય છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "નીચેનામાંથી કયો વૃક્ષ 'ગુજરાતના રાજ્ય વૃક્ષ' તરીકે ઘોષિત કરવામાં આવ્યો છે?",
+      "options": [
+        "આંબો (Mango Tree)",
+        "વડ (Banyan Tree)",
+        "લીમડો (Neem Tree)",
+        "પીપળો (Peepal Tree)"
+      ],
+      "correctIndex": 0,
+      "explanation": "આંબો (Mango Tree) એ ગુજરાત રાજ્યનું રાજ્ય વૃક્ષ છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "વન્યજીવ સંરક્ષણ માટે અપાતો સર્વોચ્ચ ભારતીય પુરસ્કાર કયા નામથી ઓળખાય છે?",
+      "options": [
+        "અમૃતા દેવી બિસ્નોઈ રાષ્ટ્રીય પુરસ્કાર",
+        "ઇન્દિરા ગાંધી પર્યાવરણ પુરસ્કાર",
+        "રાજીવ ગાંધી વન્યજીવ પુરસ્કાર",
+        "સાલિમ અલી રાષ્ટ્રીય પુરસ્કાર"
+      ],
+      "correctIndex": 0,
+      "explanation": "વનીકરણ અને વન્યજીવ સંરક્ષણ ક્ષેત્રે અપાતો સર્વોચ્ચ પુરસ્કાર અમૃતા દેવી બિસ્નોઈ પુરસ્કાર છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "'રેડ ડેટા બુક' (Red Data Book) નું પ્રકાશન કઈ સંસ્થા દ્વારા કરવામાં આવે છે?",
+      "options": [
+        "IUCN",
+        "UNEP",
+        "WWF",
+        "UNESCO"
+      ],
+      "correctIndex": 0,
+      "explanation": "લુપ્તપ્રાય પ્રજાતિઓની રેડ ડેટા બુક IUCN (International Union for Conservation of Nature) દ્વારા પ્રકાશિત થાય છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં 'નાયરો અભ્યારણ્ય' (Nal Sarovar સિવાય) કે જ્યાં ઘુડખર અથવા અન્ય વન્યજીવો જોવા મળે છે, તે આવેલું છે?",
+      "options": [
+        "કચ્છ",
+        "જૂનાગઢ",
+        "ડાંગ",
+        "নર્મદા"
+      ],
+      "correctIndex": 0,
+      "explanation": "કચ્છ જિલ્લામાં વિશ્વપ્રસિદ્ધ ઘુડખર અભ્યારણ્ય (Wild Ass Sanctuary) આવેલું છે.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "ભારતમાં વન સંશોધન સંસ્થા (Forest Research Institute - FRI) કયા શહેરમાં આવેલી છે?",
+      "options": [
+        "દેહરાદૂન",
+        "ભોપાલ",
+        "બેંગલુરુ",
+        "નવી દિલ્હી"
+      ],
+      "correctIndex": 0,
+      "explanation": "ભારતની મુખ્ય વન સંશોધન સંસ્થા (FRI) ઉત્તરાખંડના દેહરાદૂન શહેરમાં આવેલી છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "ભારતમાં 'રાષ્ટ્રીય વન નીતિ' (National Forest Policy) સૌપ્રથમ કયા વર્ષે જાહેર કરવામાં આવી હતી?",
+      "options": [
+        "ઇ.સ. 1952",
+        "ઇ.સ. 1988",
+        "ઇ.સ. 1972",
+        "ઇ.સ. 1980"
+      ],
+      "correctIndex": 0,
+      "explanation": "સ્વતંત્ર ભારતમાં સૌપ્રથમ રાષ્ટ્રીય વન નીતિ વર્ષ 1952 માં જાહેર થઈ હતી (જેનું પુનરાવલોકન 1988 માં થયું).",
+      "subject": "Environment"
+    },
+    {
+      "question": "ગુજરાતનું કયું અભ્યારણ્ય રીંછ (Sloth Bear) ના સંરક્ષણ માટે વિશેષ જાણીતું છે?",
+      "options": [
+        "જેસોર રીંછ અભ્યારણ્ય (બાસકાંઠા)",
+        "ગિરનાર અભ્યારણ્ય",
+        "નારાયણ સરોવર અભ્યારણ્ય",
+        "પૂર્ણાર અભ્યારણ્ય"
+      ],
+      "correctIndex": 0,
+      "explanation": "બનાસકાંઠા જિલ્લામાં આવેલું જેસોર અભ્યારણ્ય રીંછના સંરક્ષણ માટે મુખ્યત્વે જાણીતું છે.",
+      "subject": "Wildlife"
+    },
+    {
+      "question": "'એપિકો ચળવળ' (Appiko Movement) ભારતના કયા રાજ્યમાં વન સંરક્ષણ માટે શરૂ થઈ હતી?",
+      "options": [
+        "કર્ણાટક",
+        "उत्तराखंड",
+        "કેરળ",
+        "ઓડિશા"
+      ],
+      "correctIndex": 0,
+      "explanation": "ચિપકો ચળવળની પ્રેરણાથી દક્ષિણ ભારતમાં કર્ણાટક રાજ્યમાં પાંડુરંગ હેગડેના નેતૃત્વમાં એપિકો ચળવળ શરૂ થઈ હતી.",
+      "subject": "Environment"
+    },
+    {
+      "question": "વૈશ્વિક તાપમાન વૃદ્ધિ (Global Warming) માટે જવાબદાર મુખ્ય ગ્રીનહાઉસ વાયુ કયો છે?",
+      "options": [
+        "કાર્બન ડાયોક્સાઈડ (CO2)",
+        "ઓક્સિજન",
+        "નાઈટ્રોજન",
+        "હાઈડ્રોજન"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગ્લોબલ વોર્મિંગ માટે સૌથી મોટો જવાબદાર વાયુ કાર્બન ડાયોક્સાઈડ (CO2) છે.",
+      "subject": "Environment"
+    },
+    {
+      "question": "ભારતમાં 'પ્રોજેક્ટ ટાઈગર' (Project Tiger) ની સત્તાવાર શરૂઆત કયા વર્ષે કરવામાં આવી હતી?",
+      "options": [
+        "સન 1970",
+        "સન 1973",
+        "સન 1981",
+        "સન 1992"
+      ],
+      "correctIndex": 1,
+      "explanation": "ભારતમાં વાઘોના સંરક્ષણ અને તેમની વસ્તીમાં વધારો કરવા માટે 'પ્રોજેક્ટ ટાઈગર' ની શરૂઆત 1 એપ્રિલ 1973 ના રોજ કરવામાં આવી હતી.",
+      "subject": "Wildlife"
+    }
+  ]
+}

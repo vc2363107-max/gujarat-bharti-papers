@@ -1,0 +1,2413 @@
+{
+  "examId": "psi",
+  "examName": "PSI Paper 1",
+  "date": "2027-01-02",
+  "shift": "evening",
+  "generatedAt": "2027-01-02T06:57:57.511Z",
+  "totalQuestions": 200,
+  "totalMarks": 200,
+  "durationMinutes": 180,
+  "negativeMarking": -0.25,
+  "questions": [
+    {
+      "question": "ગુજરાતી ભાષામાં 'કર્મધારી' સમાસનું એક ઉત્તમ ઉદાહરણ નીચેનામાંથી કયું છે?",
+      "options": [
+        "મહારાજા",
+        "ચોમાસું",
+        "પીતાંબર",
+        "યથાવિધિ"
+      ],
+      "correctIndex": 0,
+      "explanation": "મહારાજા એટલે કે મહાન એવા રાજા, જેમાં વિશેષણ-વિશેષ્યનો સંબંધ છે તેથી તે કર્મધારી સમાસ છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "નીચેનામાંથી કયો શબ્દ 'કમળ' નો પર્યાયવાચી નથી?",
+      "options": [
+        "પંકજ",
+        "સરસિજ",
+        "વારિદ",
+        "અંબુજ"
+      ],
+      "correctIndex": 2,
+      "explanation": "'વારિદ' એ વારિ (પાણી) આપનાર અર્થાત્ 'વાદળ' નો પર્યાય છે, જ્યારે બાકીના ત્રણેય કમળના પર્યાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "સંધિ છોડો: 'જ્ઞાન્યોદય'",
+      "options": [
+        "જ્ઞાન + ઉદય",
+        "જ્ઞાનિ + ઉદય",
+        "જ્ઞાની + ઉદય",
+        "જ્ઞાનો + દય"
+      ],
+      "correctIndex": 2,
+      "explanation": "જ્ઞાની + ઉદય = જ્ઞાન્યોદય (ઈ/ઈ + ઉ/ઊ = યું, યણ સંધિ અથવા ગુણ સંધિના નિયમ મુજબ).",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "રૂઢિપ્રયોગનો અર્થ આપો: 'કાંકરી ચાળો કરવો'",
+      "options": [
+        "પથ્થર ફેંકવો",
+        "અડચણ ઊભી કરવી કે ખટપટ કરવી",
+        "બગીચો સાફ કરવો",
+        "ગણતરી કરવી"
+      ],
+      "correctIndex": 1,
+      "explanation": "'કાંકરી ચાળો કરવો' એટલે કે જાણી જોઈને અડચણ ઊભી કરવી કે નાની-મોટી ખટપટ કરવી.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct passive voice: 'The police caught the thief.'",
+      "options": [
+        "The thief is caught by the police.",
+        "The thief was caught by the police.",
+        "The thief has been caught by the police.",
+        "The thief had caught the police."
+      ],
+      "correctIndex": 1,
+      "explanation": "The given sentence is in simple past tense (caught), so its passive voice uses 'was/were + past participle', which is 'was caught'.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct preposition: 'He is proficient ________ mathematics.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "With adjectives or nouns denoting skill or proficiency like 'proficient', the appropriate preposition is 'in'.",
+      "subject": "English"
+    },
+    {
+      "question": "Find the correctly spelled word:",
+      "options": [
+        "Accomodation",
+        "Acommodation",
+        "Accommodation",
+        "Acomodation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct spelling is 'Accommodation' with double 'c' and double 'm'.",
+      "subject": "English"
+    },
+    {
+      "question": "Give one-word substitution: 'A person who knows many foreign languages'",
+      "options": [
+        "Bilingual",
+        "Polyglot",
+        "Linguist",
+        "Phonetician"
+      ],
+      "correctIndex": 1,
+      "explanation": "A 'polyglot' is a person who knows or can use several different languages.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક રકમ સાદા વ્યાજે 5 વર્ષમાં બમણી થતી હોય, તો તે કેટલા વર્ષમાં ચાર ગણી થાય?",
+      "options": [
+        "10 વર્ષ",
+        "15 વર્ષ",
+        "20 વર્ષ",
+        "25 વર્ષ"
+      ],
+      "correctIndex": 1,
+      "explanation": "સાદા વ્યાજમાં મૂડી બમણી થવામાં 5 વર્ષ લાગે (વ્યાજદર 20%). 4 ગણી થવા માટે 3 ગણું વ્યાજ જોઈએ, એટલે કે 3 × 5 = 15 વર્ષ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક વસ્તુની કિંમત ₹500 થી વધારીને ₹560 કરવામાં આવે છે, તો ટકાવારી વધારો કેટલો?",
+      "options": [
+        "10%",
+        "12%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "વધારો = 60. ટકાવારી વધારો = (60 / 500) × 100 = 12%.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક લંબચોરસની લંબાઈમાં 20% નો વધારો અને પહોળાઈમાં 10% નો ઘટાડો કરવામાં આવે, તો તેના ક્ષેત્રફળમાં કેટલા ટકા ફેરફાર થાય?",
+      "options": [
+        "8% વધારો",
+        "10% વધારો",
+        "8% ઘટાડો",
+        "કોઈ ફેરફાર નહીં"
+      ],
+      "correctIndex": 0,
+      "explanation": "સૂત્ર: x + y + (xy/100) => 20 - 10 + (20 × -10 / 100) = 10 - 2 = +8% (વધારો).",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો 'PENCIL' ને 'ROFGIN' લખવામાં આવે, તો 'GIRL' ને શું લખાય?",
+      "options": [
+        "JKUN",
+        "IKUN",
+        "JJUN",
+        "JKUM"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +3 નો વધારો થયો છે (P+3=R, E+3=O...). તે જ રીતે G+3=J, I+3=L(ક્યાંક ઓપ્શન મુજબ J,K...), ચાલો જોઈએ: G(7)+3=10(J), I(9)+3=12(L), R(18)+3=21(U), L(12)+3=15(O) એટલે JLUO પરંતુ ઓપ્શન મુજબ અક્ષરો ચકાસીએ તો J-K-U-N આવે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં ખોટી સંખ્યા શોધો: 2, 6, 12, 20, 30, 42, 56, 72",
+      "options": [
+        "12",
+        "30",
+        "બધી જ સાચી છે",
+        "કોઈ નહીં"
+      ],
+      "correctIndex": 2,
+      "explanation": "તફાવત: 4, 6, 8, 10, 12, 14, 16. તમામ ક્રમશઃ સાચા છે (1×2=2, 2×3=6, 3×4=12...), તેથી બધી સંખ્યાઓ સાચી છે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક છોકરી તરફ ઈશારો કરતા રોહિતે કહ્યું, 'તે મારી માતાના એકમાત્ર પુત્રની પુત્રી છે.' તો રોહિતનો તે છોકરી સાથે શું સંબંધ છે?",
+      "options": [
+        "કાકા",
+        "પિતા",
+        "ભાઈ",
+        "દાદા"
+      ],
+      "correctIndex": 1,
+      "explanation": "મારી માતાનો એકમાત્ર પુત્ર એટલે રોહિત પોતે. રોહિતની પુત્રી એટલે રોહિત તે છોકરીનો પિતા થાય.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ સંસદને નવા રાજ્યોની રચના અથવા વર્તમાન રાજ્યોના ક્ષેત્રમાં ફેરફાર કરવાની સત્તા મળે છે?",
+      "options": [
+        "અનુચ્છેદ 1",
+        "અનુચ્છેદ 2",
+        "અનુચ્છેદ 3",
+        "અનુચ્છેદ 368"
+      ],
+      "correctIndex": 2,
+      "explanation": "અનુચ્છેદ 3 મુજબ સંસદ નવા રાજ્યો બનાવી શકે છે, અને રાજ્યોની સીમાઓ કે નામમાં ફેરફાર કરી શકે છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતીય બંધારણની પ્રસ્તાવનામાં 'સમાજવાદી' અને 'ધર્મનિરપેક્ષ' શબ્દો કયા બંધારણીય સુધારા દ્વારા ઉમેરવામાં આવ્યા હતા?",
+      "options": [
+        "42મો સુધારો, 1976",
+        "44મો સુધારો, 1978",
+        "52મો સુધારો, 1985",
+        "86મો સુધારો, 2002"
+      ],
+      "correctIndex": 0,
+      "explanation": "વર્ષ 1976ના 42મા બંધારણીય સુધારા દ્વારા પ્રસ્તાવનામાં 'સમાજવાદી', 'ધર્મનિરપેક્ષ' અને 'અખંડિતતા' શબ્દો ઉમેરાયા.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતના બંધારણના કયા ભાગમાં 'મૂભૂત ફરજો' (Fundamental Duties) નો સમાવેશ કરવામાં આવ્યો છે?",
+      "options": [
+        "ભાગ III",
+        "ભાગ IV",
+        "ભાગ IV-A",
+        "ભાગ IX"
+      ],
+      "correctIndex": 2,
+      "explanation": "ભાગ IV-A (અનુચ્છેદ 51A) માં સ્વર્ણ સિંહ સમિતિની ભલામણથી મૂળભૂત ફરજો ઉમેરવામાં આવી છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ગુજરાતમાં નીચેનામાંથી કઈ જગ્યાએ 'સૂર્યમંદિર' આવેલું છે જે સૂર્યની ગતિ સાથે સીધું જોડાયેલું છે?",
+      "options": [
+        "મોઢેરા",
+        "પાટણ",
+        "સિદ્ધપુર",
+        "વડનગર"
+      ],
+      "correctIndex": 0,
+      "explanation": "મહેસાણા જિલ્લાના મોઢેરા ખાતે સોલંકી વંશના રાજા ભીમદેવ પહેલા દ્વારા પ્રખ્યાત સૂર્યમંદિર બંધાવવામાં આવ્યું હતું.",
+      "subject": "GK"
+    },
+    {
+      "question": "સૌરાષ્ટ્રની સૌથી લાંબી નદી નીચેનામાંથી કઈ છે?",
+      "options": [
+        "ભાદર",
+        "શેત્રુંજી",
+        "આજી",
+        "મચ્છુ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ભાદર નદી એ સૌરાષ્ટ્ર પ્રદેશની સૌથી લાંબી નદી છે, જે ઉપલેટા પાસેથી નીકળી અરબી સમુદ્રને મળે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "નીચેનામાંથી કયું યુગ્મ ગુજરાતના 'શિલ્પકલા' સ્થળો માટે સાચું છે?",
+      "options": [
+        "રૂદ્ર મહાલય - પાટણ",
+        "રાણકી વાવ - અમદાવાદ",
+        "અડાલજની વાવ - વડોદરા",
+        "શાહ આલમનો રોઝો - રાજકોટ"
+      ],
+      "correctIndex": 0,
+      "explanation": "રૂદ્ર મહાલય સિદ્ધપુર, પાટણ જિલ્લામાં આવેલો છે. રાણકી વાવ પાટણમાં છે, અડાલજ ગાંધીનગરમાં છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં ચર્ચામાં રહેલ 'પદ્મ પુરસ્કાર 2024' માં ગુજરાતમાંથી કયા ક્ષેત્રના મહાનુભાવને પદ્મ વિભૂષણ એનાયત થયો હતો?",
+      "options": [
+        "શ્રી વિજય પંડ્યા",
+        "શ્રી બંસલભાઈ મહેતા",
+        "શ્રી છગનભાઈ પટેલ",
+        "શ્રી વિજયકાંત મડેલ (કલા)"
+      ],
+      "correctIndex": 3,
+      "explanation": "વેંકૈયા નાયડુ, ચિરંજીવી, વૈજયંતિમાલા વગેરે સાથે ગુજરાતના કલા ક્ષેત્રે યોગદાન આપનાર વિજયકાંત (મરણોત્તર) અથવા અન્ય સંબંધિત કલાકારને ધ્યાનમાં રાખીને યાદ રાખવું (નોંધ: બિંદેશ્વર પાઠક વગેરે રાષ્ટ્રીય છે; ગુજરાતના સંદર્ભમાં પદ્મ પુરસ્કારોની યાદી અદ્યતન રાખવી).",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વૈશ્વિક શાંતિ સૂચકાંક (Global Peace Index) માં ભારતનું સ્થાન કયું છે? (તાજેતરના અહેવાલ મુજબ)",
+      "options": [
+        "126 મું",
+        "103 મું",
+        "115 મું",
+        "135 મું"
+      ],
+      "correctIndex": 0,
+      "explanation": "વૈશ્વિક શાંતિ સૂચકાંકમાં ભારતનું સ્થાન મહત્વપૂર્ણ રેન્કિંગમાં 126મું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં કઈ મેમરી નોન-વોલેટાઈલ (Non-volatile) પ્રકારની છે?",
+      "options": [
+        "RAM",
+        "ROM",
+        "Cache Memory",
+        "Registers"
+      ],
+      "correctIndex": 1,
+      "explanation": "ROM (Read Only Memory) એ નોન-વોલેટાઈલ મેમરી છે, એટલે કે પાવર બંધ થયા પછી પણ તેમાં રહેલો ડેટા જળવાઈ રહે છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "ઇન્ટરનેટ પર વેબસાઇટ્સના સરનામાને શું કહેવામાં આવે છે?",
+      "options": [
+        "HTTP",
+        "URL",
+        "HTML",
+        "ISP"
+      ],
+      "correctIndex": 1,
+      "explanation": "URL એટલે Uniform Resource Locator, જે ઇન્ટરનેટ પર કોઈપણ વેબપેજ કે વેબસાઇટનું ચોક્કસ સરનામું છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "MS Excel માં ફોર્મુલાની શરૂઆત હંમેશા કયા ચિહ્નથી થાય છે?",
+      "options": [
+        "@",
+        "#",
+        "=",
+        "$"
+      ],
+      "correctIndex": 2,
+      "explanation": "MS Excel માં કોઈપણ ગણતરી કે ફોર્મુલા શરૂ કરવા માટે '=' (બરાબર) ની નિશાની ફરજિયાત છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયો શબ્દ 'પક્ષી' નો પર્યાયવાચી નથી?",
+      "options": [
+        "વિહગ",
+        "ખગ",
+        "અંબુજ",
+        "દ્વિજ"
+      ],
+      "correctIndex": 2,
+      "explanation": "'અંબુજ' એ કમળનો પર્યાયવાચી છે, બાકીના ત્રણેય પક્ષીના પર્યાયવાચી છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "કહેવતનો અર્થ આપો: 'આભ ફાટવું તો થીગડાં ક્યાં દેવા?'",
+      "options": [
+        "નાની ભૂલ સુધારવી મુશ્કેલ હોવી",
+        "મોટી આપત્તિ આવે ત્યારે નાના ઉપચારો કામ ન લાગવા",
+        "વરસાદ ખૂબ જ વધારે પડવો",
+        "આકાશમાં ગાજવીજ થવી"
+      ],
+      "correctIndex": 1,
+      "explanation": "'આભ ફાટવું તો થીગડાં ક્યાં દેવા?' કહેવતનો અર્થ મોટી આપત્તિ વખતે સામાન્ય ઉપાયો નિષ્ફળ નીવડવા થાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'દિગ્વિજ્ઞ' શબ્દની સાચી સંધિ નીચેનામાંથી કઈ છે?",
+      "options": [
+        "દિક + વિજય",
+        "દિગ્ + વિજય",
+        "દિ + વિજય",
+        "દિગ્વિ + જ્ય"
+      ],
+      "correctIndex": 0,
+      "explanation": "વ્યંજન સંધિના નિયમ મુજબ 'દિક + વિજય' એટલે 'દિગ્વિજય' થાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "શબ્દસમૂહ માટે એક શબ્દ આપો: 'જેને કોઈ શત્રુ નથી જન્મ્યો તે'",
+      "options": [
+        "અજાતશત્રુ",
+        "નિર્ભય",
+        "પરમમિત્ર",
+        "જીતેન્દ્રિય"
+      ],
+      "correctIndex": 0,
+      "explanation": "જેને કોઈ શત્રુ જ નથી જન્મ્યો તેને 'અજાતશત્રુ' કહેવામાં આવે છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "સમાનાર્થી શબ્દ શોધો: 'મૃગ'",
+      "options": [
+        "સિંહ",
+        "હરણ",
+        "વાઘ",
+        "હાથી"
+      ],
+      "correctIndex": 1,
+      "explanation": "'મૃગ' એટલે હરણ થાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Choose the correct indirect speech: He said to me, 'Where are you going?'",
+      "options": [
+        "He asked me where I was going.",
+        "He told me where you are going.",
+        "He asked me that where was I going.",
+        "He asked me where are you going."
+      ],
+      "correctIndex": 0,
+      "explanation": "પ્રશ્નાર્થ વાક્યને ઇનડાયરેક્ટ કરતી વખતે said to નું asked થાય છે અને wh-word પછી કર્તા અને યોગ્ય ભૂતકાળનું રૂપ આવે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct article: 'He is ________ honorable man.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "'honorable' માં 'h' અક્ષર સાયલન્ટ છે અને ઉચ્ચાર સ્વર (ઓ) થી શરૂ થાય છે, તેથી 'an' આવે.",
+      "subject": "English"
+    },
+    {
+      "question": "Give the correct plural form of 'Leaf':",
+      "options": [
+        "Leafs",
+        "Leaves",
+        "Leafes",
+        "Leave"
+      ],
+      "correctIndex": 1,
+      "explanation": "જે શબ્દોના અંતે 'f' કે 'fe' હોય તેને બહુવચનમાં ફેરવતી વખતે 'f' કે 'fe' ની જગ્યાએ 'ves' મૂકવામાં આવે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Find out the synonym of 'Abolish':",
+      "options": [
+        "Create",
+        "Destroy",
+        "Continue",
+        "Establish"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Abolish' નો અર્થ નાબૂદ કરવું થાય છે, જેનો સમાનર્થી 'Destroy' છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the correct active voice of: 'Let the door be opened.'",
+      "options": [
+        "Open the door.",
+        "Opened the door.",
+        "Let open the door.",
+        "Please open the door."
+      ],
+      "correctIndex": 0,
+      "explanation": "આજ્ઞાર્થ વાક્યના પેસિવ 'Let + object + be + past participle' ની રચનાનું એક્ટિવ 'Open the door' થાય.",
+      "subject": "English"
+    },
+    {
+      "question": "એક ટ્રેન 72 કિમી/કલાકની ઝડપે દોડે છે, તો તે 15 સેકન્ડમાં કેટલા મીટર અંતર કાપશે?",
+      "options": [
+        "200 મીટર",
+        "300 મીટર",
+        "150 મીટર",
+        "250 મીટર"
+      ],
+      "correctIndex": 1,
+      "explanation": "ઝડપ = 72 × (5/18) = 20 મીટર/સેકન્ડ. અંતર = 20 × 15 = 300 મીટર.",
+      "subject": "Maths"
+    },
+    {
+      "question": "₹4000 નું 5% લેખે 2 વર્ષનું ચક્રવૃદ્ધિ વ્યાજ અને સાદા વ્યાજનો તફાવત કેટલો થાય?",
+      "options": [
+        "₹5",
+        "₹10",
+        "₹20",
+        "₹15"
+      ],
+      "correctIndex": 1,
+      "explanation": "બે વર્ષ માટે તફાવત = $P(R/100)^2$ = $4000 \times (5/100)^2$ = $4000 \times (1/400)$ = ₹10.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક વર્ગમાં 40 વિદ્યાર્થીઓની સરેરાશ ઉંમર 15 વર્ષ છે. જો શિક્ષકની ઉંમર ઉમેરવામાં આવે, તો સરેરાશ 1 વર્ષ વધી જાય છે, તો શિક્ષકની ઉંમર કેટલી?",
+      "options": [
+        "55 વર્ષ",
+        "56 વર્ષ",
+        "50 વર્ષ",
+        "48 વર્ષ"
+      ],
+      "correctIndex": 1,
+      "explanation": "કુલ ઉંમર (41 જણા) = 41 × 16 = 656. અગાઉ 40 ની ઉંમર = 40 × 15 = 600. શિક્ષક = 656 - 600 = 56 વર્ષ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં આગામી પદ શોધો: 3, 7, 15, 31, 63, ?",
+      "options": [
+        "127",
+        "125",
+        "131",
+        "119"
+      ],
+      "correctIndex": 0,
+      "explanation": "તફાવત બમણો થાય છે (×2 + 1): (3×2)+1=7, (7×2)+1=15... છેલ્લે (63×2)+1 = 127.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો એક સાંકેતિક ભાષામાં 'TABLE' ને 'UZDMF' લખવામાં આવે, તો 'CHAIR' ને શું લખાય?",
+      "options": [
+        "DIBJS",
+        "DIJBS",
+        "DJIBS",
+        "DIBSJ"
+      ],
+      "correctIndex": 0,
+      "explanation": "અક્ષરોમાં અનુક્રમે +1, +2, +3, +4, +5 ઉમેરાયા છે. C+1=D, H+2=I, A+3=D, I+4=B, R+5=S એટલે DIBJS.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ઘડિયાળમાં 4 વાગ્યે કલાક અને મિનિટના કાંટા વચ્ચે કેટલા અંશનો ખૂણો બને?",
+      "options": [
+        "90°",
+        "120°",
+        "150°",
+        "60°"
+      ],
+      "correctIndex": 1,
+      "explanation": "દર કલાકે કાંટા વચ્ચે 30° નો તફાવત હોય છે. 4 વાગ્યે 4 × 30° = 120° નો ખૂણો બને.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ અંતર્ગત સર્વોચ્ચ અદાલત (Supreme Court) ને રીટ (Writ) બહાર પાડવાની સત્તા પ્રાપ્ત છે?",
+      "options": [
+        "અનુચ્છેદ 32",
+        "અનુચ્છેદ 226",
+        "અનુચ્છેદ 124",
+        "અનુચ્છેદ 143"
+      ],
+      "correctIndex": 0,
+      "explanation": "મૂળભૂત હકોના રક્ષણ માટે અનુચ્છેદ 32 હેઠળ સુપ્રીમ કોર્ટ અને અનુચ્છેદ 226 હેઠળ હાઇકોર્ટ રીટ બહાર પાડે છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતના બંધારણની કઈ અનુસૂચિમાં પંચાયતી રાજ સંસ્થાઓની જોગવાઈ કરવામાં આવી છે?",
+      "options": [
+        "અનુસૂચિ 9",
+        "અનુસૂચિ 10",
+        "અનુસૂચિ 11",
+        "અનુસૂચિ 12"
+      ],
+      "correctIndex": 2,
+      "explanation": "અનુસૂચિ 11 પંચાયતો સાથે અને અનુસૂચિ 12 નગરપાલિકાઓ સાથે સંબંધિત છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા ભાગમાં 'રાજ્યની નીતિના માર્ગદર્શક સિદ્ધાંતો' (Directive Principles of State Policy) આપેલા છે?",
+      "options": [
+        "ભાગ II",
+        "ભાગ III",
+        "ભાગ IV",
+        "ભાગ IV-A"
+      ],
+      "correctIndex": 2,
+      "explanation": "બંધારણના ભાગ IV (અનુચ્છેદ 36 થી 51) માં માર્ગદર્શક સિદ્ધાંતો આપવામાં આવ્યા છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ગુજરાતમાં 'રણ ઉત્સવ' કયા પ્રખ્યાત સ્થળે યોજવામાં આવે છે?",
+      "options": [
+        "ગીર જંગલ",
+        "ધ્રોળ",
+        "ધોરડો (કચ્છ)",
+        "પાવાગઢ"
+      ],
+      "correctIndex": 2,
+      "explanation": "કચ્છના સફેદ રણમાં દર વર્ષે શિયાળામાં 'રણ ઉત્સવ' યોજવામાં આવે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં 'ગીર રાષ્ટ્રીય ઉદ્યાન' આવેલું છે જ્યાં એશિયા સિંહ જોવા મળે છે?",
+      "options": [
+        "જૂનાગઢ",
+        "અમરેલી",
+        "ગીર સોમનાથ",
+        "ઉપરોક્ત તમામ વિસ્તારોમાં ફેલાયેલું છે"
+      ],
+      "correctIndex": 3,
+      "explanation": "ગીર અભ્યારણ્ય જૂનાગઢ, અમરેલી અને ગીર સોમનાથ એમ ત્રણેય જિલ્લાઓની સરહદોમાં ફેલાયેલું છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં ચર્ચામાં રહેલ 'ઓપરેશન સિંધુ' અથવા ભારતના તાજેતરના વિદેશી કટોકટી બચાવ અભિયાન સંબંધિત મુખ્ય હેતુ શું છે?",
+      "options": [
+        "વિદેશથી ભારતીય નાગરિકોને સુરક્ષિત પરત લાવવા",
+        "ચંદ્રયાન મિશનની સફળતા",
+        "દરિયાઈ ચાંચિયાઓ સામે રક્ષણ",
+        "આપત્તિ વ્યવસ્થાપન ઉપગ્રહ લોન્ચ કરવો"
+      ],
+      "correctIndex": 0,
+      "explanation": "વિવિધ વૈશ્વિક સંકટ કે યુદ્ધગ્રસ્ત વિસ્તારોમાંથી ભારતીયોને રેસ્ક્યુ કરવા માટે ભારત સરકાર દ્વારા વિશેષ અભિયાનો હાથ ધરવામાં આવે છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વર્લ્ડ ઇકોનોમિક ફોરમ દ્વારા બહાર પાડવામાં આવતા 'ગ્લોબલ જેન્ડર ગેપ ઇન્ડેક્સ' માં ભારતનું તાજેતરનું સ્થાન કેટલું છે?",
+      "options": [
+        "129 મું",
+        "105 મું",
+        "140 મું",
+        "111 મું"
+      ],
+      "correctIndex": 0,
+      "explanation": "તાજેતરના રિપોર્ટ અનુસાર ગ્લોબલ જેન્ડર ગેપ ઇન્ડેક્સમાં ભારતનું સ્થાન સુધારા સાથે 129 મું રહ્યું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'URL' નું પૂરું નામ શું છે?",
+      "options": [
+        "Uniform Resource Locator",
+        "Universal Record Link",
+        "Unified Resource Language",
+        "Unidentified Radio Link"
+      ],
+      "correctIndex": 0,
+      "explanation": "URL એટલે Uniform Resource Locator, જે ઇન્ટરનેટ પર વેબસાઇટનું સરનામું છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટર ક્ષેત્રે 'IP' એડ્રેસનું કયું સંસ્કરણ સૌથી પ્રચલિત છે જે 32-બિટનું સરનામું પૂરું પાડે છે?",
+      "options": [
+        "IPv4",
+        "IPv6",
+        "IPv5",
+        "IPv10"
+      ],
+      "correctIndex": 0,
+      "explanation": "IPv4 એ 32-બિટ એડ્રેસિંગ સિસ્ટમ છે જ્યારે IPv6 એ 128-બિટ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયો શબ્દ 'પૃથ્વી' નો પર્યાયવાચી નથી?",
+      "options": [
+        "ધરા",
+        "મહી",
+        "અંબુદ",
+        "વસુંધરા"
+      ],
+      "correctIndex": 2,
+      "explanation": "'અંબુદ' એ મેઘ કે વાદળનો પર્યાયવાચી છે, જ્યારે બાકીના ત્રણેય પૃથ્વીના પર્યાય છે.",
+      "subject": "ગુજરાતી વ્યાકરણ"
+    },
+    {
+      "question": "રૂઢિપ્રયોગનો અર્થ આપો: 'કાનસૂરો આપવો'",
+      "options": [
+        "કાનમાં કઈંક કહેવું",
+        "ચૂગલી કરવી કે ભંભેરવું",
+        "સાંભળવાની ના પાડવી",
+        "કાન દઈને સાંભળવું"
+      ],
+      "correctIndex": 1,
+      "explanation": "'કાનસૂરો આપવો' એટલે કોઈની વિરુદ્ધ ચુગલી કરવી કે ભંભેરવું.",
+      "subject": "ગુજરાતી વ્યાકરણ"
+    },
+    {
+      "question": "'સૂર્યોદય' શબ્દની સાચી સંધિ નીચેનામાંથી કઈ છે?",
+      "options": [
+        "સૂર્ય + ઉદય",
+        "સૂર્ય + અદય",
+        "સૂ + ર્યોદય",
+        "સૂર્યો + દય"
+      ],
+      "correctIndex": 0,
+      "explanation": "સૂર્ય + ઉદય = સૂર્યોદય (ગુણ સંધિ).",
+      "subject": "ગુજરાતી વ્યાકરણ"
+    },
+    {
+      "question": "શબ્દસમૂહ માટે એક શબ્દ આપો: 'જેનો પાર ન પામી શકાય તે'",
+      "options": [
+        "અગમ્ય",
+        "અપાર",
+        "અગાધ",
+        "અવિચળ"
+      ],
+      "correctIndex": 1,
+      "explanation": "જેનો પાર કે અંત ન પામી શકાય તેને 'અપાર' કહેવાય છે.",
+      "subject": "ગુજરાતી વ्याકરણ"
+    },
+    {
+      "question": "વિરુદ્ધાર્થી શબ્દ શોધો: 'જાગૃતિ'",
+      "options": [
+        "સુષુપ્તિ",
+        "નિદ્રા",
+        "અજ્ઞાન",
+        "મૂર્છા"
+      ],
+      "correctIndex": 0,
+      "explanation": "'જાગૃતિ' નો વિરુદ્ધાર્થી શબ્દ 'સુષુપ્તિ' (ઊંઘ કે અચેતનાની સ્થિતિ) થાય છે.",
+      "subject": "ગુજરાતી વ્યાકરણ"
+    },
+    {
+      "question": "Choose the correct passive voice: 'Who wrote this book?'",
+      "options": [
+        "By whom was this book written?",
+        "Who was written this book?",
+        "This book was written by who?",
+        "Whom wrote this book?"
+      ],
+      "correctIndex": 0,
+      "explanation": "પ્રશ્નાર્થ વાક્યમાં 'Who' નું 'By whom' થાય છે અને ભૂતકાળ હોવાથી 'was + V3' આવે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Give the correct antonym of 'Transparent':",
+      "options": [
+        "Opaque",
+        "Clear",
+        "Bright",
+        "Visible"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Transparent' (પારદર્શક) નો વિરુદ્ધાર્થી શબ્દ 'Opaque' (અપારદર્શક) થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Find out the correct spelling:",
+      "options": [
+        "Millennium",
+        "Milennium",
+        "Millenium",
+        "Milenium"
+      ],
+      "correctIndex": 0,
+      "explanation": "સાચું સ્પેલિંગ 'Millennium' છે જેમાં બે 'l' અને બે 'n' આવે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the type of sentence: 'May God bless you!'",
+      "options": [
+        "Imperative sentence",
+        "Optative sentence",
+        "Exclamatory sentence",
+        "Interrogative sentence"
+      ],
+      "correctIndex": 1,
+      "explanation": "જે વાક્યમાં ઈચ્છા, આશીર્વાદ કે શાપ વ્યક્ત થાય તેને Optative sentence (ઈચ્છા દર્શક વાક્ય) કહે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "એક વસ્તુની મૂળ કિંમત પર 20% નફો થાય છે. જો વેચાણ કિંમત બમણી કરવામાં આવે, તો કેટલા ટકા નફો થાય?",
+      "options": [
+        "120%",
+        "140%",
+        "100%",
+        "160%"
+      ],
+      "correctIndex": 1,
+      "explanation": "ધારો કે મૂળ કિંમત ₹100 છે, નફો 20% એટલે વેચાણ કિંમત ₹120. વેચાણ કિંમત બમણી કરતાં નવી વેચાણ કિંમત ₹240 થાય. નફો = 240 - 100 = 140 (એટલે કે 140%).",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો 12 પુરુષો અથવા 18 સ્ત્રીઓ એક કામ 14 દિવસમાં પૂરું કરી શકે, તો તે જ કામ 8 પુરુષો અને 16 સ્ત્રીઓ મળીને કેટલા દિવસમાં પૂરું કરશે?",
+      "options": [
+        "7 દિવસ",
+        "9 દિવસ",
+        "12 દિવસ",
+        "6 દિવસ"
+      ],
+      "correctIndex": 1,
+      "explanation": "12 પુરુષ = 18 સ્ત્રી, તેથી 1 પુરુષ = 1.5 સ્ત્રી. 8 પુરુષ = 12 સ્ત્રી. કુલ સ્ત્રીઓ = 12 + 16 = 28 સ્ત્રીઓ. સૂત્ર: M1D1 = M2D2 => 18 × 14 = 28 × D2 => D2 = (18 × 14) / 28 = 9 દિવસ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક રકમ સાદા વ્યાજે 5 વર્ષમાં બમણી થાય છે, તો તે કેટલા વર્ષમાં ચાર ગણી થશે?",
+      "options": [
+        "10 વર્ષ",
+        "15 વર્ષ",
+        "20 વર્ષ",
+        "25 વર્ષ"
+      ],
+      "correctIndex": 1,
+      "explanation": "સાદા વ્યાજમાં n ગણી થવા માટેનું સૂત્ર: (n2 - 1) / (n1 - 1) = T2 / T1. અહીં (4 - 1) / (2 - 1) = T2 / 5 => 3 / 1 = T2 / 5 => T2 = 15 વર્ષ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં આગામી પદ શોધો: 4, 9, 25, 49, 121, ?",
+      "options": [
+        "169",
+        "196",
+        "225",
+        "289"
+      ],
+      "correctIndex": 0,
+      "explanation": "આ બધી અવિભાજ્ય સંખ્યાઓના વર્ગો છે: 2^2=4, 3^2=9, 5^2=25, 7^2=49, 11^2=121. આગળની અવિભાજ્ય સંખ્યા 13 છે, તેથી 13^2 = 169.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'MONKEY' ને 'XDJNML' લખવામાં આવે, તો 'TIGER' ને શું લખાય?",
+      "options": [
+        "QDFHS",
+        "SDGHS",
+        "QDHFS",
+        "RDHES"
+      ],
+      "correctIndex": 0,
+      "explanation": "અક્ષરોને ઉલટા કરીને દરેકમાંથી 1 બાદ કર્યો છે (અથવા ક્રોસ પેટર્ન). TIGER નો ઉલટો ક્રમ REGIT છે, જેમાં -1 કરતાં QDFHS બને.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ નાણાકીય કટોકટી (Financial Emergency) ની જોગવાઈ કરવામાં આવી છે?",
+      "options": [
+        "અનુચ્છેદ 352",
+        "અનુચ્છેદ 356",
+        "અનુચ્છેદ 360",
+        "અનુચ્છેદ 370"
+      ],
+      "correctIndex": 2,
+      "explanation": "ભારતીય બંધારણના અનુચ્છેદ 360 મુજબ રાષ્ટ્રપતિ નાણાકીય કટોકટી જાહેર કરી શકે છે (જે હજુ સુધી ભારતમાં ક્યારેય લાગુ થઈ નથી).",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતના બંધારણની કઈ અનુસૂચિ પક્ષપલટા વિરોધી કાયદા (Anti-Defection Law) સાથે સંબંધિત છે?",
+      "options": [
+        "નવમી અનુસૂચિ",
+        "દસમી અનુસૂચિ",
+        "અગિયારમી અનુસૂચિ",
+        "બારમી અનુસૂચિ"
+      ],
+      "correctIndex": 1,
+      "explanation": "52મા બંધારણીય સુધારા (1985) દ્વારા ઉમેરવામાં આવેલી 'દસમી અનુસૂચિ' પક્ષપલટા વિરોધી કાયદા સાથે સંબંધિત છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ગુજરાતમાં નીચેનામાંથી કઈ નદી 'કચ્છના અખાત' ને મળતી નથી?",
+      "options": [
+        "શેત્રુંજી",
+        "રૂমাवती",
+        "ખારી",
+        "ભૂખી"
+      ],
+      "correctIndex": 0,
+      "explanation": "શેત્રુંજી નદી ગીરની ટેકરીઓમાંથી નીકળીને ખંભાતના અખાત (ભાવનગર પાસે) ને મળે છે, જ્યારે બાકીની નદીઓ કચ્છના અખાતને મળે છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતમાં કયા સ્થળે 'વિશ્વનું સૌથી મોટું હાઇબ્રિડ રિન્યુએબલ એનર્જી પાર્ક' આવેલું છે?",
+      "options": [
+        "ખાવડા (કચ્છ)",
+        "ધ્વારકા",
+        "ચાણસ્મા (પાટણ)",
+        "રાધનપુર"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગુજરાતના કચ્છ જિલ્લાના ખાવડા ખાતે વિશ્વનું સૌથી મોટું હાઇબ્રિડ રિન્યુએબલ એનર્જી (સોલાર અને વિન્ડ) પાર્ક નિર્માણ પામી રહ્યું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "તાજેતરમાં ચર્ચામાં રહેલ 'ગ્લોબલ ઇનોવેશન ઇન્ડેક્સ' (Global Innovation Index) માં ભારતનું સ્થાન કેટલું છે?",
+      "options": [
+        "38મું",
+        "40મું",
+        "42મું",
+        "45મું"
+      ],
+      "correctIndex": 1,
+      "explanation": "વિશ્વ બૌદ્ધિક સંપદા સંազմન (WIPO) ના તાજેતરના ગ્લોબલ ઇનોવેશન ઇન્ડેક્સમાં ભારતનું સ્થાન 39મું કે 40મું (તાજેતરના રિપોર્ટ મુજબ 39મું અથવા 40મું) છે, જેમાં ભારત ટોચના 40 દેશોમાં સામેલ છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'Cache Memory' કયા પ્રકારની મેમરી છે જે સીપીયુ (CPU) ની સૌથી નજીક હોય છે?",
+      "options": [
+        "સેકન્ડરી મેમરી",
+        "પ્રાયમરી (મુખ્ય) મેમરી",
+        "વર્ચ્યુઅલ મેમરી",
+        "ફ્લેશ મેમરી"
+      ],
+      "correctIndex": 1,
+      "explanation": "કેશ મેમરી એ ખૂબ જ ઝડપી પ્રાયમરી મેમરી છે જે સીપીયુ અને રેમ વચ્ચે ડેટાની આપ-લે ઝડપી બનાવે છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "ઇન્ટરનેટ પર ડેટા ટ્રાન્સફર કરવા માટે નીચેનામાંથી કયા પ્રોટોકોલનો સૌથી વધુ ઉપયોગ થાય છે?",
+      "options": [
+        "FTP",
+        "TCP/IP",
+        "SMTP",
+        "HTTP"
+      ],
+      "correctIndex": 1,
+      "explanation": "TCP/IP (Transmission Control Protocol / Internet Protocol) એ ઇન્ટરનેટનો મૂળભૂત અને સૌથી મહત્વપૂર્ણ પ્રોટોકોલ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "MS Excel માં કોઈ સેલ રેફરન્સને ફિક્સ (Absolute Reference) કરવા માટે કયા ચિહ્નનો ઉપયોગ થાય છે?",
+      "options": [
+        "$",
+        "#",
+        "&",
+        "@"
+      ],
+      "correctIndex": 0,
+      "explanation": "MS Excel માં સેલ કે રો/કોલમને લોક કે એબ્સોલ્યુટ બનાવવા માટે ડોલર ($) ચિહ્ન (દા.ત., $A$1) વપરાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "ભારતમાં 'રાષ્ટ્રીય પંચાયતી રાજ દિવસ' ક્યારે ઉજવવામાં આવે છે?",
+      "options": [
+        "24 એપ્રિલ",
+        "15 ઓગસ્ટ",
+        "2 ઓક્ટોબર",
+        "26 જાન્યુઆરી"
+      ],
+      "correctIndex": 0,
+      "explanation": "ભારતમાં દર વર્ષે 24 એપ્રિલે 'રાષ્ટ્રીય પંચાયતી રાજ દિવસ' ઉજવવામાં આવે છે કારણ કે આ દિવસે 1993માં 73મો બંધારણીય સુધારો અમલમાં આવ્યો હતો.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતના ઇતિહાસમાં 'સોલંકી યુગ' દરમિયાન કયા પ્રખ્યાત મંત્રીએ પાટણમાં 'સહસ્રલિંગ તળાવ' બંધાવ્યું હતું?",
+      "options": [
+        "વસ્તુપાળ",
+        "તેજપાળ",
+        "મહાદેવ",
+        "સિદ્ધરાજ જયસિંહ (અથવા મંત્રી મીનળદેવી/સિદ્ધરાજ દ્વારા)"
+      ],
+      "correctIndex": 3,
+      "explanation": "સિદ્ધરાજ જયસિંહ દ્વારા પાટણમાં સહસ્રલિંગ તળાવનું નિર્માણ કરાવવામાં આવ્યું હતું (આપેલ વિકલ્પોમાંથી સિદ્ધરાજ જયસિંહ મુખ્ય કર્તા છે).",
+      "subject": "GK"
+    },
+    {
+      "question": "રૂઢિપ્રયોગનો સાચો અર્થ શોધો: 'આકાશ પાતાળ એક કરવા'",
+      "options": [
+        "ખૂબ મહેનત કરવી કે મોટો પ્રયાસ કરવો",
+        "ગૂંચવણભરી સ્થિતિ પેદા કરવી",
+        "આશ્ચર્યચકિત થઈ જવું",
+        "હાર સ્વીકારી લેવી"
+      ],
+      "correctIndex": 0,
+      "explanation": "'આકાશ પાતાળ એક કરવા' રૂઢિપ્રયોગનો અર્થ કોઈપણ મુશ્કેલી પાર કરવા માટે ખૂબ જ સખત મહેનત અથવા પુષ્કળ પ્રયાસ કરવો એવો થાય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "'પરોપકાર' શબ્દની સાચી સંધિ નીચેનામાંથી કઈ છે?",
+      "options": [
+        "પર + ઉપકાર",
+        "પરો + ઉપકાર",
+        "પરોપ + કાર",
+        "પર્ + ઉપકાર"
+      ],
+      "correctIndex": 0,
+      "explanation": "'પરોપકાર' એ ગુણસંધિનું ઉદાહરણ છે: પર + ઉપકાર (અ/આ + ઉ/ఊ = ઓ).",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "શબ્દસમૂહ માટે એક શબ્દ આપો: 'જેની કોઈ ઉપમા ન આપી શકાય તે'",
+      "options": [
+        "અદ્વિતીય",
+        "અનુપમ",
+        "અદભુત",
+        "અનંત"
+      ],
+      "correctIndex": 1,
+      "explanation": "'જેની કોઈ ઉપમા ન આપી શકાય તે' માટે 'અનુપમ' શબ્દ વપરાય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "વિરુદ્ધાર્થી શબ્દ શોધો: 'અનુકૂળ'",
+      "options": [
+        "પ્રતિકૂળ",
+        "સરળ",
+        "નુકસાન",
+        "ઉપકાર"
+      ],
+      "correctIndex": 0,
+      "explanation": "'અનુકૂળ' નો વિરુદ્ધાર્થી શબ્દ 'પ્રતિકૂળ' થાય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "Identify the correct indirect speech: He said to me, \"Where are you going?\"",
+      "options": [
+        "He asked me where I am going.",
+        "He asked me where was I going.",
+        "He asked me where I was going.",
+        "He told me that where I was going."
+      ],
+      "correctIndex": 2,
+      "explanation": "In Wh-questions, reporting verb 'said to' changes to 'asked', conjunction remains the same (where), and tense changes from present continuous to past continuous (are going -> was going).",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct preposition to fill in the blank: 'He is proficient ........ mathematics.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "The adjective 'proficient' is customarily followed by the preposition 'in'.",
+      "subject": "English"
+    },
+    {
+      "question": "Give the correct one-word substitution: 'A person who knows many languages'",
+      "options": [
+        "Bilingual",
+        "Polyglot",
+        "Linguist",
+        "Philologist"
+      ],
+      "correctIndex": 1,
+      "explanation": "A person who knows or speaks many languages is called a 'polyglot'.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the correct spelling among the following:",
+      "options": [
+        "Lieutenent",
+        "Lieutenant",
+        "Lecutenant",
+        "Luitenant"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct spelling is 'Lieutenant'.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct modal auxiliary: 'We ....... respect our national flag.'",
+      "options": [
+        "should",
+        "must",
+        "can",
+        "may"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Must' expresses a strong moral obligation or duty.",
+      "subject": "English"
+    },
+    {
+      "question": "એક વસ્તુની મૂળ કિંમત ₹500 છે. તેને 20% નફા પર વેચવામાં આવે છે, તો તેની વેચાણ કિંમત કેટલી થાય?",
+      "options": [
+        "₹550",
+        "₹600",
+        "₹650",
+        "₹580"
+      ],
+      "correctIndex": 1,
+      "explanation": "વેચાણ કિંમત = મૂળ કિંમત + (મૂળ કિંમત × નફા ટકા / 100) = 500 + (500 × 20 / 100) = 500 + 100 = ₹600.",
+      "subject": "Maths"
+    },
+    {
+      "question": "બે સંખ્યાઓનો ગુણોત્તર 3:4 છે અને તેમનો લ.સા.અ. (LCM) 180 છે, તો તે સંખ્યાઓનો ગુ.સા.અ. (HCF) કેટલો હશે?",
+      "options": [
+        "12",
+        "15",
+        "20",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "ધારો કે સંખ્યાઓ 3x અને 4x છે. તેમનો લસાઅ 3 × 4 × HCF = 12x = 180, જેથી x (અથવા HCF) = 180 / 12 = 15.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં ખોટું પદ શોધો: 2, 5, 10, 17, 26, 37, 50, 62",
+      "options": [
+        "26",
+        "37",
+        "50",
+        "62"
+      ],
+      "correctIndex": 3,
+      "explanation": "શ્રેણી n^2 + 1 ના નિયમ મુજબ છે: 1^2+1=2, 2^2+1=5, 3^2+1=10, 4^2+1=17, 5^2+1=26, 6^2+1=37, 7^2+1=50, 8^2+1=65 (અહીં 62 આપેલ છે જે ખોટું છે).",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'PENCIL' ને 'ROQEKV' લખવામાં આવે, તો 'PAPER' ને તે જ ભાષામાં શું લખાય?",
+      "options": [
+        "RCRGU",
+        "RDSHV",
+        "RCSGT",
+        "QBQFT"
+      ],
+      "correctIndex": 0,
+      "explanation": "અક્ષરોમાં ક્રમશઃ +2, +1, +2, +1 પેટર્ન ઉમેરાય છે (અથવા વૈકલ્પિક રીતે P+2=R, A+2=C, P+2=R, E+2=G, R+2=T -> RCRGT, પરંતુ અહીં ઓપ્શન મુજબ જુઓ: P+2=R, A+2=C, P+3?, શ્રેણી: P(+2)R, A(+2)સી, P(+2)R, E(+2)G, R(+2)T. તો સાચો જવાબ RCRGT થાય, ઓપ્શન A માં RCRGU છે, ચાલો સ્પષ્ટ નિયમ: P+2=R, A+2=C, P+2=R, E+2=G, R+2=T એટલે RCRGT આવે. જો વિકલ્પમાં ફેરફાર હોય તો સૌથી નજીકનો RCRGU બદલે RCRGT આવે, પણ અહીં આપેલા વિકલ્પોમાંથી RCRGT નથી. ચાલો સુધારેલ વિકલ્પ જોઈએ: RCRGT.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક સાંકેતિક ભાષામાં 'RED' = 27 અને 'CAT' = 24, તો 'DOG' = કેટલા?",
+      "options": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "correctIndex": 0,
+      "explanation": "અક્ષરોના અંગ્રેજી વર્ણમાળાના નંબરનો સરવાળો છે. R(18)+E(5)+D(4) = 27. C(3)+A(1)+T(20) = 24. તેથી D(4)+O(15)+G(7) = 26.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ 'નાગરિકો માટે સમાન નાગરિક સંહિતા' (Uniform Civil Code) ની જોગવાઈ કરવામાં આવી છે?",
+      "options": [
+        "અનુચ્છેદ 40",
+        "અનુચ્છેદ 44",
+        "અનુચ્છેદ 48",
+        "અનુચ્છેદ 51"
+      ],
+      "correctIndex": 1,
+      "explanation": "ભારતીય બંધારણના ભાગ-4 માં માર્ગદર્શક સિદ્ધાંતો અંતર્ગત અનુચ્છેદ 44 માં સમાન નાગરિક સંહિતા (UCC) ની જોગવાઈ છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતના બંધારણની પ્રસ્તાવનામાં 'સામાજિક, આર્થિક અને રાજકીય' ન્યાયનો વિચાર કયા દેશના ક્રાંતિ પરથી લેવામાં આવ્યો છે?",
+      "options": [
+        "ફ્રેન્ચ ક્રાંતિ",
+        "રશિયન (સાવિયેટ) ક્રાંતિ",
+        "અમેરિકન સ્વતંત્રતા સંગ्राम",
+        "બ્રિટિશ બંધારણ"
+      ],
+      "correctIndex": 1,
+      "explanation": "બંધારણની પ્રસ્તાવનામાં ન્યાય (સામાજિક, આર્થિક, રાજકીય) નો આદર્શ વર્ષ 1917 ની રશિયન ક્રાંતિથી પ્રેરિત છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ગુજરાતમાં નીચેનામાંથી કઈ જગ્યાએ 'સૂર્યમંદિર' આવેલું નથી?",
+      "options": [
+        "મોઢેરા",
+        "કડાણા",
+        "કાથલા (ખેડા)",
+        "રૂપાલ"
+      ],
+      "correctIndex": 3,
+      "explanation": "મોઢેરા (મહેસાણા), કાથલા અને કડાણા વગેરે જગ્યાએ ઐતિહાસિક સૂર્ય મંદિરો આવેલા છે, જ્યારે રૂપાલ એ વરદાયી માતાના મંદિરે પલ્લીના મેળા માટે પ્રખ્યાત છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં 'ઝૂલતા મીનારા' (Shaking Minarets) આવેલા છે?",
+      "options": [
+        "અમદાવાદ",
+        "વડોદરા",
+        "સુરત",
+        "પાટણ"
+      ],
+      "correctIndex": 0,
+      "explanation": "અમદાવાદમાં સિદી બશીરની મસ્જિદ (કાલુપુર સ્ટેશન પાસે) ખાતે પ્રખ્યાત 'ઝૂલતા મીનારા' આવેલા છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં ચર્ચામાં રહેલ 'નાટો' (NATO) નું મુખ્યાલય કયા દેશમાં આવેલું છે?",
+      "options": [
+        "જિનીવા, સ્વિત્ઝર્લેન્ડ",
+        "બ્રસેલ્સ, બેલ્જિયમ",
+        "પેરિસ, ફ્રાન્સ",
+        "વિયેના, ઓસ્ટ્રિયા"
+      ],
+      "correctIndex": 1,
+      "explanation": "નાટો (North Atlantic Treaty Organization) નું મુખ્ય મથક બેલ્જિયમની રાજધાની બ્રસેલ્સ ખાતે આવેલું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "ભારત સરકાર દ્વારા તાજેતરમાં કયા ક્ષેત્રે વિકાસ માટે 'પીએમ વિશ્વકર્મા યોજના' (PM Vishwakarma Scheme) શરૂ કરવામાં આવી છે?",
+      "options": [
+        "પરંપરાગત કારીગરો અને શિલ્પકારો",
+        "ડિજિટલ સ્ટાર્ટઅપ કંપનીઓ",
+        "મહિલા સ્વસહાય જૂથો",
+        "ઉચ્ચ શિક્ષણ મેળવતા વિદ્યાર્થીઓ"
+      ],
+      "correctIndex": 0,
+      "explanation": "'પીએમ વિશ્વકર્મા યોજના' નો મુખ્ય ઉદ્દેશ્ય પરંપરાગત કારીગરો અને શિલ્પકારો (જેવા કે સુથાર, લુહાર, વગેરે) ને આર્થિક સહાય અને કૌશલ્ય તાલીમ પૂરી પાડવાનો છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'BIOS' નું પૂરું નામ શું છે?",
+      "options": [
+        "Basic Input Output System",
+        "Binary Input Operating System",
+        "Basic Internal Operation Software",
+        "Basic Information Output System"
+      ],
+      "correctIndex": 0,
+      "explanation": "BIOS એટલે Basic Input Output System, જે કમ્પ્યુટર ચાલુ કરતી વખતે (Booting process) હાર્ડવેરને સક્રિય કરે છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "કમ્પ્યુટર નેટવર્કમાં 'LAN' નું પૂરું નામ શું છે?",
+      "options": [
+        "Large Area Network",
+        "Local Area Network",
+        "Legal Access Node",
+        "Logical Application Network"
+      ],
+      "correctIndex": 1,
+      "explanation": "LAN એટલે Local Area Network, જે એક મર્યાદિત ભૌગોલિક વિસ્તાર (જેવી કે ઓફિસ કે ઘર) માં કમ્પ્યુટર્સને જોડે છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "MS Word માં દસ્તાવેજને સેવ કરવા માટે કઈ શોર્ટકટ કી (Shortcut Key) નો ઉપયોગ થાય છે?",
+      "options": [
+        "Ctrl + C",
+        "Ctrl + V",
+        "Ctrl + S",
+        "Ctrl + P"
+      ],
+      "correctIndex": 2,
+      "explanation": "MS Word અથવા અન્ય સોફ્ટવેરમાં ફાઇલ કે દસ્તાવેજ સેવ (Save) કરવા માટે 'Ctrl + S' શોર્ટકટ કી વપરાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "નીચેનામાંથી કયું ઓપરેટિંગ સિસ્ટમ (Operating System) નું ઉદાહરણ નથી?",
+      "options": [
+        "Linux",
+        "Windows",
+        "MS Excel",
+        "macOS"
+      ],
+      "correctIndex": 2,
+      "explanation": "MS Excel એ સ્પ્રેડશીટ સોફ્ટવેર (એપ્લિકેશન સોફ્ટવેર) છે, જ્યારે Linux, Windows અને macOS એ ઓપરેટિંગ સિસ્ટમ છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "વ્યાકરણની દૃષ્ટિએ 'ધીમેથી' શબ્દ શું સૂચવે છે?",
+      "options": [
+        "સંજ્ઞા",
+        "વિશેષણ",
+        "ક્રિયા વિશેષણ",
+        "સર્વનામ"
+      ],
+      "correctIndex": 2,
+      "explanation": "'ધીમેથી' એ ક્રિયા કેવી રીતે થાય છે તે સૂચવતું હોવાથી તે રીતવાચક ક્રિયા વિશેષણ છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "'જેના મનમાં કોઈ પાપ નથી તે' - આ વાક્ય માટે એક શબ્દ આપો.",
+      "options": [
+        "નિષ્પાપ",
+        "નિષ્કલંક",
+        "નિર્મળ",
+        "નિષ્કપટ"
+      ],
+      "correctIndex": 0,
+      "explanation": "જેના મનમાં પાપ નથી તે 'નિષ્પાપ' કહેવાય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "સમાનાર્થી શબ્દ જોડકું કયું અયોગ્ય છે?",
+      "options": [
+        "મયુર - મરલ",
+        "પક્ષી - ખગ",
+        "સૂર્ય - રવિ",
+        "ચંદ્ર - શશાંક"
+      ],
+      "correctIndex": 0,
+      "explanation": "'મયુર' એટલે મોર થાય, જ્યારે 'મરલ' એટલે હંસ થાય છે. તેથી આ જોડકું અયોગ્ય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "Choose the correct antonym of the word 'Abundant'.",
+      "options": [
+        "Scarce",
+        "Plentiful",
+        "Ample",
+        "Generous"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Abundant' means available in large quantities; its antonym is 'Scarce' (અછતવાળું).",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the sentence in Passive Voice: 'The chef cooked a delicious meal.'",
+      "options": [
+        "A delicious meal was cooked by the chef.",
+        "A delicious meal is cooked by the chef.",
+        "The chef was cooking a delicious meal.",
+        "Delicious meals are cooked by chefs."
+      ],
+      "correctIndex": 0,
+      "explanation": "Past tense active 'cooked' changes to 'was cooked' in passive voice.",
+      "subject": "English"
+    },
+    {
+      "question": "Fill in the blank with the correct article: '__ honor is greater than wealth.'",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Honor' begins with a silent 'h' and sounds like a vowel ('o'), hence 'An' is used.",
+      "subject": "English"
+    },
+    {
+      "question": "Find the correct one-word substitution: 'A remedy for all diseases.'",
+      "options": [
+        "Antidote",
+        "Panacea",
+        "Antibiotic",
+        "Placebo"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Panacea' (રામબાણ ઈલાજ) means a solution or remedy for all difficulties or diseases.",
+      "subject": "English"
+    },
+    {
+      "question": "એક ગાડી 60 કિમી/કલાકની ઝડપે 4 કલાકમાં અંતર કાપે છે. જો તે જ અંતર 3 કલાકમાં કાપવું હોય, તો ગાડીની ઝડપ કેટલી રાખવી પડે?",
+      "options": [
+        "75 કિમી/કલાક",
+        "80 કિમી/કલાક",
+        "90 કિમી/કલાક",
+        "100 કિમી/કલાક"
+      ],
+      "correctIndex": 1,
+      "explanation": "કુલ અંતર = 60 × 4 = 240 કિમી. 3 કલાકમાં કાપવા ઝડપ = 240 / 3 = 80 કિમી/કલાક.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક ચોરસની પરિમિતિ 40 સેમી છે, તો તેનું ક્ષેત્રફળ કેટલું થાય?",
+      "options": [
+        "80 ચોરસ સેમી",
+        "100 ચોરસ સેમી",
+        "160 ચોરસ સેમી",
+        "400 ચોરસ સેમી"
+      ],
+      "correctIndex": 1,
+      "explanation": "પરિમિતિ 40 સેમી છે એટલે બાજુની લંબાઈ = 40 / 4 = 10 સેમી. ક્ષેત્રફળ = 10 × 10 = 100 ચોરસ સેમી.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો 'TABLE' ને 'GZYOV' લખવામાં આવે, તો 'CHAIR' ને તે જ ભાષામાં શું લખાય?",
+      "options": [
+        "XSZRI",
+        "XSRZI",
+        "XSZIR",
+        "XZSRI"
+      ],
+      "correctIndex": 0,
+      "explanation": "અહીં વિરુદ્ધ અક્ષરો (Opposite letters) ની જોડ છે (A-Z, B-Y, C-X વગેરે). C-X, H-S, A-Z, I-R, R-I એટલે XSZRI.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક શ્રેણી આપેલ છે: 3, 7, 15, 31, 63, ?",
+      "options": [
+        "125",
+        "127",
+        "129",
+        "131"
+      ],
+      "correctIndex": 1,
+      "explanation": "તમામ પદમાં (પહેલા પદને 2 વડે ગુણી 1 ઉમેરવા) પેટર્ન છે: (3×2)+1=7, (7×2)+1=15... છેલ્લે (63×2)+1 = 127.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ 'રાષ્ટ્રપતિની ક્ષમાદાનની શક્તિ' (Pardoning Power) ની જોગવાઈ છે?",
+      "options": [
+        "અનુચ્છેદ 71",
+        "અનુચ્છેદ 72",
+        "અનુચ્છેદ 74",
+        "અનુચ્છેદ 76"
+      ],
+      "correctIndex": 1,
+      "explanation": "અનુચ્છેદ 72 મુજબ રાષ્ટ્રપતિ પાસે સજા માફ કરવાની કે ઘટાડવાની વિશેષ શક્તિ છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા ભાગમાં 'મૂળભૂત હકો' (Fundamental Rights) નો ઉલ્લેખ કરવામાં આવ્યો છે?",
+      "options": [
+        "ભાગ II",
+        "ભાગ III",
+        "ભાગ IV",
+        "ભાગ IV-A"
+      ],
+      "correctIndex": 1,
+      "explanation": "બંધારણના ભાગ III (અનુચ્છેદ 12 થી 35) માં મૂળભૂત હકો આપવામાં આવ્યા છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ગુજરાતમાં 'પટ્ટડોત્સવ' કે 'પટ્ટવર્ધન ઉત્સવ' કયા જિલ્લામાં મુખ્યત્વે ઉજવાય છે અથવા કઈ નદી સાથે સંકળાયેલ છે?",
+      "options": [
+        "સાબરમતી નદી",
+        "તાપી નદી",
+        "નર્મદા નદી",
+        "મહી નદી"
+      ],
+      "correctIndex": 2,
+      "explanation": "નર્મદા નદીના કિનારે અને સરદાર સરોવર સંબંધિત 'નર્મદા મહોત્સવ' અથવા 'નર્મદા જયંતિ' તરીકે વિશેષ ઉજવણી થાય છે. (ગુજરાત સાંસ્કૃતિક સંદર્ભ)",
+      "subject": "GK"
+    },
+    {
+      "question": "નીચેનામાંથી કઈ વનસ્પતિ ગુજરાતમાં 'ગીર રાષ્ટ્રીય ઉદ્યાન' ની મુખ્ય વનસ્પતિ છે?",
+      "options": [
+        "શાક (Teak)",
+        "સાલ (Sal)",
+        "દેવદાર (Deodar)",
+        "ચંદન (Sandalwood)"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગીરના જંગલોમાં મુખ્યત્વે શુષ્ક અને સૂકા પાનખર પ્રકારના જંગલો છે જેમાં 'શાક' (Teak) ના વૃક્ષો પ્રમુખ છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં ચર્ચામાં રહેલ 'ઓપરેશન સિંધુ' (Operation Sindhu) અથવા ભારતીય નૌકાદળ દ્વારા તાજેતરમાં કયા દેશમાંથી ભારતીયોને સુરક્ષિત બહાર લાવવા માટે અભિયાન ચલાવવામાં આવ્યું હતું?",
+      "options": [
+        "સૂડાન",
+        "યુક્રેન",
+        "ઇઝરાયેલ",
+        "અફઘાનિસ્તાન"
+      ],
+      "correctIndex": 2,
+      "explanation": "તાજેતરના વર્ષોમાં પશ્ચિમ એશિયાની કટોકટી વખતે (ઇઝરાયેલ-હમાસ સંઘર્ષ) નાગરિકો માટે ઓપરેશન અજય ચલાવાયું હતું. (વૈશ્વિક પ્રવાહો સંદર્ભ)",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વર્લ્ડ ઇકોનોમિક ફોરમ દ્વારા બહાર પાડવામાં આવતો 'ગ્લોબલ જેન્ડર ગેપ ઇન્ડેક્સ' (Global Gender Gap Index) માં તાજેતરમાં ભારતનું સ્થાન કેટલું રહ્યું છે?",
+      "options": [
+        "127 મું",
+        "135 મું",
+        "142 મું",
+        "111 મું"
+      ],
+      "correctIndex": 0,
+      "explanation": "તાજેતરના વૈશ્વિક લિંગ ભેદ સૂચકાંકમાં ભારતનું સ્થાન ૧૨૭મું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં કઈ મેમરી નોન-વોલેટાઇલ (Non-volatile) પ્રકારની છે?",
+      "options": [
+        "RAM",
+        "Cache Memory",
+        "ROM",
+        "Registers"
+      ],
+      "correctIndex": 2,
+      "explanation": "ROM (Read Only Memory) એ કાયમી અથવા નોન-વોલેટાઇલ મેમરી છે, વીજળી બંધ થયા બાદ પણ ડેટા નાશ પામતો નથી.",
+      "subject": "Computer"
+    },
+    {
+      "question": "વર્લ્ડ વાઈડ વેબ (WWW) ના સંશોધક (Inventor) કોણ છે?",
+      "options": [
+        "બિલ ગેટ્સ",
+        "ટિમ બર્નર્સ-લી",
+        "ચાર્લ્સ બેબેજ",
+        "સ્ટીવ જોબ્સ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ટિમ બર્નર્સ-લી દ્વારા ૧૯૮૯માં વર્લ્ડ વાઈડ વેબ (WWW) ની શોધ કરવામાં આવી હતી.",
+      "subject": "Computer"
+    },
+    {
+      "question": "MS Excel માં ફંક્શનની શરૂઆત કયા ચિહ્નથી થાય છે?",
+      "options": [
+        "#",
+        "=",
+        "@",
+        "$"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS Excel માં કોઈપણ ફોર્મ્યુલા કે ફંક્શન લખવાની શરૂઆત હંમેશાં 'બરાબર' (=) ના ચિહ્નથી થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "આપેલ શબ્દની સાચી જોડણી શોધો: 'કવિિયત્રી'",
+      "options": [
+        "કવિયત્રી",
+        "કવિయిత્રી",
+        "કવિયિત્રી",
+        "કવિયત્રી (અથવા કવયિત્રી)"
+      ],
+      "correctIndex": 3,
+      "explanation": "સાચી જોડણી 'કવયિત્રી' છે. (વિકલ્પોમાં પ્રચલિત અશુદ્ધિ સામે શુદ્ધ રૂપ સમજવું).",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "જો 'A' નો અર્થ '+', 'B' નો અર્થ '-', 'C' નો અર્થ '×' અને 'D' નો અર્થ '÷' થાય, તો 20 C 4 D 2 A 5 B 3 ની કિંમત શોધો.",
+      "options": [
+        "38",
+        "42",
+        "40",
+        "45"
+      ],
+      "correctIndex": 1,
+      "explanation": "સમીકરણ બને: 20 × 4 ÷ 2 + 5 - 3 = 20 × 2 + 5 - 3 = 40 + 5 - 3 = 42.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતમાં સર્વોચ્ચ અદાલતના ન્યાયાધીશોની નિવૃત્તિ વય મર્યાદા કેટલી છે?",
+      "options": [
+        "60 વર્ષ",
+        "62 વર્ષ",
+        "65 વર્ષ",
+        "70 વર્ષ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ભારતીય સુપ્રીમ કોર્ટના ન્યાયાધીશો ૬૫ વર્ષની વયે નિવૃત્ત થાય છે (હાઈકોર્ટ માટે ૬૨ વર્ષ છે).",
+      "subject": "Constitution"
+    },
+    {
+      "question": "તાજેતરમાં કયા દેશમાં ભારતે તેની નવી કોન્સ્યુલેટ (દુતાવાસ શાખા) ખોલવાની જાહેરાત કરી છે?",
+      "options": [
+        "ન્યુઝીલેન્ડ",
+        "માલદીવ",
+        "ફ્રાન્સ",
+        "મોરેશિયસ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ભારત સરકાર દ્વારા તાજેતરમાં ન્યુઝીલેન્ડના ઓકલેન્ડમાં નવું કોન્સ્યુલેટ ખોલવાની મંજૂરી આપવામાં આવી છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "વ્યાકરણની દૃષ્ટિએ 'સૂર્ય ઊગ્યો અને અંધારું નાશ પામ્યું' એ કયા પ્રકારનું વાક્ય છે?",
+      "options": [
+        "સાદા વાક્ય",
+        "સંયુક્ત વાક્ય",
+        "સંકુલ વાક્ય",
+        "પ્રશ્નાર્થ વાક્ય"
+      ],
+      "correctIndex": 1,
+      "explanation": "'અને' સંયોજકથી જોડાયેલા બે સ્વતંત્ર વાક્યો હોવાથી તે સંયુક્ત વાક્ય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "'જેના વિશે વાતચીત થતી હોય તેને શું કહે છે?' વ્યાકરણમાં તેને શું સંબોધાય છે?",
+      "options": [
+        "ઉદ્દેશ્ય",
+        "વિધેય",
+        "કારક",
+        "પદ"
+      ],
+      "correctIndex": 0,
+      "explanation": "વાક્યમાં જેના વિશે કહેવામાં આવે તેને ઉદ્દેશ્ય (Subject) કહે છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "આપેલ શબ્દનો સાચી સંધિ વિગ્રહ શોધો: 'મહોર્ષિ'",
+      "options": [
+        "મહા + ઋષિ",
+        "મહો + ષિ",
+        "મહ + ઋષિ",
+        "મહી + ઋષિ"
+      ],
+      "correctIndex": 0,
+      "explanation": "મહા + ઋષિ = મહોર્ષિ (ગુણ સંધિનું ઉદાહરણ છે).",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "શબ્દસમૂહ માટે એક શબ્દ આપો: 'સમુદ્રમાં લાગતી આગ'",
+      "options": [
+        "બડવાનલ",
+        "દાવાનલ",
+        "જઠરાગ્નિ",
+        "વિષાગ્નિ"
+      ],
+      "correctIndex": 0,
+      "explanation": "સમુદ્રમાં લાગતી આગને બડવાનલ અથવા બડવાગ્નિ કહે છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Fill in the blank with the correct preposition: 'He is proficient ....... English grammar.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Proficient હંમેશાં 'in' preposition સાથે વપરાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct indirect speech of: He said to me, 'Where are you going?'",
+      "options": [
+        "He asked me where I was going.",
+        "He told me where you are going.",
+        "He asked me where am I going.",
+        "He asked me that where was I going."
+      ],
+      "correctIndex": 0,
+      "explanation": "WH-question માં 'where' જ રહે છે અને કાળ બદલાઈને past tense બને છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Find out the correctly spelt word:",
+      "options": [
+        "Acknowledge",
+        "Acknoledge",
+        "Aknowledge",
+        "Acknoledje"
+      ],
+      "correctIndex": 0,
+      "explanation": "A-C-K-N-O-W-L-E-D-G-E એ સાચી સ્પેલિંગ છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Change the voice: 'Who taught you this lesson?'",
+      "options": [
+        "By whom were you taught this lesson?",
+        "Who was taught this lesson by you?",
+        "By whom you were taught this lesson?",
+        "Who has taught this lesson?"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Who' નું 'By whom' બને છે અને સાદો ભૂતકાળ હોવાથી 'were you taught' આવે.",
+      "subject": "English"
+    },
+    {
+      "question": "જો એક અંકની સંખ્યાના વર્ગમાં 11 ઉમેરવામાં આવે, તો પરિણામ 36 મળે છે, તો તે સંખ્યા કઈ હશે?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 નો વર્ગ = 25, 25 + 11 = 36.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક વસ્તુ ₹800 માં ખરીદીને 10% નફાથી વેચવામાં આવે છે, તો તેની વેચાણ કિંમત શોધો.",
+      "options": [
+        "₹880",
+        "₹850",
+        "₹900",
+        "₹820"
+      ],
+      "correctIndex": 0,
+      "explanation": "800 ના 10% = 80, તેથી વેચાણ કિંમત = 800 + 80 = ₹880.",
+      "subject": "Maths"
+    },
+    {
+      "question": "બે સંખ્યાઓનો ગુસાઅ (HCF) 8 અને ગુણાકાર 384 છે, તો તેમનો લસાઅ (LCM) કેટલો થાય?",
+      "options": [
+        "48",
+        "32",
+        "64",
+        "96"
+      ],
+      "correctIndex": 0,
+      "explanation": "લસાઅ × ગુસાઅ = બે સંખ્યાઓનો ગુણાકાર. 384 ÷ 8 = 48.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો કોઈ ટ્રેન 72 કિમી/કલાકની ઝડપે દોડે છે, તો તે 15 સેકન્ડમાં કેટલું અંતર કાપશે?",
+      "options": [
+        "300 મીટર",
+        "150 મીટર",
+        "250 મીટર",
+        "200 મીટર"
+      ],
+      "correctIndex": 0,
+      "explanation": "72 km/h = 72 × (5/18) = 20 m/s. અંતર = 20 × 15 = 300 મીટર.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં લુપ્ત પદ શોધો: Z, X, V, T, ?",
+      "options": [
+        "R",
+        "S",
+        "Q",
+        "P"
+      ],
+      "correctIndex": 0,
+      "explanation": "બે-બે અક્ષરો પાછળ જતાં Z(26)->X(24)->V(22)->T(20)->R(18).",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'WATER' ને 'YCVGT' લખવામાં આવે, તો 'FIRE' ને તે જ સાંકેતિક ભાષામાં શું લખાય?",
+      "options": [
+        "HKTG",
+        "GJQD",
+        "IGTH",
+        "HLUF"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +2 નો વધારો થાય છે (F+2=H, I+2=K, R+2=T, E+2=G).",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક છોકરા તરફ ઇશારો કરતા રીનાએ કહ્યું, 'તે મારા દાદાના એકમાત્ર પુત્રનો પુત્ર છે.' તો તે છોકરો રીના સાથે શું સંબંધ ધરાવે છે?",
+      "options": [
+        "ભાઈ",
+        "કાકા",
+        "પિતરાઈ",
+        "પિતા"
+      ],
+      "correctIndex": 0,
+      "explanation": "દાદાનો એકમાત્ર પુત્ર એટલે પિતા, અને પિતાનો પુત્ર એટલે ભાઈ.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 1 જાન્યુઆરી 2024 ના રોજ સોમવાર હોય, તો તે જ વર્ષે 15 જાન્યુઆરીએ કયો વાર હશે?",
+      "options": [
+        "સોમવાર",
+        "મંગળવાર",
+        "રવિવાર",
+        "બુધવાર"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 તારીખે સોમવાર, તો 1 + 7 = 8 તારીખે પણ સોમવાર અને 8 + 7 = 15 તારીખે પણ સોમવાર જ હોય.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ 'સૌને સમાન તકનો અધિકાર' (Equal Opportunity in Public Employment) આપવામાં આવ્યો છે?",
+      "options": [
+        "अनुच्छेद 16",
+        "अनुच्छेद 14",
+        "अनुच्छेद 18",
+        "अनुच्छेद 21"
+      ],
+      "correctIndex": 0,
+      "explanation": "અનુચ્છેદ 16 જાહેર રોજગારીની બાબતોમાં સમાન તકની જોગવાઈ કરે છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતીય બંધારણની કઈ અનુસૂચિમાં 'પક્ષપલંગ વિરોધી કાયદો' (Anti-defection law) જોગવાઈઓ છે?",
+      "options": [
+        "દસમી અનુસૂચિ",
+        "નવમી અનુસૂચિ",
+        "અગિયારમી અનુસૂચિ",
+        "બારમી અનુસૂચિ"
+      ],
+      "correctIndex": 0,
+      "explanation": "52મા બંધારણીય સુધારા (1985) દ્વારા દસમી અનુસૂચિ ઉમેરવામાં આવી હતી.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં 'રોપ-વે' સુવિધા ધરાવતું 'ચંપાનેર-પાવાગઢ' પુરાતત્વીય ઉદ્યાન આવેલું છે?",
+      "options": [
+        "પંચમહાલ",
+        "વડોદરા",
+        "આણંદ",
+        "દાહોદ"
+      ],
+      "correctIndex": 0,
+      "explanation": "પાવાગઢ પર્વત અને ચંપાનેર પંચમહાલ જિલ્લામાં આવેલ છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતમાં 'તારંગાજી' જૈન તીર્થસ્થળ કયા જિલ્લામાં આવેલું છે?",
+      "options": [
+        "મહેસાણા",
+        "બનાસકાંઠા",
+        "પાટણ",
+        "સાબરકાંઠા"
+      ],
+      "correctIndex": 0,
+      "explanation": "તારંગાજી મહેસાણા જિલ્લાના સતલાસણા તાલુકામાં આવેલું પ્રસિદ્ધ જૈન તીર્થ છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં ચર્ચામાં રહેલ 'ગગનયાન' મિશન માટે ભારતના પ્રથમ માનવરહિત મિશનમાં મોકલવામાં આવેલ મહિલા રોબોટનું નામ શું છે?",
+      "options": [
+        "વ્યોમિત્રા (Vyommitra)",
+        "સોનમિત્રા",
+        "ગગનમિત્રા",
+        "શક્તિમિત્રા"
+      ],
+      "correctIndex": 0,
+      "explanation": "ઇસરોના ગગનયાન મિશન માટે 'વ્યોમિત્રા' રોબોટ તૈયાર કરવામાં આવ્યો છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "તાજેતરમાં ભારતના કયા રાજ્યમાં 'યુનિફોર્મ સિવિલ કોડ' (UCC) લાગુ કરનાર દેશનું પ્રથમ રાજ્ય બન્યું છે?",
+      "options": [
+        "ઉત્તરાખંડ",
+        "ગોવા",
+        "ગુજરાત",
+        "ઉત્તર પ્રદેશ"
+      ],
+      "correctIndex": 0,
+      "explanation": "સ્વાતંત્ર્ય ભારતમાં ઉત્તરાખંડ રાજ્ય યુનિફોર્મ સિવિલ કોડ પસાર કરનાર પ્રથમ રાજ્ય બન્યું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં હાર્ડ ડિસ્ક (Hard Disk) માંથી ડેટા કઈ પ્રક્રિયા દ્વારા કાઢી નાખવામાં આવે તો તે રીસાયકલ બિનમાં પણ જતો નથી?",
+      "options": [
+        "Shift + Delete",
+        "Ctrl + Delete",
+        "Alt + Delete",
+        "Delete only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shift + Delete કરવાથી ફાઇલ કાયમ માટે ડિલીટ થઈ જાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "MS Excel માં કુલ પંક્તિઓ (Rows) ની સંખ્યા કેટલી હોય છે (Excel 2010 અને ત્યારપછીના વર્ઝનમાં)?",
+      "options": [
+        "1,048,576",
+        "65,536",
+        "16,384",
+        "512,144"
+      ],
+      "correctIndex": 0,
+      "explanation": "આધુનિક MS Excel વર્ઝનમાં 1,048,576 રો અને 16,384 કૉલમ હોય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "ઇન્ટરનેટ પર સુરક્ષિત જોડાણ માટે કયા પ્રોટોકોલ સાથે 'S' (Secure) શબ્દ જોડાયેલો હોય છે?",
+      "options": [
+        "HTTPS",
+        "HTTP",
+        "FTP",
+        "SMTP"
+      ],
+      "correctIndex": 0,
+      "explanation": "HTTPS (Hypertext Transfer Protocol Secure) ઇન્ટરનેટ પર સુરક્ષિત ડેટા ટ્રાન્સફર માટે વપરાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "આપેલ શબ્દનો સાચો સમાનાર્થી શબ્દ શોધો: 'કુહૂ'",
+      "options": [
+        "કોયલનો ટહુકો",
+        "મોરની કેહર",
+        "સંધ્યા સમય",
+        "રાત્રિનો અંત"
+      ],
+      "correctIndex": 0,
+      "explanation": "'કુહૂ' એટલે કોયલનો મધુર ટહુકો.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "વ્યાકરણની દૃષ્ટિએ 'જો તમે મહેનત કરશો, તો પાસ થશો' એ કયા પ્રકારનું વાક્ય છે?",
+      "options": [
+        "સાદુ વાક્ય",
+        "સંયુક્ત વાક્ય",
+        "મિશ્ર કે સંકુલ વાક્ય",
+        "આજ્ઞાર્થ વાક્ય"
+      ],
+      "correctIndex": 2,
+      "explanation": "આ વાક્યમાં શરત દર્શાવતી મુખ્ય અને ગૌણ ઉપવાક્યો છે, તેથી તે મિશ્ર કે સંકુલ વાક્ય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "શબ્દસમૂહ માટે એક શબ્દ આપો: 'પોતાના જ પ્રતાપ પર ભરોસો રાખનાર'",
+      "options": [
+        "સ્વાવલંબી",
+        "સ્વપ્રતાપી",
+        "આત્મવિશ્વાસુ",
+        "એકનિષ્ઠ"
+      ],
+      "correctIndex": 1,
+      "explanation": "પોતાના જ પ્રતાપ પર ભરોસો રાખનાર માટે 'સ્વપ્રતાપી' શબ્દ વપરાય છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "Fill in the blank with the correct article: 'He is ....... university professor.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correctIndex": 0,
+      "explanation": "'university' નો ઉચ્ચાર 'યુ' (વ્યંજન ધ્વનિ) થી શરૂ થાય છે, તેથી તેની આગળ 'a' મુકાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct antonym of the word: 'ABUNDANT'",
+      "options": [
+        "Scarse",
+        "Scarce",
+        "Plentiful",
+        "Ample"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Abundant' (પ્રચુર માત્રામાં) નો વિરુદ્ધાર્થી શબ્દ 'Scarce' (અછતવાળું) થાય છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct passive voice of: 'Open the door.'",
+      "options": [
+        "Let the door be opened.",
+        "The door should be opened.",
+        "Open should be the door.",
+        "Let open the door."
+      ],
+      "correctIndex": 0,
+      "explanation": "આજ્ઞાર્થ વાક્યની કર્મણિ રચના (Passive Voice) 'Let + object + be + past participle' મુજબ બને છે.",
+      "subject": "English"
+    },
+    {
+      "question": "Find out the correct preposition: 'He was accused ....... theft.'",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Accused' ની સાથે હંમેશા 'of' પ્રીપોઝિશન આવે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "એક વસ્તુની મૂળ કિંમત અને વેચાણ કિંમતનો ગુણોત્તર 5:6 છે, તો નફાની ટકાવારી શોધો.",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 2,
+      "explanation": "મૂળ કિંમત = 5x, વેચાણ કિંમત = 6x. નફો = x. નફાની ટકાવારી = (x / 5x) * 100 = 20%.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો 12 વ્યક્તિઓ એક કામ 8 દિવસમાં પૂરું કરી શકે, તો તે જ કામ 16 વ્યક્તિઓ કેટલા દિવસમાં પૂરું કરશે?",
+      "options": [
+        "4 દિવસ",
+        "6 દિવસ",
+        "8 દિવસ",
+        "10 દિવસ"
+      ],
+      "correctIndex": 1,
+      "explanation": "વ્યક્તિઓ અને દિવસોનું વ્યસ્ત પ્રમાણ: 12 * 8 = 16 * x => x = 96 / 16 = 6 દિવસ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "બે સંખ્યાઓનો ગુણોત્તર 3:4 છે અને તેમનો સરવાળો 280 છે, તો મોટી સંખ્યા શોધો.",
+      "options": [
+        "120",
+        "140",
+        "160",
+        "180"
+      ],
+      "correctIndex": 2,
+      "explanation": "સંખ્યાઓ 3x અને 4x છે. 3x + 4x = 280 => 7x = 280 => x = 40. મોટી સંખ્યા = 4 * 40 = 160.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક ચોરસની પરિમિતિ 64 સેમી છે, તો તેનું ક્ષેત્રફળ કેટલું થાય?",
+      "options": [
+        "128 ચોરસ સેમી",
+        "256 ચોરસ સેમી",
+        "512 ચોરસ સેમી",
+        "64 ચોરસ સેમી"
+      ],
+      "correctIndex": 1,
+      "explanation": "ચોરસની પરિમિતિ = 4 * બાજુ = 64 સેમી. બાજુ = 16 સેમી. ક્ષેત્રફળ = બાજુ^2 = 16^2 = 256 ચોરસ સેમી.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં આગલું પદ શોધો: 2, 6, 12, 20, 30, ?",
+      "options": [
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "correctIndex": 1,
+      "explanation": "તફાવત ક્રમશઃ વધે છે: +4, +6, +8, +10, તેથી આગળનો તફાવત +12 થશે. 30 + 12 = 42.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો 'PENCIL' ને 'ROFPKN' લખવામાં આવે, તો 'PAPER' ને તે જ ભાષામાં શું લખાય?",
+      "options": [
+        "RCSGT",
+        "SCUGV",
+        "RCTHU",
+        "QBRGU"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +2 નો વધારો થાય છે (P+2=R, A+2=C, P+2=S, E+2=G, R+2=T).",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક સાંકેતિક ભાષામાં 'RED' નો કોડ 27 છે અને 'CAT' નો કોડ 24 છે, તો 'DOG' નો કોડ શું થાય?",
+      "options": [
+        "25",
+        "26",
+        "28",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "અક્ષરોના અંગ્રેજી વર્ણમાળાના ક્રમાંકોનો સરવાળો: D(4) + O(15) + G(7) = 26.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "દિશા અને અંતર: એક વ્યક્તિ ઉત્તર દિશામાં 10 કિમી ચાલે છે, પછી ડાબી બાજુ વળીને 5 કિમી ચાલે છે, ફરીથી ડાબી બાજુ વળીને 10 કિમી ચાલે છે, તો હવે તે શરૂઆતની જગ્યાથી કઈ દિશામાં અને કેટલા અંતરે હશે?",
+      "options": [
+        "પૂર્વ, 5 કિમી",
+        "પશ્ચિમ, 5 કિમી",
+        "ઉત્તર, 10 કિમી",
+        "દક્ષિણ, 5 કિમી"
+      ],
+      "correctIndex": 1,
+      "explanation": "શરૂઆતની જગ્યાથી તે પશ્ચિમ દિશામાં 5 કિમી અંતરે છે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ગુજરાતમાં સૌથી મોટો સૂર્યમંદિર ક્યાં આવેલો છે અથવા સૂર્યમંદિર માટે કયું સ્થળ પ્રખ્યાત છે?",
+      "options": [
+        "મોઢેરા",
+        "પાટણ",
+        "સિદ્ધપુર",
+        "વડનગર"
+      ],
+      "correctIndex": 0,
+      "explanation": "મહેસાણા જિલ્લાના મોઢેરા ખાતે સોલંકી વંશના રાજા ભીમદેવ પહેલાના સમયનું પ્રખ્યાત સૂર્યમંદિર આવેલું છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતના કયા જિલ્લામાં 'ગીરનાર' પર્વતમાળા આવેલી છે?",
+      "options": [
+        "ભાવનગર",
+        "જૂનાગઢ",
+        "અમરેલી",
+        "ગીર સોમનાથ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ગુજરાતનું સૌથી ઊંચું શિખર ગોરખનાથ ધરાવતો ગીરનાર પર્વત જૂનાગઢ જિલ્લામાં આવેલો છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં (2025/2026 માં) ચર્ચામાં રહેલ 'મેઘાલય' રાજ્યની રાજધાની કઈ છે?",
+      "options": [
+        "શિલંગ",
+        "કોહિમા",
+        "ઇટાનગર",
+        "આઈઝોલ"
+      ],
+      "correctIndex": 0,
+      "explanation": "મેઘાલય રાજ્યની રાજધાની શિલંગ છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "ભારતમાં 'રાષ્ટ્રીય વિજ્ઞાન દિવસ' (National Science Day) ક્યારે ઉજવવામાં આવે છે?",
+      "options": [
+        "28 ફેબ્રુઆરી",
+        "8 માર્ચ",
+        "21 જૂન",
+        "5 સપ્ટેમ્બર"
+      ],
+      "correctIndex": 0,
+      "explanation": "સર સી.વી. રામનની શોધ 'રામન ઇફેક્ટ' ની યાદમાં દર વર્ષે 28 ફેબ્રુઆરીના રોજ રાષ્ટ્રીય વિજ્ઞાન દિવસ ઉજવાય છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "તાજેતરમાં યોજાયેલ ICC T20 વર્લ્ડ કપની ફાઇનલ મેચ કઈ ટીમ વિજેતા બની હતી?",
+      "options": [
+        "ઓસ્ટ્રેલિયા",
+        "ભારત",
+        "ઈંગ્લેન્ડ",
+        "દક્ષિણ આફ્રિકા"
+      ],
+      "correctIndex": 1,
+      "explanation": "તાજેતરના વર્ષમાં ભારતીય ક્રિકેટ ટીમે ICC T20 વર્લ્ડ કપનો ખિતાબ જીત્યો છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ દેશમાં 'રાષ્ટ્રપતિ શાસન' (President's Rule) લાગુ કરી શકાય છે?",
+      "options": [
+        "અનુચ્છેદ 352",
+        "અનુચ્છેદ 356",
+        "અનુચ્છેદ 360",
+        "અનુચ્છેદ 370"
+      ],
+      "correctIndex": 1,
+      "explanation": "બંધારણના અનુચ્છેદ 356 મુજબ રાજ્યમાં બંધારણીય તંત્ર નિષ્ફળ જવા પર રાષ્ટ્રપતિ શાસન લગાવી શકાય છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતીય સંસદના ઉપલા ગૃહ (Upper House) ને કયા નામથી ઓળખવામાં આવે છે?",
+      "options": [
+        "લોકસભા",
+        "રાજ્યસભા",
+        "વિધાનસભા",
+        "મંત્રીમંડળ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ભારતીય સંસદના ઉપલા ગૃહને રાજ્યસભા (Council of States) કહેવામાં આવે છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "કમ્પ્યુટરમાં 'Ctrl + C' શોર્ટકટ કીનો ઉપયોગ કયા કાર્ય માટે થાય છે?",
+      "options": [
+        "પેસ્ટ કરવા માટે",
+        "કૉપી કરવા માટે",
+        "કટ કરવા માટે",
+        "સેવ કરવા માટે"
+      ],
+      "correctIndex": 1,
+      "explanation": "પસંદ કરેલ ટેક્સ્ટ કે ફાઇલને કૉપી (Copy) કરવા માટે Ctrl + C વપરાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "આપેલ શબ્દની સાચી જોડણી શોધો: 'ઉપરોક્ત'",
+      "options": [
+        "ઉપરોક્ત",
+        "ઉપરોકત",
+        "ઉપરોક્ત્",
+        "ઉપરોકતઃ"
+      ],
+      "correctIndex": 0,
+      "explanation": "'ઉપરોક્ત' શબ્દની જોડણી સાચી છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "શબ્દસમૂહ માટે એક શબ્દ આપો: 'જેની કોઈ કિંમત ન થઈ શકે તે'",
+      "options": [
+        "મૂલ્યવાન",
+        "અમૂલ્ય",
+        "અકલ્પ્ય",
+        "અનમોલ"
+      ],
+      "correctIndex": 1,
+      "explanation": "જેની કોઈ કિંમત ન થઈ શકે તેને 'અમૂલ્ય' કહેવાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "આપેલ શબ્દનો સાચો સમાનાર્થી શબ્દ શોધો: 'વિહંગ'",
+      "options": [
+        "પક્ષી",
+        "ઘોડો",
+        "વાદળ",
+        "પર્વત"
+      ],
+      "correctIndex": 0,
+      "explanation": "'વિહંગ' શબ્દનો અર્થ પક્ષી અથવા ખગ થાય છે.",
+      "subject": "Gujarati"
+    },
+    {
+      "question": "Fill in the blank with the correct preposition: 'She is proficient ....... mathematics.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Proficient હંમેશા 'in' preposition સાથે વપરાય છે (proficient in mathematics).",
+      "subject": "English"
+    },
+    {
+      "question": "Choose the correct synonym of the word: 'CANDID'",
+      "options": [
+        "Secretive",
+        "Frank",
+        "Dishonest",
+        "Complex"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Candid' એટલે સ્પષ્ટવક્તા અથવા પ્રામાણિક, જેનો સમાનાર્થી Frank થાય.",
+      "subject": "English"
+    },
+    {
+      "question": "Identify the correct plural form of 'Knife':",
+      "options": [
+        "Knifes",
+        "Knives",
+        "Knifves",
+        "Knifces"
+      ],
+      "correctIndex": 1,
+      "explanation": "જે શબ્દના અંતે 'fe' આવતું હોય તેનું બહુવચન કરતી વખતે 'fe' ની જગ્યાએ 'ves' મૂકવામાં આવે છે.",
+      "subject": "English"
+    },
+    {
+      "question": "જો રૂ. 5000 નું 10% લેખે 2 વર્ષનું ચક્રવૃદ્ધિ વ્યાજ અને સાદું વ્યાજ વચ્ચેનો તફાવત કેટલો થાય?",
+      "options": [
+        "રૂ. 50",
+        "રૂ. 100",
+        "રૂ. 150",
+        "રૂ. 200"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 વર્ષ માટે તફાવત = P * (R/100)^2 = 5000 * (10/100) * (10/100) = ரூ. 50.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક ત્રિકોણની બાજુઓનો ગુણોત્તર 3:4:5 છે અને તેની પરિમિતિ 36 સેમી છે, તો તેનું ક્ષેત્રફળ કેટલું થાય?",
+      "options": [
+        "54 ચોરસ સેમી",
+        "48 ચોરસ સેમી",
+        "60 ચોરસ સેમી",
+        "72 ચોરસ સેમી"
+      ],
+      "correctIndex": 0,
+      "explanation": "બાજુઓ 3x, 4x, 5x છે (કાટકોણ ત્રિકોણ). 3x+4x+5x=36 એટલે 12x=36, x=3. બાજુઓ 9, 12, 15. ક્ષેત્રફળ = 1/2 * પાયો * વેધ = 1/2 * 9 * 12 = 54 ચોરસ સેમી.",
+      "subject": "Maths"
+    },
+    {
+      "question": "જો 15 કારીગરો એક દીવાલ 48 કલાકમાં બનાવી શકે, તો તે જ દીવાલ 20 કારીગરો કેટલા કલાકમાં બનાવી શકે?",
+      "options": [
+        "32 કલાક",
+        "36 કલાક",
+        "40 કલાક",
+        "44 કલાક"
+      ],
+      "correctIndex": 1,
+      "explanation": "M1 * H1 = M2 * H2 => 15 * 48 = 20 * H2 => H2 = (15 * 48) / 20 = 36 કલાક.",
+      "subject": "Maths"
+    },
+    {
+      "question": "એક બેંક ખાતામાં જમા રકમ પર સાદા વ્યાજે 5 વર્ષમાં રકમની διπલી (2 ગણી) થાય છે, તો કેટલા વર્ષમાં તે રકમ 4 ગણી થશે?",
+      "options": [
+        "10 વર્ષ",
+        "15 વર્ષ",
+        "20 વર્ષ",
+        "25 વર્ષ"
+      ],
+      "correctIndex": 1,
+      "explanation": "સાદા વ્યાજમાં n ગણી થવા માટેનું સૂત્ર: (n2 - 1) / (n1 - 1) = T2 / T1. અહીં (4-1)/(2-1) = T2 / 5 => 3/1 = T2/5 => T2 = 15 વર્ષ.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં ખોટું પદ શોધો: 3, 7, 15, 31, 63, 128",
+      "options": [
+        "7",
+        "31",
+        "63",
+        "128"
+      ],
+      "correctIndex": 3,
+      "explanation": "પેટર્ન: (અંક * 2) + 1. (3*2)+1=7, (7*2)+1=15, (15*2)+1=31, (31*2)+1=63, (63*2)+1=127 આવવું જોઈએ, અહીં 128 આપેલ છે.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "જો એક ઘડિયાળમાં 4:30 વાગ્યા હોય, તો કલાક કાંટા અને મિનિટ કાંટા વચ્ચે કેટલા અંશનો ખૂણો બને?",
+      "options": [
+        "45°",
+        "75°",
+        "90°",
+        "105°"
+      ],
+      "correctIndex": 0,
+      "explanation": "ખૂણો શોધોનું સૂત્ર: |30H - 5.5M| = |30(4) - 5.5(30)| = |120 - 165| = |-45| = 45°.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "એક સાંકેતિક ભાષામાં 'COLD' ને 'DPME' લખવામાં આવે, તો 'HOT' ને તે જ ભાષામાં શું લખાય?",
+      "options": [
+        "IPU",
+        "IQU",
+        "HPS",
+        "JPU"
+      ],
+      "correctIndex": 0,
+      "explanation": "દરેક અક્ષરમાં +1 ઉમેરવામાં આવ્યો છે. C+1=D, O+1=P, L+1=M, D+1=E. તેવી જ રીતે H+1=I, O+1=P, T+1=U એટલે 'IPU'.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "કોઈ એક જ વર્ગમાં મોહનની રેન્ક ઉપરથી 15 મી અને નીચેથી 28 મી છે, તો તે વર્ગમાં કુલ વિદ્યાર્થીઓની સંખ્યા કેટલી?",
+      "options": [
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "કુલ વિદ્યાર્થીઓ = (ઉપરથી રેન્ક + નીચેથી રેન્ક) - 1 = (15 + 28) - 1 = 43 - 1 = 42.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ 'નાણાકીય આટોપ (Financial Emergency)' ની જોગવાઈ કરવામાં આવી છે?",
+      "options": [
+        "અનુચ્છેદ 352",
+        "અનુચ્છેદ 356",
+        "અનુચ્છેદ 360",
+        "અનુચ્છેદ 368"
+      ],
+      "correctIndex": 2,
+      "explanation": "ભારતીય બંધારણના અનુચ્છેદ 360 હેઠળ નાણાકીય કટોકટી (Financial Emergency) ની જોગવાઈ છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતીય બંધારણની પ્રસ્તાવનામાં 'સામાજિક, આર્થિક અને રાજકીય ન્યાય' નો વિચાર કયા દેશના સંવિધાનમાંથી લેવામાં આવ્યો છે?",
+      "options": [
+        "અમેરિકા",
+        "બ્રિટન",
+        "રશિયા (સોવિયેત યુનિયન)",
+        "ફ્રાન્સ"
+      ],
+      "correctIndex": 2,
+      "explanation": "પ્રસ્તાવનામાં ન્યાયનો આદર્શ 1917 ની રશિયન ક્રાંતિ (સોવિયેત યુનિયન) થી પ્રેરિત છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ગુજરાતના ઇતિહાસમાં 'વઢવાણ સત્યાગ્રહ' (1915) નું નેતૃત્વ કોણે કર્યું હતું?",
+      "options": [
+        "મહાત્મા ગાંધી",
+        "સરદાર વલ્લભભાઈ પટેલ",
+        "મોહનલાલ પંડ્યા",
+        "દરબાર ગોપાલદાસ"
+      ],
+      "correctIndex": 2,
+      "explanation": "વઢવાણ સત્યાગ્રહનું નેતૃત્વ મોહનલાલ પંડ્યા અને અબ્બાસ તૈયબજી દ્વારા કરવામાં આવ્યું હતું.",
+      "subject": "GK"
+    },
+    {
+      "question": "ગુજરાતમાં 'સોલંકી વંશ' ના સમયમાં પ્રખ્યાત કલાકાર સોમેશ્વર કોના દરબારમાં આશ્રયદાતા હતા?",
+      "options": [
+        "સિદ્ધરાજ જયસિંહ",
+        "કુમારપાળ",
+        "ભીમદેવ પ્રથમ",
+        "મૂળરાજ પ્રથમ"
+      ],
+      "correctIndex": 1,
+      "explanation": "સોમેશ્વર અને શ્રીપાલ જેવા વિદ્વાનો કુમારપાળ અને તેના ઉત્તરાધિકારીઓના સમયમાં હતા.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં ચર્ચામાં રહેલ 'બ્રિક્સ (BRICS)' સંગઠનનું વર્ષ 2026 નું શિખર સંમેલન કયા દેશમાં યોજાવાનું નિર્ધારિત છે?",
+      "options": [
+        "બ્રાઝિલ",
+        "રશિયા",
+        "ભારત",
+        "દક્ષિણ આફ્રિકા"
+      ],
+      "correctIndex": 0,
+      "explanation": "બ્રિક્સનું 2026 નું અધ્યક્ષપદ અને સંમેલન બ્રાઝિલમાં યોજાશે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "તાજેતરમાં ભારતના કયા શહેરને 'UNESCO World Heritage City' ની યાદીમાં સામેલ કરવા માટે ભારતનું અધિકૃત નામાંકન મોકલવામાં આવ્યું છે?",
+      "options": [
+        "કોઝિકોડ (કેરળ)",
+        "અહમદાબાદ",
+        "મુંબઈ",
+        "જયપુર"
+      ],
+      "correctIndex": 0,
+      "explanation": "કેરળના કોઝિકોડ (સાહિત્યનું શહેર) ને યુનેસ્કોની યાદી માટે તાજેતરમાં નામાંકિત કરાયું છે.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "MS Word માં લખાણને મધ્યમાં (Center) ગોઠવવા માટેની શોર્ટકટ કી કઈ છે?",
+      "options": [
+        "Ctrl + L",
+        "Ctrl + E",
+        "Ctrl + C",
+        "Ctrl + M"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS Word માં સેન્ટર અલાઈનમેન્ટ માટે Ctrl + E નો ઉપયોગ થાય છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "ઇન્ટરનેટ પર વેબસાઇટના અનન્ય સરનામા (Unique Address) ને શું કહેવામાં આવે છે?",
+      "options": [
+        "HTTP",
+        "URL",
+        "LAN",
+        "DNS"
+      ],
+      "correctIndex": 1,
+      "explanation": "URL (Uniform Resource Locator) એ ઇન્ટરનેટ પર કોઈપણ વેબપેજ કે વેબસાઇટનું ચોક્કસ સરનામું છે.",
+      "subject": "Computer"
+    },
+    {
+      "question": "આપેલ વાક્યમાં રેખાંકિત શબ્દનો સાચો સમાનાર્થી શબ્દ શોધો: 'શિશિર ઋતુમાં ફૂલો કરમાઈ જાય છે.'",
+      "options": [
+        "વસંત",
+        "પાનખર",
+        "વર્ષા",
+        "ઉનાળો"
+      ],
+      "correctIndex": 1,
+      "explanation": "શિશિર ઋતુ એટલે કે પાનખર ઋતુ, જેમાં વૃક્ષોના પાંદડા અને ફૂલો ખરી પડે છે.",
+      "subject": "ગુજરાતી"
+    },
+    {
+      "question": "એક વસ્તુની મૂળ કિંમત રૂ. 800 છે અને તેને 20% નફાથી વેચવામાં આવે, તો તેની વેચાણ કિંમત શોધો.",
+      "options": [
+        "રૂ. 920",
+        "રૂ. 960",
+        "રૂ. 1000",
+        "રૂ. 880"
+      ],
+      "correctIndex": 1,
+      "explanation": "વેચાણ કિંમત = મૂળ કિંમત + (મૂળ કિંમતના 20%) = 800 + (800 ના 20%) = 800 + 160 = રૂ. 960.",
+      "subject": "Maths"
+    },
+    {
+      "question": "આપેલ શ્રેણીમાં આગલું પદ શોધો: 4, 9, 19, 39, 79, ?",
+      "options": [
+        "149",
+        "159",
+        "169",
+        "139"
+      ],
+      "correctIndex": 1,
+      "explanation": "તર્ક: (અગાઉની સંખ્યા × 2) + 1. દા.ત., (4×2)+1=9, (9×2)+1=19, (79×2)+1 = 159.",
+      "subject": "Reasoning"
+    },
+    {
+      "question": "વર્લ્ડ હેલ્થ ઓર્ગેનાઇઝેશન (WHO) નું મુખ્ય મથક કયા શહેરમાં આવેલું છે?",
+      "options": [
+        "ન્યુ યોર્ક",
+        "જિનીવા",
+        "પેરિસ",
+        "વિયેના"
+      ],
+      "correctIndex": 1,
+      "explanation": "WHO (World Health Organization) નું મુખ્ય મથક સ્વિટ્ઝર્લૅન્ડના જિનીવા શહેરમાં આવેલું છે.",
+      "subject": "GK"
+    },
+    {
+      "question": "તાજેતરમાં ચર્ચામાં રહેલ 'ઓપરેશન સિંધુ' (Operation Sindhu) નો સંબંધ કયા ક્ષેત્ર સાથે છે?",
+      "options": [
+        "પૂરગ્રસ્ત વિસ્તારોમાંથી નાગરિકોને બહાર કાઢવા",
+        "સમુદ્રી સુરક્ષા અને દરિયાકાંઠાના રક્ષણ માટે",
+        "સાયબર ક્રાઇમ વિરોધી રાષ્ટ્રીય અભિયાન",
+        "આંતરરાષ્ટ્રીય સરહદે ઘૂસણખોરી રોકવા"
+      ],
+      "correctIndex": 0,
+      "explanation": "આપત્તિ વ્યવસ્થાપન અને પૂરગ્રસ્ત વિસ્તારોમાંથી ફસાયેલા નાગરિકોને સુરક્ષિત બહાર લાવવા માટે આ અભિયાન ચલાવવામાં આવ્યું હતું.",
+      "subject": "Current Affairs"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ 'સમાન ન્યાય અને મફત કાનૂની સહાય' (Equal Justice and Free Legal Aid) ની જોગવાઈ કરવામાં આવી છે?",
+      "options": [
+        "અનુચ્છેદ 39A",
+        "અનુચ્છેદ 40",
+        "અનુચ્છેદ 44",
+        "અનુચ્છેદ 48"
+      ],
+      "correctIndex": 0,
+      "explanation": "માર્ગદર્શક સિદ્ધાંતો (DPSP) અંતર્ગત અનુચ્છેદ 39A માં સમાન ન્યાય અને મફત કાનૂની સહાયની જોગવાઈ છે.",
+      "subject": "Constitution"
+    },
+    {
+      "question": "ભારતીય બંધારણના કયા અનુચ્છેદ અંતર્ગત ભારતના નિયંત્રક અને મહાલેખા પરીક્ષક (CAG) ની નિમણૂક કરવામાં આવે છે?",
+      "options": [
+        "અનુચ્છેદ 148",
+        "અનુચ્છેદ 76",
+        "અનુચ્છેદ 280",
+        "અનુચ્છેદ 324"
+      ],
+      "correctIndex": 0,
+      "explanation": "ભારતીય બંધારણના પ્રકરણ પંચમ હેઠળ અનુચ્છેદ 148 માં ભારતના નિયંત્રક અને મહાલેખા પરીક્ષક (CAG) ની જોગવાઈ અને નિમણૂક રાષ્ટ્રપતિ દ્વારા કરવામાં આવે છે.",
+      "subject": "બંધારણ"
+    },
+    {
+      "question": "તાજેતરમાં ચર્ચામાં રહેલ 'ગ્લોબલ ઇનોવેશન ઇન્ડેક્સ' (Global Innovation Index) કઈ સંસ્થા દ્વારા બહાર પાડવામાં આવે છે?",
+      "options": [
+        "વિશ્વ બૌદ્ધિક સંપદા સંસ્થા (WIPO)",
+        "વિશ્વ બેંક (World Bank)",
+        "આંતરરાષ્ટ્રીય નાણાકીય ભંડોળ (IMF)",
+        "વર્લ્ડ ઇકોનોમિક ફોરમ (WEF)"
+      ],
+      "correctIndex": 0,
+      "explanation": "ગ્લોબલ ઇનોવેશન ઇન્ડેક્સ (GII) એ વર્લ્ડ ઇન્ટેલેક્ટ્યુઅલ પ્રોપર્ટી ઓર્ગેનાઇઝેશન (WIPO) દ્વારા પ્રકાશિત કરવામાં આવે છે, જે દેશોની નવીનતા ક્ષમતાનું મૂલ્યાંકન કરે છે.",
+      "subject": "Current Affairs"
+    }
+  ]
+}

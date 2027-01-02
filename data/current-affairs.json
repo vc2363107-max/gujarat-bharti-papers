@@ -1,148 +1,148 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T07:11:56.219Z",
+  "generatedAt": "2027-01-02T08:20:06.838Z",
   "items": [
     {
-      "title": "Gujarat Government Announces New Solar Rooftop Subsidy Guidelines",
-      "summary": "The Energy and Petrochemicals Department of Gujarat has issued revised guidelines for the state-level solar rooftop subsidy scheme to further encourage green energy adoption among residential households. Eligible domestic consumers can now avail of streamlined approval processes and direct benefit transfers through the state portal.",
-      "source": "Energy and Petrochemicals Department, Gujarat",
+      "title": "ગાંધીનગર ખાતે ગુજરાત સરકાર દ્વારા કૃષિ મહોત્સવની સમીક્ષા બેઠક યોજાઈ",
+      "summary": "ગુજરાત સરકાર દ્વારા રાજ્યના ખેડૂતોની આવક બમણી કરવા અને આધુનિક ખેતીને પ્રોત્સાહન આપવા માટે ગાંધીનગર ખાતે કૃષિ મહોત્સવની ઉચ્ચસ્તરીય સમીક્ષા બેઠક યોજવામાં આવી હતી. આ બેઠકમાં ડ્રોન ટેક્નોલોજી અને પ્રાકૃતિક ખેતીના પ્રસાર પર વિશેષ ભાર મૂકવામાં આવ્યો હતો.",
+      "source": "કૃષિ અને સહકાર વિભાગ, ગુજરાત સરકાર",
       "mcqs": [
         {
-          "question": "Which state department recently issued revised guidelines for the residential solar rooftop subsidy scheme?",
+          "question": "ગાંધીનગર ખાતે યોજાયેલી બેઠકમાં કઈ ખેતી પદ્ધતિના પ્રસાર પર વિશેષ ભાર મૂકવામાં આવ્યો?",
           "options": [
-            "Energy and Petrochemicals Department",
-            "Urban Development and Urban Housing Department",
-            "Narmada, Water Resources and Water Supply Department",
-            "Industries and Mines Department"
+            "પ્રાકૃતિક ખેતી",
+            "રાસાયણિક ખેતી",
+            "જંતુનાશક આધારિત ખેતી",
+            "એકસાથ પાક પદ્ધતિ"
           ],
           "correctIndex": 0,
-          "explanation": "The Energy and Petrochemicals Department of Gujarat handles policies and subsidies related to power, renewable energy, and solar initiatives in the state."
+          "explanation": "ગુજરાત સરકાર દ્વારા રાજ્યમાં રાસાયણિક મુક્ત અને સ્વાસ્થ્યવર્ધક પ્રાકૃતિક ખેતીને પ્રોત્સાહન આપવામાં આવી રહ્યું છે."
         }
       ]
     },
     {
-      "title": "Vibrant Gujarat Global Summit Pre-Events Begin in Ahmedabad",
-      "summary": "Preparatory seminar events and investor meet-ups leading up to the upcoming Vibrant Gujarat Global Summit have officially kicked off in Ahmedabad and Gandhinagar. Industry leaders, MSME representatives, and startup founders are participating in thematic sessions focused on sustainable manufacturing and digital transformation.",
-      "source": "Industries and Mines Department, Gujarat",
+      "title": "અમદાવાદ મેટ્રો રેલ પ્રોજેક્ટના બીજા તબક્કાની કામગીરી આખરી તબક્કામાં",
+      "summary": "અમદાવાદ અને ગાંધીનગર વચ્ચે કનેક્ટિવિટી વધારતા મેટ્રો રેલ પ્રોજેક્ટ ફેઝ-2 ની કામગીરી હવે આખરી તબક્કામાં પહોંચી છે. આગામી દિવસોમાં આ રૂટ શરૂ થવાથી લાખો મુસાફરોને દૈનિક આવાગમનમાં સરળતા રહેશે.",
+      "source": "ગુજરાત મેટ્રો રેલ કોર્પોરેશન (GMRC)",
       "mcqs": [
         {
-          "question": "Which prominent city in Gujarat primarily hosts the core events and preparatory seminars of the Vibrant Gujarat Global Summit?",
+          "question": "અમદાવાદ મેટ્રો પ્રોજેક્ટના કયા તબક્કાની કામગીરી હાલ આખરી તબક્કામાં છે?",
           "options": [
-            "Surat",
-            "Ahmedabad and Gandhinagar",
-            "Vadodara",
-            "Rajkot"
-          ],
-          "correctIndex": 1,
-          "explanation": "Ahmedabad and Gandhinagar are the primary hubs where the Vibrant Gujarat Global Summit and its related preparatory seminars take place."
-        }
-      ]
-    },
-    {
-      "title": "New District-Level Sports Complexes to Promote Rural Talent",
-      "summary": "The Department of Sports, Youth and Cultural Activities, Gujarat, has sanctioned the construction of modern multi-purpose sports complexes in selected tribal and rural districts. This initiative aims to scout grassroots sporting talent and provide world-class training infrastructure for traditional and modern games.",
-      "source": "Department of Sports, Youth and Cultural Activities, Gujarat",
-      "mcqs": [
-        {
-          "question": "Which state department is responsible for developing district-level sports complexes to nurture rural talent in Gujarat?",
-          "options": [
-            "Social Justice and Empowerment Department",
-            "Department of Sports, Youth and Cultural Activities",
-            "Education Department",
-            "Panchayat, Rural Housing and Rural Development Department"
-          ],
-          "correctIndex": 1,
-          "explanation": "The Department of Sports, Youth and Cultural Activities oversees sports promotion, youth programs, and cultural preservation in Gujarat."
-        }
-      ]
-    },
-    {
-      "title": "Gujarat Pavitra Yatramati Vikas Board Enhances Pilgrim Amenities",
-      "summary": "To accommodate the rising footfall of devotees at major religious circuits, the Gujarat Pavitra Yatramati Vikas Board has approved infrastructure upgrade projects at prominent temple towns. The plan includes improved resting facilities, digital information kiosks, and eco-friendly waste management systems.",
-      "source": "Gujarat Pavitra Yatramati Vikas Board",
-      "mcqs": [
-        {
-          "question": "What is the primary mandate of the Gujarat Pavitra Yatramati Vikas Board?",
-          "options": [
-            "Developing and maintaining infrastructure at pilgrim and religious tourism destinations",
-            "Promoting industrial investments in rural areas",
-            "Regulating cooperative sugar mills in Saurashtra",
-            "Managing major wildlife sanctuaries in South Gujarat"
+            "ફેઝ-૨",
+            "ફેઝ-૧",
+            "ફેઝ-૩",
+            "ફેઝ-૪"
           ],
           "correctIndex": 0,
-          "explanation": "The Gujarat Pavitra Yatramati Vikas Board is tasked with the comprehensive development of pilgrim centers and improving facilities for visitors across the state."
+          "explanation": "અમદાવાદથી ગાંધીનગરને જોડતા મેટ્રો રેલ પ્રોજેક્ટ ફેઝ-૨ ની કામગીરી પૂર્ણ થવાના આરે છે."
         }
       ]
     },
     {
-      "title": "GSECL Undertakes Capacity Expansion for Thermal and Renewable Power",
-      "summary": "The Gujarat State Electricity Corporation Limited (GSECL) has announced plans to integrate more hybrid renewable energy parks alongside its existing thermal power generation units. This dual approach ensures grid stability while steadily increasing the share of green energy in Gujarat's overall power mix.",
-      "source": "Gujarat State Electricity Corporation Limited (GSECL)",
+      "title": "સુરત મહાનગરપાલિકા દ્વારા સ્વચ્છતા અભિયાન અંતર્ગત નવી પહેલ",
+      "summary": "સુરત શહેરને દેશમાં સૌથી સ્વચ્છ રાખવાના હેતુથી સુરત મહાનગરપાલિકા દ્વારા ઘન કચરાના યોગ્ય વ્યવસ્થાપન માટે નવી ડિજિટલ મોનિટરિંગ સિસ્ટમ શરૂ કરવામાં આવી છે. આ સિસ્ટમ દ્વારા કચરા સંગ્રહ ગાડીઓની લાઈવ ટ્રેકિંગ કરવામાં આવશે.",
+      "source": "સુરત મહાનગરપાલિકા",
       "mcqs": [
         {
-          "question": "What does GSECL stand for in the context of Gujarat's power sector?",
+          "question": "કઈ મહાનગરપાલિકા દ્વારા ઘન કચરાના વ્યવસ્થાપન માટે ડિજિટલ મોનિટરિંગ સિસ્ટમ શરૂ કરવામાં આવી છે?",
           "options": [
-            "Gujarat State Electricity Corporation Limited",
-            "Gujarat Solar and Energy Conservation Limited",
-            "Gujarat State Engineering and Construction Ltd",
-            "Gandhinagar State Electricity Company Ltd"
+            "સુરત મહાનગરપાલિકા",
+            "અમદાવાદ મહાનગરપાલિકા",
+            "વડોદરા મહાનગરપાલિકા",
+            "રાજકોટ મહાનગરપાલિકા"
           ],
           "correctIndex": 0,
-          "explanation": "GSECL stands for Gujarat State Electricity Corporation Limited, a power generation company owned by the Government of Gujarat."
+          "explanation": "સુરત મનપા દ્વારા સ્વચ્છતા અને કચરા સંચાલનને વધુ પારદર્શક બનાવવા ડિજિટલ મોનિટરિંગ અપનાવવામાં આવ્યું છે."
         }
       ]
     },
     {
-      "title": "GIIDC Launches Dedicated Industrial Plots for MSMEs",
-      "summary": "The Gujarat Industrial Development Corporation (GIDC) has introduced a new scheme offering customized industrial plots with plug-and-play infrastructure for Micro, Small, and Medium Enterprises (MSMEs). The initiative seeks to decentralize industrial growth into Tier-2 and Tier-3 districts of Gujarat.",
-      "source": "Gujarat Industrial Development Corporation (GIDC)",
+      "title": "સોમનાથ ટ્રસ્ટ દ્વારા ભક્તો માટે અત્યાધુનિક સુવિધાઓનો પ્રારંભ",
+      "summary": "સોમનાથ મંદિર ખાતે દેશ-વિદેશથી આવતા લાખો ભક્તોની સુવિધા માટે સોમનાથ ટ્રસ્ટ દ્વારા સુરક્ષા અને ડિજિટલ દર્શન વ્યવસ્થામાં મોટો વધારો કરવામાં આવ્યો છે. મંદિર પરિસરમાં સ્વચ્છતા અને વ્યવસ્થાપન માટે વિશેષ ટુકડીઓ તૈનાત કરવામાં આવી છે.",
+      "source": "શ્રી સોમનાથ ટ્રસ્ટ",
       "mcqs": [
         {
-          "question": "Which organization is primarily responsible for establishing industrial estates and developing infrastructure across Gujarat?",
+          "question": "સોમનાથ ટ્રસ્ટ દ્વારા યાત્રિકો માટે કઈ સુવિધાઓમાં વધારો કરવામાં આવ્યો છે?",
           "options": [
-            "GIDC",
-            "GSFC",
-            "GIIC",
-            "GMDC"
+            "સુરક્ષા અને ડિજિટલ દર્શન વ્યવસ્થા",
+            "ફક્ત હવાઈ સેવા",
+            "ખાસ ટ્રેન સેવા",
+            "રોપ-વે સેવા"
           ],
           "correctIndex": 0,
-          "explanation": "GIDC (Gujarat Industrial Development Corporation) promotes industrial development by setting up industrial estates equipped with necessary infrastructure."
+          "explanation": "સોમનાથ મંદિર આવતા ભક્તોની સુવિધા માટે ડિજિટલ દર્શન અને સુરક્ષા પ્રણાલીને અત્યાધુનિક બનાવવામાં આવી છે."
         }
       ]
     },
     {
-      "title": "Gujarat Forest Department Organizes Wildlife Conservation Workshops",
-      "summary": "In an effort to promote community participation in wildlife conservation, the Gujarat Forest Department has launched a series of awareness workshops near the Gir National Park and Wild Ass Sanctuary. Local communities are being trained in human-wildlife coexistence and forest fire prevention.",
-      "source": "Forest Department, Gujarat",
+      "title": "ગુજરાત સાહિત્ય અકાદમી દ્વારા યુવા લેખકો માટે વિશેષ પ્રોત્સાહન યોજના",
+      "summary": "ગુજરાતી ભાષા અને સાહિત્યના સંવર્ધન માટે ગુજરાત સાહિત્ય અકાદમી દ્વારા રાજ્યના યુવા લેખકો અને કવિઓને પુસ્તક प्रकाशन માટે આર્થિક સહાય પૂરી પાડવાની નવી જાહેરાત કરવામાં આવી છે.",
+      "source": "ગુજરાત સાહિત્ય અકાદમી",
       "mcqs": [
         {
-          "question": "The Wild Ass Sanctuary in Gujarat is principally located in which unique geographical region?",
+          "question": "ગુજરાતમાં યુવા લેખકોને પ્રોત્સાહન આપવા કઈ સંસ્થા કાર્યરત છે?",
           "options": [
-            "Little Rann of Kutch",
-            "Girnar Foothills",
-            "Dangs Forest",
-            "Barda Hills"
+            "ગુજરાત સાહિત્ય અકાદમી",
+            "ગુજરાત પવિત્ર પંચાયત બોર્ડ",
+            "જીઆઇડીસી",
+            "ગુજરાત યુનિવર્સિટી"
           ],
           "correctIndex": 0,
-          "explanation": "The Indian Wild Ass Sanctuary is located in the Little Rann of Kutch in Gujarat and is the only home of the Indian wild ass."
+          "explanation": "ગુજરાત સાહિત્ય અકાદમી દ્વારા સાહિત્યકારો અને યુવા લેખકોને સતત પ્રોત્સાહન આપવામાં આવે છે."
         }
       ]
     },
     {
-      "title": "Samagra Shiksha Gujarat Initiates Digital Literacy Campaings in Upper Primary Schools",
-      "summary": "Samagra Shiksha Gujarat has rolled out a special digital literacy drive across government upper primary schools to bridge the technological gap among students. Teachers are being equipped with modern digital pedagogical tools to make classroom learning more interactive.",
-      "source": "Education Department, Gujarat",
+      "title": "વડોદરામાં વેટલેન્ડ સંરક્ષણ અને જાગૃતિ અંગે વિશેષ કાર્યશાળા યોજાઈ",
+      "summary": "વડોદરા જિલ્લા વહીવટી તંત્ર દ્વારા પર્યાવરણ અને જૈવ વિવિધતાની જાળવણી માટે વેટલેન્ડ (ભૂમિ) સંરક્ષણ વિષય પર એક વિશેષ જાગૃતિ કાર્યશાળાનું આયોજન કરવામાં આવ્યું હતું, જેમાં વિદ્યાર્થીઓ અને નિષ્ણાતોએ ભાગ લીધો હતો.",
+      "source": "વન અને પર્યાવરણ વિભાગ, ગુજરાત સરકાર",
       "mcqs": [
         {
-          "question": "Under which overarching national mission is Samagra Shiksha implemented in states like Gujarat to improve school education quality?",
+          "question": "વેટલેન્ડ સંરક્ષણ અંગેની કાર્યશાળાનું આયોજન કયા જિલ્લામાં કરવામાં આવ્યું?",
           "options": [
-            "Samagra Shiksha Abhiyan",
-            "National Digital Health Mission",
-            "Skill India Mission",
-            "Smart Cities Mission"
+            "વડોદરા",
+            "જુનાગઢ",
+            "કચ્છ",
+            "ડાંગ"
           ],
           "correctIndex": 0,
-          "explanation": "Samagra Shiksha is an integrated scheme for school education extending from pre-school to senior secondary class levels, implemented across states."
+          "explanation": "વડોદરા જિલ્લા તંત્ર દ્વારા પર્યાવરણ જાગૃતિ માટે આ કાર્યશાળાનું આયોજન કરવામાં આવ્યું હતું."
+        }
+      ]
+    },
+    {
+      "title": "કચ્છ જિલ્લામાં રણ ઉત્સવ દરમિયાન પરંપરાગત હસ્તકલાને વેગ મળ્યો",
+      "summary": "કચ્છના ધોરડો ખાતે ચાલી રહેલા પ્રખ્યાત 'રણ ઉત્સવ'માં સ્થાનિક કલાકારોની પરંપરાગત હસ્તકલા અને ભરતકામની ચીજવસ્તુઓની ખરીદી માટે દેશભરમાંથી પ્રવાસીઓ ઉમટી રહ્યા છે, જેનાથી ગ્રામીણ અર્થતંત્ર મજબૂત બની રહ્યું છે.",
+      "source": "પેટ્યન અને પ્રવાસન નિગમ (TCGL)",
+      "mcqs": [
+        {
+          "question": "ગુજરાતમાં પ્રખ્યાત 'રણ ઉત્સવ' કયા જિલ્લામાં યોજાય છે?",
+          "options": [
+            "કચ્છ",
+            "બનાસકાંઠા",
+            "પાટણ",
+            "જામનગર"
+          ],
+          "correctIndex": 0,
+          "explanation": "કચ્છના ધોરડો ખાતે પ્રખ્યાત રણ ઉત્સવ યોજાય છે જે પ્રવાસન ક્ષેત્રે મહત્વનું સ્થાન ધરાવે છે."
+        }
+      ]
+    },
+    {
+      "title": "સ્ટેચ્યુ ઓફ યુનિટી ખાતે પ્રવાસીઓની સંખ્યામાં નવો રેકોર્ડ",
+      "summary": "કેવડિયા (એકતાનગર) સ્થિત વિશ્વની સૌથી ઊંચી પ્રતિમા 'સ્ટેચ્યુ ઓફ યુનિટી' ખાતે નવા વર્ષના પ્રારંભે લાખોની સંખ્યામાં પ્રવાસીઓ પહોંચ્યા છે. અહીં પ્રવાસીઓ માટે સાહસિક પ્રવૃત્તિઓ અને ગાર્ડનનું મુખ્ય આકર્ષણ રહ્યું છે.",
+      "source": "સરદાર પટેલ પ્રવાસન વિકાસ નિગમ",
+      "mcqs": [
+        {
+          "question": "સ્ટેચ્યુ ઓફ યુનિટી કયા સ્થળે આવેલું છે?",
+          "options": [
+            "કેવડિયા (એકતાનગર)",
+            "અમદાવાદ",
+            "સુરત",
+            "રાજકોટ"
+          ],
+          "correctIndex": 0,
+          "explanation": "સ્ટેચ્યુ ઓફ યુનિટી કેવડિયા (એકતાનગર), નર્મદા જિલ્લામાં આવેલું છે."
         }
       ]
     }

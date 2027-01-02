@@ -1688,6 +1688,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 html[data-theme="dark"] .header-badges .lang-toggle-btn,html[data-theme="dark"] .header-badges .btn-header-ghost{background:#16294d!important;color:#dbeafe!important;border-color:#2b4a7d!important}
 @media(max-width:820px){.header-inner .header-search{order:2;flex-basis:100%;max-width:none;margin-left:0}.header-badges{order:3}}
 @media(max-width:560px){.header-badges .lang-toggle-btn,.header-badges .btn-header-ghost,.header-badges .date-pill{font-size:.92rem!important;padding:9px 13px!important;min-height:44px}.top-strip{font-size:.88rem}}
+
+/* ===== Hero posters straight aligned, auto-slide (2027-01-02 Vipul) ===== */
+.hero-premium h1{color:#fff!important;line-height:1.12}
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start;gap:14px;text-align:left}
+.hero-copy h1,.hero-copy .hero-gu{margin:0}
+.hero-gu{line-height:1.4;max-width:620px}
+.hero-brush{display:block!important;transform:none!important;rotate:0deg;background:linear-gradient(90deg,#facc15,#f59e0b);color:#111827;font-size:clamp(1rem,2.2vw,1.25rem);font-weight:900;line-height:1.45;padding:12px 20px;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.28);max-width:620px;text-align:left}
+.hero-checks{display:flex;flex-direction:row;flex-wrap:wrap;gap:10px 22px;margin:2px 0 0;line-height:1.4}
+.hero-checks span{display:inline-flex;align-items:center;gap:6px}
+.hero-cta{margin-top:4px}
+.hero-slide.active{animation:heroPosterIn .5s ease}
+@keyframes heroPosterIn{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+.hero-art img{transition:opacity .4s ease}
+@media(max-width:560px){.hero-brush{font-size:.95rem;padding:10px 14px}.hero-copy{gap:11px}}
 </style>
 
 <style id="gb-realistic-icons-css">
@@ -4702,9 +4716,9 @@ ${renderAdSlot('infeed', 'ad-infeed', 'Home In-Feed • Responsive')}
 
 
       const heroSlides=[
-        {gu:'ગુજરાતની તમામ સરકારી ભરતી માટે એક જ પ્લેટફોર્મ !',en:'One platform for all Gujarat government bharti !',brush:t('તૈયારી કરો સ્માર્ટ, સફળતા મેળવો પક્કડ !','Prepare smart, succeed for sure !'),cta:t('Free Mock Test આપો','Give Free Mock Test'),view:'mock'},
-        {gu:'રોજ સવાર-સાંજ પૂર્ણ લંબાઈના ફ્રી પેપર !',en:'Full-length free papers every morning and evening !',brush:t('Timer • Negative Marking • Instant Result','Timer • Negative Marking • Instant Result'),cta:t('આજના પેપર જુઓ','See Today Papers'),view:'exams'},
-        {gu:'જૂના પેપર અને રોજના કરંટ અફેર્સ એક જ જગ્યાએ !',en:'Previous year papers and daily current affairs in one place !',brush:t('મહેનત આજે કરશો, તો સફળતા કાલે મળશે','Work hard today, success will come tomorrow'),cta:t('જૂના પેપર જુઓ','See Old Papers'),view:'pyq'}
+        {gu:'ગુજરાતની તમામ સરકારી ભરતી માટે એક જ પ્લેટફોર્મ !',en:'One platform for all Gujarat government bharti !',brush:t('સ્માર્ટ તૈયારી કરો — સરકારી નોકરીનું સપનું સાકાર કરો !','Prepare smart — make your government job dream come true !'),cta:t('Free Mock Test આપો','Give Free Mock Test'),view:'mock',img:'hero-student.jpg',alt:t('પુસ્તકો સાથે thumbs-up આપતો વિદ્યાર્થી','Student holding books and giving a thumbs-up')},
+        {gu:'રોજ સવાર-સાંજ પૂર્ણ લંબાઈના ફ્રી પેપર !',en:'Full-length free papers every morning and evening !',brush:t('ટાઈમર સાથે પેપર આપો — તમારું પરિણામ તરત જ જાણો !','Give the paper with a timer — know your result instantly !'),cta:t('આજના પેપર જુઓ','See Today Papers'),view:'exams',img:'hero-student-2.jpg',alt:t('પુસ્તક સાથે આંગળી ઊંચી કરતો વિદ્યાર્થી','Student holding a book and pointing up')},
+        {gu:'જૂના પેપર અને રોજના કરંટ અફેર્સ એક જ જગ્યાએ !',en:'Previous year papers and daily current affairs in one place !',brush:t('આજની મહેનત, કાલની સફળતા — હવે તમારી વારી આવી ગઈ !','Today\'s hard work, tomorrow\'s success — now it is your turn !'),cta:t('જૂના પેપર જુઓ','See Old Papers'),view:'pyq',img:'hero-student-3.jpg',alt:t('નોટ્સ સાથે ઊભો વિદ્યાર્થી','Student standing with study notes')}
       ];
       const heroIdx=((state.heroSlide||0)%heroSlides.length+heroSlides.length)%heroSlides.length;
       const caMcqCount=(state.caItems||[]).reduce((a,it)=>a+(Array.isArray(it.mcqs)?it.mcqs.length:0),0);
@@ -4751,7 +4765,7 @@ ${renderAdSlot('header', 'ad-banner-top', 'Home Header • 728×90 / 320×50 Res
 
           <section class="hero-premium" aria-label="Gujarat Bharti Paper">
             <div class="hero-jai">Jai<br>Gujarat</div>
-            ${heroSlides.map((sl,i)=>`<div class="hero-slide ${i===heroIdx?'active':''}" aria-hidden="${i!==heroIdx}"><div class="hero-copy"><h1>Gujarat <span>Bharti Paper</span></h1><div class="hero-gu">${escapeHtml(t(sl.gu,sl.en))}</div><span class="hero-brush">${escapeHtml(sl.brush)}</span><div class="hero-checks"><span>✅ Free Mock Test</span><span>✅ Latest Job Updates</span><span>✅ Study Material</span></div><div class="hero-cta"><button type="button" data-action="home-view" data-view="${sl.view}">${escapeHtml(sl.cta)} →</button><button type="button" class="secondary" data-action="home-view" data-view="jobs">${t('Latest Jobs','Latest Jobs')}</button></div></div><div class="hero-art"><img src="hero-student.jpg" alt="${t('પુસ્તકો સાથે thumbs-up આપતો વિદ્યાર્થી','Student holding books and giving a thumbs-up')}" loading="eager" decoding="async"></div></div>`).join('')}
+            ${heroSlides.map((sl,i)=>`<div class="hero-slide ${i===heroIdx?'active':''}" aria-hidden="${i!==heroIdx}"><div class="hero-copy"><h1>Gujarat <span>Bharti Paper</span></h1><div class="hero-gu">${escapeHtml(t(sl.gu,sl.en))}</div><span class="hero-brush">${escapeHtml(sl.brush)}</span><div class="hero-checks"><span>✅ Free Mock Test</span><span>✅ Latest Job Updates</span><span>✅ Study Material</span></div><div class="hero-cta"><button type="button" data-action="home-view" data-view="${sl.view}">${escapeHtml(sl.cta)} →</button><button type="button" class="secondary" data-action="home-view" data-view="jobs">${t('Latest Jobs','Latest Jobs')}</button></div></div><div class="hero-art"><img src="${sl.img}" alt="${escapeHtml(sl.alt)}" loading="eager" decoding="async"></div></div>`).join('')}
             <button type="button" class="hero-arrow hero-prev" data-action="hero-slide" data-dir="-1" aria-label="Previous slide">‹</button>
             <button type="button" class="hero-arrow hero-next" data-action="hero-slide" data-dir="1" aria-label="Next slide">›</button>
             <div class="hero-controls">${heroSlides.map((_,i)=>`<button type="button" class="hero-dot ${i===heroIdx?'active':''}" data-action="hero-slide" data-idx="${i}" aria-label="Slide ${i+1}"></button>`).join('')}</div>
@@ -5692,6 +5706,33 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
       all.forEach(sel=>{document.querySelectorAll(sel).forEach(el=>{el.style.display=keep.has(sel)?'':'none';});});
       if(view==='home'){document.querySelectorAll('.ad-banner-top').forEach(el=>el.style.display='none');}
     }
+    function setupHeroAuto(){
+      if(window.__gbHeroTimer){clearInterval(window.__gbHeroTimer);window.__gbHeroTimer=null;}
+      const hero=document.querySelector('.hero-premium');
+      if(!hero) return;
+      const slides=Array.from(hero.querySelectorAll('.hero-slide'));
+      const dots=Array.from(hero.querySelectorAll('.hero-dot'));
+      if(slides.length<2) return;
+      let paused=false;
+      const pause=()=>{paused=true;};
+      const resume=()=>{paused=false;};
+      hero.addEventListener('mouseenter',pause);
+      hero.addEventListener('mouseleave',resume);
+      hero.addEventListener('focusin',pause);
+      hero.addEventListener('focusout',resume);
+      hero.addEventListener('touchstart',pause,{passive:true});
+      hero.addEventListener('touchend',()=>{setTimeout(resume,4000);},{passive:true});
+      window.__gbHeroTimer=setInterval(()=>{
+        if(paused||document.hidden||!document.body.contains(hero)) return;
+        let cur=slides.findIndex(el=>el.classList.contains('active'));
+        if(cur<0) cur=0;
+        const nxt=(cur+1)%slides.length;
+        slides.forEach((el,i)=>{el.classList.toggle('active',i===nxt);el.setAttribute('aria-hidden',i!==nxt?'true':'false');});
+        dots.forEach((el,i)=>el.classList.toggle('active',i===nxt));
+        state.heroSlide=nxt;
+      },3000);
+    }
+
     function render() {
       const app = document.getElementById('app');
       let html = '';
@@ -5700,6 +5741,7 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
       else if (state.view === 'result') html = renderResult();
       app.innerHTML = html + renderModal() + renderAdOverlay();
       if (state.view==='home') applyHomeView();
+      setupHeroAuto();
       hydrateAdSlots();
 
 

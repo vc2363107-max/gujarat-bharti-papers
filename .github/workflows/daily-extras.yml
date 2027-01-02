@@ -1,0 +1,42 @@
+name: Daily Gujarat Current Affairs & Bharti News
+on:
+  schedule:
+    # 06:00 IST (00:30 UTC) - Gujarat Current Affairs
+    - cron: '30 0 * * *'
+    # 06:15 IST (00:45 UTC) - Official Bharti News
+    - cron: '45 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-extras
+  cancel-in-progress: false
+jobs:
+  daily-extras:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Generate Gujarat Current Affairs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/generate-current-affairs.mjs
+        continue-on-error: true
+      - name: Fetch Official Bharti News
+        run: node scripts/fetch-bharti-news.mjs
+        continue-on-error: true
+      - name: Commit data files if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/current-affairs.json data/news.json || true
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Auto-update Gujarat current affairs & bharti news"
+            git push
+          fi

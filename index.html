@@ -9,6 +9,8 @@
   <meta name="robots" content="index, follow" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1e3a8a" />
   <link rel="canonical" href="https://gujarat-bharti-papers.pages.dev/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://gujarat-bharti-papers.pages.dev/" />
@@ -1376,6 +1378,169 @@
       box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
     }
 
+
+    @media print {
+      body.notes-print-mode * { visibility: hidden !important; }
+      body.notes-print-mode #notes-printable-area,
+      body.notes-print-mode #notes-printable-area * { visibility: visible !important; }
+      body.notes-print-mode #notes-printable-area {
+        position: fixed !important; left: 0 !important; top: 0 !important;
+        width: 100% !important; max-height: none !important; overflow: visible !important;
+        box-shadow: none !important; border: none !important; padding: 18px !important; background: #fff !important;
+      }
+      body.notes-print-mode .no-print { display: none !important; }
+      body.rozgaar-print-mode * { visibility: hidden !important; }
+      body.rozgaar-print-mode #rozgaar-printable-area,
+      body.rozgaar-print-mode #rozgaar-printable-area * { visibility: visible !important; }
+      body.rozgaar-print-mode #rozgaar-printable-area {
+        position: fixed !important; left: 0 !important; top: 0 !important;
+        width: 100% !important; max-height: none !important; overflow: visible !important;
+        box-shadow: none !important; border: none !important; padding: 18px !important; background: #fff !important;
+      }
+      body.rozgaar-print-mode .no-print { display: none !important; }
+    }
+
+    /* === EIGHT-FEATURE UPDATE STYLES === */
+    .pwa-install-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 12px; border-radius: 999px; border: 1px solid #93c5fd;
+      background: #eff6ff; color: #1d4ed8; font-size: 0.78rem; font-weight: 800;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .pwa-install-btn:hover { background: #dbeafe; }
+
+    /* Sunday Mega Test Banner */
+    .mega-banner {
+      background: linear-gradient(135deg, #312e81 0%, #4338ca 55%, #1e40af 100%);
+      color: #fff; border-radius: 16px; padding: 18px 20px; margin: 16px 0;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+      box-shadow: 0 10px 24px rgba(30, 58, 138, 0.22);
+    }
+    .mega-copy { flex: 1 1 320px; }
+    .mega-badge {
+      display: inline-block; background: rgba(255,255,255,0.18); color: #fef08a;
+      font-size: 0.74rem; font-weight: 800; padding: 4px 10px; border-radius: 999px; margin-bottom: 6px;
+    }
+    .mega-title { font-size: 1.18rem; font-weight: 900; margin: 0 0 4px 0; color: #fff; }
+    .mega-sub { font-size: 0.84rem; color: #e0e7ff; margin: 0 0 8px 0; line-height: 1.45; }
+    .mega-countdown {
+      display: inline-flex; gap: 8px; flex-wrap: wrap; margin-top: 4px;
+    }
+    .mega-cd-box {
+      background: rgba(15, 23, 42, 0.38); border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 10px; padding: 5px 10px; text-align: center; min-width: 56px;
+    }
+    .mega-cd-num { display: block; font-size: 1rem; font-weight: 900; color: #fde047; line-height: 1.1; }
+    .mega-cd-lbl { font-size: 0.66rem; color: #cbd5e1; font-weight: 700; }
+    .mega-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+    .mega-start-btn {
+      background: #facc15; color: #1e1b4b; border: none; border-radius: 12px;
+      padding: 11px 18px; font-weight: 900; font-size: 0.9rem; cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .mega-start-btn:disabled {
+      background: rgba(255,255,255,0.2); color: #cbd5e1; cursor: not-allowed; box-shadow: none;
+    }
+    .mega-honest-note { font-size: 0.72rem; color: #c7d2fe; max-width: 300px; text-align: right; }
+
+    /* Chapter / Topic-Wise Tests */
+    .chapter-section, .ca-section, .notes-section {
+      background: #fff; border: 1px solid #e2e8f0; border-radius: 16px;
+      padding: 18px; margin: 18px 0; box-shadow: 0 2px 10px rgba(15,23,42,0.04);
+    }
+    .section-head-row {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 12px;
+    }
+    .section-head-row h2 { margin: 0; font-size: 1.1rem; font-weight: 900; color: #0f172a; }
+    .chapter-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .chapter-card {
+      border: 1px solid #e2e8f0; border-radius: 12px; padding: 13px; background: #f8fafc;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .chapter-card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
+    .chapter-topics { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chapter-topic-btn {
+      background: #fff; border: 1px solid #cbd5e1; border-radius: 999px;
+      padding: 5px 10px; font-size: 0.76rem; font-weight: 700; color: #1e3a8a;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .chapter-topic-btn:hover { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+
+    /* Daily Gujarat Current Affairs */
+    .ca-ai-badge {
+      display: inline-block; background: #fef3c7; color: #92400e; border: 1px solid #fde68a;
+      font-size: 0.74rem; font-weight: 800; padding: 4px 10px; border-radius: 8px; margin-bottom: 10px;
+    }
+    .ca-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
+    .ca-item-card {
+      border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px; background: #f8fafc;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .ca-item-title { font-weight: 800; font-size: 0.92rem; color: #0f172a; }
+    .ca-item-summary { font-size: 0.82rem; color: #475569; margin: 0; line-height: 1.45; }
+    .ca-item-src { font-size: 0.73rem; color: #64748b; font-weight: 700; }
+    .ca-empty {
+      background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 12px;
+      padding: 16px; text-align: center; color: #475569; font-size: 0.88rem; line-height: 1.5;
+    }
+
+    /* Bharti Samachar Category Filter Chips */
+    .news-filter-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .news-filter-chip {
+      padding: 5px 11px; border-radius: 999px; border: 1px solid #cbd5e1;
+      background: #f8fafc; color: #334155; font-size: 0.77rem; font-weight: 700; cursor: pointer;
+    }
+    .news-filter-chip.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+
+    /* Study Material / Short Notes */
+    .notes-sub-tabs, .notes-topic-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .notes-tab-btn {
+      padding: 6px 12px; border-radius: 999px; border: 1px solid #cbd5e1;
+      background: #f8fafc; color: #334155; font-size: 0.8rem; font-weight: 800; cursor: pointer;
+    }
+    .notes-tab-btn.active { background: #0f766e; color: #fff; border-color: #0f766e; }
+    .notes-topic-btn {
+      padding: 5px 10px; border-radius: 8px; border: 1px solid #e2e8f0;
+      background: #fff; color: #1e293b; font-size: 0.78rem; font-weight: 700; cursor: pointer;
+    }
+    .notes-topic-btn.active { background: #e0f2fe; color: #0369a1; border-color: #7dd3fc; }
+    .notes-reader {
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px;
+    }
+    .notes-reader h3 { margin: 0 0 8px 0; font-size: 1rem; color: #0f172a; }
+    .notes-reader ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 0.87rem; color: #1e293b; line-height: 1.5; }
+    .notes-verify-pill {
+      margin-top: 10px; font-size: 0.76rem; color: #92400e; background: #fffbeb;
+      border: 1px solid #fde68a; border-radius: 8px; padding: 6px 10px; font-weight: 700;
+    }
+
+    /* Performance Graph Modal */
+    .perf-kpi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin: 10px 0 14px;
+    }
+    .perf-kpi-card {
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px; text-align: center;
+    }
+    .perf-kpi-val { font-size: 1.15rem; font-weight: 900; color: #1e3a8a; }
+    .perf-kpi-lbl { font-size: 0.72rem; color: #64748b; font-weight: 700; }
+    .perf-canvas-wrap {
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px; margin-bottom: 14px;
+    }
+    #perf-chart-canvas { width: 100%; height: 210px; display: block; }
+    .perf-sub-row { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; }
+    .perf-sub-top { display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 700; color: #1e293b; }
+    .perf-bar-bg { height: 9px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+    .perf-bar-fill { height: 100%; border-radius: 999px; transition: width 0.25s ease; }
+
+    /* Rozgaar Weekly Summary */
+    .rozgaar-cat-block { margin-bottom: 12px; padding: 10px 12px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; }
+    .rozgaar-cat-title { font-weight: 900; font-size: 0.9rem; color: #1e3a8a; margin-bottom: 6px; }
+    .rozgaar-item { font-size: 0.83rem; color: #1e293b; padding: 5px 0; border-top: 1px dashed #cbd5e1; }
+    .rozgaar-item:first-of-type { border-top: none; }
+
   </style>
 </head>
 <body>
@@ -2076,7 +2241,8 @@
       if (!shell) return;
       const letters = ['A', 'B', 'C', 'D'];
       const isRetry = d10State.mode === 'savedq_retry';
-      const titleText = isRetry ? '🔖 મારા ખોટા / બુકમાર્ક પ્રશ્નો — Retry' : '⚡ રોજના 10 પ્રશ્નો / Daily 10 Practice';
+      const isCustom = d10State.mode !== 'daily10' && d10State.mode !== 'savedq_retry' && d10State.customTitle;
+      const titleText = isCustom ? d10State.customTitle : (isRetry ? '🔖 મારા ખોટા / બુકમાર્ક પ્રશ્નો — Retry' : '⚡ રોજના 10 પ્રશ્નો / Daily 10 Practice');
 
       if (d10State.finished) {
         const total = d10State.questions.length || 1;
@@ -2084,7 +2250,7 @@
         shell.innerHTML = `
           <div class="daily10-card" style="text-align:center;">
             <div style="font-size:2.6rem;margin-bottom:6px;">${pct >= 60 ? '🎉' : '📘'}</div>
-            <h2 style="margin:0 0 8px;color:var(--primary);">${isRetry ? 'Retry પ્રેક્ટિસ પૂર્ણ!' : 'આજનું 10 પ્રશ્નોનું પ્રેક્ટિસ પૂરું!'}</h2>
+            <h2 style="margin:0 0 8px;color:var(--primary);">${isCustom ? escapeHtml(d10State.customTitle) + ' — પૂર્ણ!' : (isRetry ? 'Retry પ્રેક્ટિસ પૂર્ણ!' : 'આજનું 10 પ્રશ્નોનું પ્રેક્ટિસ પૂરું!')}</h2>
             <p style="font-size:1.35rem;font-weight:900;color:#059669;margin:8px 0;">સ્કોર: ${d10State.score} / ${total} (${pct}%)</p>
             <p style="font-size:0.86rem;color:#475569;margin-bottom:16px;">ખોટા પડેલા પ્રશ્નો આપમેળે <strong>મારા ખોટા પ્રશ્નો</strong> માં સેવ થઈ ગયા છે.</p>
             <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
@@ -3549,6 +3715,16 @@
       newsLoaded: false,
       newsItems: [],
       newsUpdatedAt: '',
+      newsCategoryFilter: 'all',
+      caLoaded: false,
+      caDate: '',
+      caItems: [],
+      notesSubject: 'maths',
+      notesTopicIdx: 0,
+      cloudAttempts: [],
+      pwaPromptEvent: null,
+      pwaInstalled: false,
+      megaActive: false,
       answerKeyExamId: null,
       answerKeyShift: 'morning',
       answerKeyConfirmed: false,
@@ -3578,6 +3754,7 @@
         const snap = await getDocs(qRef);
         const list = [];
         snap.forEach(doc => list.push({ id: doc.id, ...doc.data() }));
+        state.cloudAttempts = list;
         state.attemptHistory = list;
         // Also populate latest card badges from cloud attempts
         const cloudMap = {};
@@ -3841,6 +4018,7 @@
         wrong: res.wrong,
         skipped: res.unattempted,
         timeTaken: elapsedSec,
+        subjectBreakdown: (typeof buildSubjectBreakdownForAttempt === 'function') ? buildSubjectBreakdownForAttempt() : null,
         timestamp: Date.now()
       });
       // Show ONE post-submit ad screen (skippable at 5s, auto-closes at 10s), then Result automatically
@@ -4334,9 +4512,11 @@ ${renderAdSlot('infeed', 'ad-infeed', 'Home In-Feed • Responsive')}
           <span>${escapeHtml(headerUserLabel)}</span>
         </span>
         <button type="button" class="btn-header-ghost" data-action="open-results">📊 ${t('મારા પરિણામો', 'My Results')} (${completedCount})</button>
+        <button type="button" class="btn-header-ghost" data-action="open-perf">📈 ${t('મારું Performance', 'My Performance')}</button>
         <button type="button" class="btn-header-ghost" data-action="logout">Logout</button>
       ` : `
         <button type="button" class="btn-header-ghost" data-action="open-results">📊 ${t('મારા પરિણામો', 'My Results')} (${completedCount})</button>
+        <button type="button" class="btn-header-ghost" data-action="open-perf">📈 ${t('મારું Performance', 'My Performance')}</button>
         <button type="button" class="btn-google" data-action="open-login">
           🔐 ${t('Google થી Login કરો', 'Login with Google')}
         </button>
@@ -4392,6 +4572,9 @@ ${renderAdSlot('header', 'ad-banner-top', 'Home Header • 728×90 / 320×50 Res
               <div class="stat-chip">🚫 પેપર દરમિયાન 0 જાહેરાત</div>
               <button type="button" id="notify-optin-btn" class="notify-optin-btn ${getNotifyStatus() === 'on' ? 'notify-on' : (getNotifyStatus() === 'denied' ? 'notify-denied' : '')}" data-action="toggle-notify">
                 ${getNotifyStatus() === 'on' ? t('🔔 નોટિફિકેશન ચાલુ છે (ON)', '🔔 Notifications ON') : (getNotifyStatus() === 'denied' ? t('🔕 નોટિફિકેશન બ્લોક છે (Denied)', '🔕 Notifications Blocked') : t('🔔 New Paper Notification ચાલુ કરો', '🔔 Enable New Paper Alerts'))}
+              </button>
+              <button type="button" id="pwa-install-btn" class="pwa-install-btn" data-action="pwa-install">
+                📲 ${state.pwaInstalled ? t('App Install થયેલ છે', 'App Installed') : t('App Install કરો', 'Install App')}
               </button>
             </div>
           </section>
@@ -4490,14 +4673,47 @@ ${renderAdSlot('sidebar', 'ad-sidebar-box', 'Home Sidebar • 300×250 Responsiv
             </aside>
           </div>
 
+
+          ${renderSundayMegaBanner()}
+          ${renderChapterWiseSection()}
+          ${renderCurrentAffairsSection()}
+          ${renderStudyNotesSection()}
+
           <section id="news-section" class="news-section" aria-labelledby="news-heading">
             <div class="news-header">
-              <h2 id="news-heading">📰 ${t('ભરતી સમાચાર / Bharti Samachar', 'Recruitment News / ભરતી સમાચાર')}</h2>
-              <span style="font-size:0.78rem; color:#64748b; font-weight:700;">${t('નવી ભરતી • અંતિમ તારીખ • પરિણામ • કોલ લેટર', 'New Bharti • Last Date • Result • Call Letter')}</span>
+              <div>
+                <h2 id="news-heading">📰 ${t('ભરતી સમાચાર / Bharti Samachar', 'Recruitment News / ભરતી સમાચાર')}</h2>
+                <span style="font-size:0.78rem; color:#64748b; font-weight:700;">${t('નવી ભરતી • અંતિમ તારીખ • પરિણામ • કોલ લેટર • આન્સર કી', 'New Bharti • Last Date • Result • Call Letter • Answer Key')}</span>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" data-action="open-rozgaar">
+                🗞️ ${t('અઠવાડિયાનું રોજગાર સમાચાર (Weekly PDF)', 'Weekly Rozgaar Samachar (PDF)')}
+              </button>
             </div>
-            ${state.newsItems && state.newsItems.length > 0 ? `
-              <div class="news-grid">
-                ${state.newsItems.map(item => {
+            <div class="news-filter-row" role="tablist" aria-label="News categories">
+              ${[
+                ['all', t('બધા (All)', 'All')],
+                ['new-bharti', t('નવી ભરતી', 'New Bharti')],
+                ['last-date', t('Last Date', 'Last Date')],
+                ['result', t('Result', 'Result')],
+                ['call-letter', t('Call Letter', 'Call Letter')],
+                ['answer-key', t('Answer Key', 'Answer Key')]
+              ].map(([catKey, catLbl]) => `
+                <button type="button" class="news-filter-chip ${state.newsCategoryFilter === catKey ? 'active' : ''}" data-action="news-filter" data-ncat="${catKey}">${catLbl}</button>
+              `).join('')}
+            </div>
+            ${(() => {
+              const filteredNews = filterBhartiNewsItems(state.newsItems || [], state.newsCategoryFilter);
+              if (filteredNews.length === 0) {
+                return `
+                  <div class="news-empty">
+                    📢 <strong>${state.newsItems && state.newsItems.length > 0
+                      ? t('આ કેટેગરીમાં હાલ કોઈ ભરતી સમાચાર ઉપલબ્ધ નથી.', 'No recruitment updates in this category right now.')
+                      : t('ભરતી સમાચાર અપડેટ થઈ રહ્યા છે / Recruitment news is being updated', 'Recruitment news is being updated / ભરતી સમાચાર અપડેટ થઈ રહ્યા છે')}</strong><br/>
+                    ${t('સત્તાવાર જાહેરાત, અંતિમ તારીખ, કોલ લેટર અને પરિણામ માટે હંમેશા સંબંધિત બોર્ડની (OJAS / GPSC / GSSSB / GPRB) વેબસાઈટ જુઓ.', 'Please check the respective official recruitment board website (OJAS / GPSC / GSSSB / GPRB) for verified notifications, last dates, call letters, and results.')}
+                  </div>
+                `;
+              }
+              return `<div class="news-grid">` + filteredNews.map(item => {
                   const urgent = isLastDateWithin7Days(item.lastDate);
                   const safeUrl = (typeof item.officialUrl === 'string' && /^https?:\/\//i.test(item.officialUrl.trim())) ? item.officialUrl.trim() : '';
                   return `
@@ -4516,14 +4732,8 @@ ${renderAdSlot('sidebar', 'ad-sidebar-box', 'Home Sidebar • 300×250 Responsiv
                       ${safeUrl ? `<a href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="margin-top:4px; align-self:flex-start;">🔗 ${t('સત્તાવાર લિંક જુઓ', 'Official Link')}</a>` : ''}
                     </article>
                   `;
-                }).join('')}
-              </div>
-            ` : `
-              <div class="news-empty">
-                📢 <strong>${t('ભરતી સમાચાર અપડેટ થઈ રહ્યા છે / Recruitment news is being updated', 'Recruitment news is being updated / ભરતી સમાચાર અપડેટ થઈ રહ્યા છે')}</strong><br/>
-                ${t('સત્તાવાર જાહેરાત, અંતિમ તારીખ અને પરિણામ માટે હંમેશા સંબંધિત બોર્ડની (OJAS / GPSC / GSSSB / GPRB) વેબસાઈટ જુઓ.', 'Please check the respective official recruitment board website (OJAS / GPSC / GSSSB / GPRB) for verified notifications, last dates, and results.')}
-              </div>
-            `}
+                }).join('') + `</div>`;
+            })()}
           </section>
 
           <section id="about-section" class="about-card" aria-labelledby="about-heading">
@@ -4852,6 +5062,9 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
 
     function renderModal() {
       if (!state.modal) return '';
+      if (state.modal === 'perf') return renderPerformanceModal();
+      if (state.modal === 'rozgaar') return renderRozgaarModal();
+      if (state.modal === 'pwa-help') return renderPwaHelpModal();
 
       if (state.modal === 'submit') {
         const answered = Object.values(state.answers).filter(v => v && v !== 'E').length;
@@ -5364,13 +5577,1025 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
           break;
         }
         case 'modal': state.modal = target.getAttribute('data-modal'); render(); break;
+        case 'open-perf': state.modal = 'perf'; render(); setTimeout(drawPerformanceChartSafe, 40); break;
+        case 'open-rozgaar': state.modal = 'rozgaar'; render(); break;
+        case 'print-rozgaar': printRozgaarWeekly(); break;
+        case 'news-filter': state.newsCategoryFilter = target.getAttribute('data-ncat') || 'all'; render(); break;
+        case 'chapter-start': startChapterTopicPractice(target.getAttribute('data-sub'), target.getAttribute('data-topic')); break;
+        case 'ca-start-mcq': startCurrentAffairsMcqPractice(); break;
+        case 'notes-sub': state.notesSubject = target.getAttribute('data-nsub') || 'maths'; state.notesTopicIdx = 0; render(); break;
+        case 'notes-topic': state.notesTopicIdx = Number(target.getAttribute('data-ntopic')) || 0; render(); break;
+        case 'print-notes': printSelectedStudyNotes(); break;
+        case 'start-mega': startSundayMegaTest(); break;
+        case 'pwa-install': triggerPwaInstall(); break;
         case 'close-modal':
         case 'close-modal-bg': state.modal = null; render(); break;
       }
     });
 
+
+    // =========================================================================
+    // EIGHT-FEATURE UPDATE MODULE (Self-contained, try/catch guarded, 0 ads in Qs)
+    // =========================================================================
+
+    // --- Helper: Build subject breakdown for attempt saving (Feature 3) ---
+    function buildSubjectBreakdownForAttempt() {
+      try {
+        const map = {};
+        (state.questions || []).forEach((q, idx) => {
+          const sub = String(q.subject || 'GK').trim() || 'GK';
+          if (!map[sub]) map[sub] = { correct: 0, wrong: 0, total: 0 };
+          map[sub].total += 1;
+          const ans = state.answers[idx];
+          if (ans && ans !== 'E') {
+            if (ans === q.ans) map[sub].correct += 1;
+            else map[sub].wrong += 1;
+          }
+        });
+        return map;
+      } catch (_) { return null; }
+    }
+
+    // --- Feature 1: Chapter / Topic-Wise Tests ---
+    const CHAPTER_CATALOG = [
+      {
+        id: 'maths', icon: '🧮', gu: 'ગણિત (Maths)', en: 'Maths (ગણિત)',
+        subKeys: ['math', 'ગણિત', 'quant', 'અંકગણિત'],
+        topics: [
+          { id: 'percentage', label: 'ટકાવારી (Percentage)', kw: ['%', 'ટકા', 'percent'] },
+          { id: 'ratio', label: 'ગુણોત્તર (Ratio)', kw: ['ગુણોત્તર', 'પ્રમાણ', 'ratio'] },
+          { id: 'average', label: 'સરેરાશ (Average)', kw: ['સરેરાશ', 'average'] },
+          { id: 'time_speed', label: 'સમય-ઝડપ (Time-Speed)', kw: ['ઝડપ', 'કિમી', 'ટ્રેન', 'સમય', 'કામ', 'દિવસ'] },
+          { id: 'profit_loss', label: 'નફો-ખોટ (Profit-Loss)', kw: ['નફો', 'ખોટ', 'વ્યાજ', 'મૂળ કિંમત', 'વેચાણ'] }
+        ]
+      },
+      {
+        id: 'reasoning', icon: '🧠', gu: 'રીઝનિંગ (Reasoning)', en: 'Reasoning',
+        subKeys: ['reason', 'રીઝનિંગ', 'તાર્કિક', 'બૌદ્ધિક'],
+        topics: [
+          { id: 'series', label: 'શ્રેણી (Series)', kw: ['શ્રેણી', 'પછી', 'અંક', 'series', 'ક્રમ'] },
+          { id: 'coding', label: 'કોડિંગ-ડિકોડિંગ (Coding)', kw: ['કોડ', 'સાંકેતિક', 'coding', 'લખાય'] },
+          { id: 'blood', label: 'લોહીના સંબંધો (Blood Relation)', kw: ['પિતા', 'માતા', 'ભાઈ', 'બહેન', 'પુત્ર', 'સંબંધ'] },
+          { id: 'direction', label: 'દિશા-અંતર (Direction)', kw: ['ઉત્તર', 'દક્ષિણ', 'પૂર્વ', 'પશ્ચિમ', 'દિશા'] }
+        ]
+      },
+      {
+        id: 'gujarat_gk', icon: '🦁', gu: 'ગુજરાત GK (Gujarat GK)', en: 'Gujarat GK',
+        subKeys: ['gujarat', 'ગુજરાત'],
+        topics: [
+          { id: 'gj_geo', label: 'ગુજરાત ભૂગોળ & નદીઓ', kw: ['નદી', 'જિલ્લો', 'પર્વત', 'અભયારણ્ય', 'બંદર', 'કચ્છ', 'નર્મદા'] },
+          { id: 'gj_hist', label: 'ગુજરાત ઇતિહાસ', kw: ['સોલંકી', 'ગાંધી', 'સત્યાગ્રહ', 'મહાગુજરાત', 'સિદ્ધરાજ', 'લોથલ'] },
+          { id: 'gj_culture', label: 'મેળા, કલા & સંસ્કૃતિ', kw: ['મેળો', 'નૃત્ય', 'ગરબા', 'મંદિર', 'વારસો', 'સાહિત્ય'] }
+        ]
+      },
+      {
+        id: 'gk', icon: '🌍', gu: 'સામાન્ય જ્ઞાન (GK)', en: 'General Knowledge (GK)',
+        subKeys: ['gk', 'general', 'સામાન્ય', 'history', 'ઇતિહાસ', 'science', 'વિજ્ઞાન'],
+        topics: [
+          { id: 'india_hist', label: 'ભારતનો ઇતિહાસ', kw: ['ઇતિહાસ', 'સત્યાગ્રહ', 'મુઘલ', 'મૌર્ય', '1857', 'આઝાદી'] },
+          { id: 'science', label: 'સામાન્ય વિજ્ઞાન', kw: ['વિટામિન', 'વિજ્ઞાન', 'રક્ત', 'ગ્રહ', 'ISRO', 'અણુ'] },
+          { id: 'geo_india', label: 'ભારતની ભૂગોળ', kw: ['હિમાલય', 'ગંગા', 'રાજ્ય', 'રાજધાની', 'નદી'] }
+        ]
+      },
+      {
+        id: 'english', icon: '🔤', gu: 'અંગ્રેજી (English)', en: 'English Grammar',
+        subKeys: ['english', 'અંગ્રેજી'],
+        topics: [
+          { id: 'tenses', label: 'Tenses & Voice', kw: ['tense', 'passive', 'active', 'verb', 'since', 'been'] },
+          { id: 'prep_art', label: 'Prepositions & Articles', kw: ['article', 'preposition', 'the ', ' an ', 'into', 'between'] },
+          { id: 'vocab', label: 'Synonyms / Antonyms / Idioms', kw: ['synonym', 'antonym', 'idiom', 'spelling', 'meaning'] }
+        ]
+      },
+      {
+        id: 'computer', icon: '💻', gu: 'કમ્પ્યુટર (Computer)', en: 'Computer & Tech',
+        subKeys: ['computer', 'tech', 'કમ્પ્યુટર', 'ટેકનોલોજી'],
+        topics: [
+          { id: 'basics', label: 'Hardware, CPU & Memory', kw: ['cpu', 'ram', 'rom', 'byte', 'memory', 'hardware'] },
+          { id: 'internet', label: 'Internet, Network & Cyber', kw: ['http', 'html', 'ip', 'url', 'wifi', 'virus', 'cyber'] },
+          { id: 'ms_office', label: 'MS Office & Shortcuts', kw: ['ctrl', 'excel', 'word', 'shortcut', 'pdf', 'powerpoint'] }
+        ]
+      },
+      {
+        id: 'gujarati', icon: '✍️', gu: 'ગુજરાતી વ્યાકરણ', en: 'Gujarati Grammar',
+        subKeys: ['gujarati', 'ગુજરાતી'],
+        topics: [
+          { id: 'samas_sandhi', label: 'સમાસ & સંધિ', kw: ['સમાસ', 'સંધિ', 'વિગ્રહ'] },
+          { id: 'alankar_chhand', label: 'અલંકાર & છંદ', kw: ['અલંકાર', 'છંદ', 'માત્રા'] },
+          { id: 'rudhi_jodni', label: 'રૂઢિપ્રયોગ, કહેવત & જોડણી', kw: ['રૂઢિપ્રયોગ', 'કહેવત', 'જોડણી', 'શબ્દસમૂહ'] }
+        ]
+      },
+      {
+        id: 'bandharan', icon: '⚖️', gu: 'ભારતનું બંધારણ (Polity)', en: 'Constitution (Bandharan)',
+        subKeys: ['bandharan', 'polity', 'બંધારણ', 'પંચાયત'],
+        topics: [
+          { id: 'articles', label: 'અનુચ્છેદ & મૂળભૂત અધિકારો', kw: ['અનુચ્છેદ', 'કલમ', 'અધિકાર', 'બંધારણ', 'આમુખ'] },
+          { id: 'parliament', label: 'સંસદ, રાષ્ટ્રપતિ & રાજ્યપાલ', kw: ['રાષ્ટ્રપતિ', 'સંસદ', 'લોકસભા', 'રાજ્યપાલ', 'વડાપ્રધાન'] },
+          { id: 'panchayat', label: 'પંચાયતી રાજ (73મો સુધારો)', kw: ['પંચાયત', 'તલાટી', 'સરપંચ', '73', 'ગ્રામસભા'] }
+        ]
+      }
+    ];
+
+    function collectUnifiedQuestionPool() {
+      const pool = [];
+      const seen = new Set();
+      const letters = ['A', 'B', 'C', 'D'];
+      try {
+        if (Array.isArray(window.gbpQuizBank)) {
+          window.gbpQuizBank.forEach(item => {
+            const k = normalizeQKey(item.q);
+            if (!seen.has(k) && Array.isArray(item.opts) && item.opts.length === 4) {
+              seen.add(k);
+              const cat = String(item.cat || 'gk').toLowerCase();
+              const subName = cat === 'gujarat' ? 'Gujarat GK' : (cat === 'tech' ? 'Computer' : (cat === 'history' ? 'GK History' : 'GK'));
+              pool.push({ q: item.q, opts: item.opts, ans: item.ans, exp: item.exp || '', subject: subName });
+            }
+          });
+        }
+        ['cce', 'constable', 'talati', 'gpsc'].forEach(exId => {
+          try {
+            const ex = getExamById(exId);
+            if (!ex) return;
+            const built = buildFullOfflinePaper(ex, 'morning', getISTDateString(), null);
+            (built.questions || []).forEach(item => {
+              const k = normalizeQKey(item.q);
+              const ansIdx = letters.indexOf(item.ans);
+              if (!seen.has(k) && item.options && ansIdx >= 0) {
+                seen.add(k);
+                pool.push({
+                  q: item.q,
+                  opts: [item.options.A, item.options.B, item.options.C, item.options.D],
+                  ans: ansIdx,
+                  exp: item.exp || '',
+                  subject: item.subject || ex.nameEn || 'Practice'
+                });
+              }
+            });
+          } catch (_) {}
+        });
+      } catch (_) {}
+      return pool;
+    }
+
+    function renderChapterWiseSection() {
+      try {
+        return `
+          <section id="chapter-section" class="chapter-section" aria-labelledby="chapter-heading">
+            <div class="section-head-row">
+              <h2 id="chapter-heading">📚 ${t('વિષય / ચેપ્ટર-વાઈઝ ટેસ્ટ (Chapter-wise Practice)', 'Subject / Chapter-wise Tests')}</h2>
+              <span style="font-size:0.78rem; color:#64748b; font-weight:700;">${t('10–15 પ્રશ્નો • તાત્કાલિક જવાબ • 0 જાહેરાત', '10–15 Qs • Instant Feedback • 0 Ads')}</span>
+            </div>
+            <div class="chapter-grid">
+              ${CHAPTER_CATALOG.map(sub => `
+                <div class="chapter-card">
+                  <div class="chapter-card-title">${sub.icon} ${t(sub.gu, sub.en)}</div>
+                  <div class="chapter-topics">
+                    ${sub.topics.map(tp => `
+                      <button type="button" class="chapter-topic-btn" data-action="chapter-start" data-sub="${sub.id}" data-topic="${tp.id}">
+                        ${escapeHtml(tp.label)}
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        `;
+      } catch (_) { return ''; }
+    }
+
+    function startChapterTopicPractice(subId, topicId) {
+      try {
+        const subObj = CHAPTER_CATALOG.find(s => s.id === subId) || CHAPTER_CATALOG[0];
+        const topicObj = (subObj.topics || []).find(tp => tp.id === topicId) || subObj.topics[0];
+        const allPool = collectUnifiedQuestionPool();
+
+        const subMatches = allPool.filter(item => {
+          const hay = (String(item.subject || '') + ' ' + String(item.q || '')).toLowerCase();
+          return subObj.subKeys.some(k => hay.includes(k.toLowerCase()));
+        });
+        const topicMatches = subMatches.filter(item => {
+          const hay = (String(item.q || '') + ' ' + String(item.exp || '')).toLowerCase();
+          return topicObj.kw.some(k => hay.includes(k.toLowerCase()));
+        });
+
+        let chosen = [];
+        let isMix = false;
+        const usedKeys = new Set();
+        topicMatches.forEach(item => {
+          const k = normalizeQKey(item.q);
+          if (!usedKeys.has(k) && chosen.length < 12) { usedKeys.add(k); chosen.push(item); }
+        });
+        if (chosen.length < 10) {
+          isMix = true;
+          const fallbackPool = subMatches.length >= 10 ? subMatches : allPool;
+          for (let i = 0; i < fallbackPool.length && chosen.length < 12; i++) {
+            const item = fallbackPool[i];
+            const k = normalizeQKey(item.q);
+            if (!usedKeys.has(k)) { usedKeys.add(k); chosen.push(item); }
+          }
+        }
+        if (chosen.length === 0) {
+          showToast(t('હાલ આ વિષય માટે પ્રશ્નો ઉપલબ્ધ નથી.', 'No questions available for this subject right now.'), 'warn');
+          return;
+        }
+        const label = isMix
+          ? `${subObj.icon} ${topicObj.label} — વિષય મિક્સ પ્રેક્ટિસ (Vishay mix practice)`
+          : `${subObj.icon} ${topicObj.label}`;
+        launchQuickPracticeOverlay('chapter_' + subId + '_' + topicId, label, chosen.map(it => ({
+          q: it.q, opts: it.opts, ans: it.ans, exp: it.exp || '',
+          source: isMix ? (subObj.gu + ' (Vishay mix practice)') : (subObj.gu + ' • ' + topicObj.label)
+        })));
+      } catch (_) {}
+    }
+
+    function launchQuickPracticeOverlay(modeKey, customTitle, questions) {
+      try {
+        d10State.open = true;
+        d10State.mode = modeKey;
+        d10State.customTitle = customTitle;
+        d10State.questions = questions;
+        d10State.index = 0;
+        d10State.score = 0;
+        d10State.answered = false;
+        d10State.chosen = null;
+        d10State.finished = false;
+        const ov = document.getElementById('daily10-overlay');
+        if (ov) {
+          ov.classList.remove('daily10-hidden');
+          document.body.style.overflow = 'hidden';
+          renderDaily10();
+        }
+      } catch (_) {}
+    }
+
+    // --- Feature 2: Daily Gujarat Current Affairs (./data/current-affairs.json) ---
+    async function fetchDailyCurrentAffairs() {
+      try {
+        if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') {
+          state.caLoaded = true; state.caItems = []; return;
+        }
+        const res = await fetch('./data/current-affairs.json?v=' + Math.floor(Date.now() / 300000), { cache: 'no-store' });
+        if (!res || !res.ok) { state.caLoaded = true; state.caItems = []; return; }
+        const data = await res.json();
+        const todayStr = getISTDateString();
+        if (!data || String(data.date || '').slice(0, 10) !== todayStr || !Array.isArray(data.items) || data.items.length === 0) {
+          // Never show stale or invalid items as today's
+          state.caLoaded = true; state.caDate = ''; state.caItems = []; return;
+        }
+        state.caDate = data.date;
+        state.caItems = data.items.filter(it => it && typeof it.title === 'string' && it.title.trim());
+        state.caLoaded = true;
+        if (state.view === 'home') render();
+      } catch (_) {
+        state.caLoaded = true; state.caItems = [];
+      }
+    }
+
+    function renderCurrentAffairsSection() {
+      try {
+        const items = state.caItems || [];
+        const mcqCount = items.reduce((acc, it) => acc + (Array.isArray(it.mcqs) ? it.mcqs.length : 0), 0);
+        return `
+          <section id="ca-section" class="ca-section" aria-labelledby="ca-heading">
+            <div class="section-head-row">
+              <h2 id="ca-heading">🗞️ ${t('આજના ગુજરાત કરંટ અફેર્સ (Gujarat Current Affairs)', "Today's Gujarat Current Affairs")}</h2>
+              ${items.length > 0 && mcqCount > 0 ? `
+                <button type="button" class="btn btn-primary btn-sm" data-action="ca-start-mcq">
+                  ▶️ ${t('આજના CA MCQ પ્રેક્ટિસ', "Start Today's CA MCQs")} (${mcqCount})
+                </button>
+              ` : `<span style="font-size:0.78rem; color:#64748b; font-weight:700;">📅 ${getTodayGujaratiDate()}</span>`}
+            </div>
+            <div class="ca-ai-badge">🤖 AI દ્વારા તૈયાર — સત્તાવાર સ્ત્રોતથી ચકાસવું / AI-generated, verify from official sources</div>
+            ${items.length > 0 ? `
+              <div class="ca-grid">
+                ${items.map(it => `
+                  <article class="ca-item-card">
+                    <div class="ca-item-title">${escapeHtml(it.title)}</div>
+                    ${it.summary ? `<p class="ca-item-summary">${escapeHtml(it.summary)}</p>` : ''}
+                    ${it.source ? `<div class="ca-item-src">📌 ${escapeHtml(it.source)}</div>` : ''}
+                  </article>
+                `).join('')}
+              </div>
+            ` : `
+              <div class="ca-empty">
+                📰 <strong>${t('આજના કરંટ અફેર્સ અપડેટ થઈ રહ્યા છે / Aajna current affairs update thai rahya chhe', "Today's Gujarat current affairs are being updated")}</strong><br/>
+                ${t('દરરોજ સવારે ગુજરાત-વિશેષ વર્તમાન પ્રવાહો અને MCQ અહીંયા ઓટોમેટિક અપડેટ થાય છે.', 'Gujarat-focused daily current affairs & MCQs update automatically every morning.')}
+              </div>
+            `}
+          </section>
+        `;
+      } catch (_) { return ''; }
+    }
+
+    function startCurrentAffairsMcqPractice() {
+      try {
+        const mcqs = [];
+        (state.caItems || []).forEach(it => {
+          (Array.isArray(it.mcqs) ? it.mcqs : []).forEach(m => {
+            if (m && typeof m.question === 'string' && Array.isArray(m.options) && m.options.length === 4 && typeof m.correctIndex === 'number') {
+              mcqs.push({
+                q: m.question,
+                opts: m.options,
+                ans: m.correctIndex,
+                exp: m.explanation || (it.summary || ''),
+                source: 'Gujarat Current Affairs (' + (state.caDate || getISTDateString()) + ')'
+              });
+            }
+          });
+        });
+        if (mcqs.length === 0) {
+          showToast(t('આજના CA માટે MCQ ઉપલબ્ધ નથી.', 'No CA MCQs available today.'), 'warn');
+          return;
+        }
+        launchQuickPracticeOverlay('ca_mcq', '🗞️ ગુજરાત કરંટ અફેર્સ MCQ (' + (state.caDate || '') + ')', mcqs);
+      } catch (_) {}
+    }
+
+    // --- Feature 4 & 8: Bharti Samachar Category Filter + Rozgaar Samachar Weekly PDF ---
+    function normalizeNewsCategory(catRaw) {
+      const c = String(catRaw || '').toLowerCase().trim();
+      if (c.includes('last') || c.includes('અંતિમ')) return 'last-date';
+      if (c.includes('result') || c.includes('પરિણામ') || c.includes('merit')) return 'result';
+      if (c.includes('call') || c.includes('admit') || c.includes('કોલ')) return 'call-letter';
+      if (c.includes('answer') || c.includes('આન્સર') || c.includes('key')) return 'answer-key';
+      if (c.includes('bharti') || c.includes('new') || c.includes('જાહેરાત') || c.includes('ભરતી')) return 'new-bharti';
+      return 'new-bharti';
+    }
+
+    function filterBhartiNewsItems(items, filterKey) {
+      if (!Array.isArray(items)) return [];
+      if (!filterKey || filterKey === 'all') return items;
+      return items.filter(it => {
+        if (filterKey === 'last-date' && isLastDateWithin7Days(it.lastDate)) return true;
+        return normalizeNewsCategory(it.category) === filterKey;
+      });
+    }
+
+    function getWeeklyRozgaarItems() {
+      try {
+        const items = state.newsItems || [];
+        const todayStr = getISTDateString();
+        const todayMs = new Date(todayStr + 'T00:00:00Z').getTime();
+        const weekAgoMs = todayMs - 7 * 86400000;
+        return items.filter(it => {
+          const refDate = String(it.postedDate || state.newsUpdatedAt || '').slice(0, 10);
+          if (!refDate) return false;
+          const dMs = new Date(refDate + 'T00:00:00Z').getTime();
+          if (isNaN(dMs)) return false;
+          return dMs >= weekAgoMs && dMs <= todayMs + 86400000;
+        });
+      } catch (_) { return []; }
+    }
+
+    function renderRozgaarModal() {
+      try {
+        const weekly = getWeeklyRozgaarItems();
+        const todayStr = getISTDateString();
+        const startDate = new Date(new Date(todayStr + 'T00:00:00Z').getTime() - 6 * 86400000).toISOString().slice(0, 10);
+        const groups = [
+          ['new-bharti', '📢 નવી ભરતી (New Bharti)'],
+          ['last-date', '⏰ અંતિમ તારીખ (Last Date)'],
+          ['call-letter', '🎫 કોલ લેટર (Call Letter)'],
+          ['answer-key', '🔑 આન્સર કી (Answer Key)'],
+          ['result', '🏆 પરિણામ (Result)']
+        ];
+        return `
+          <div class="modal-backdrop" data-action="close-modal-bg">
+            <div class="modal-box" style="max-width:720px; max-height:88vh; overflow-y:auto;" id="rozgaar-printable-area">
+              <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap;">
+                <div>
+                  <h3 style="margin:0;">🗞️ અઠવાડિયાનું રોજગાર સમાચાર (Weekly Summary)</h3>
+                  <div style="font-size:0.8rem; color:#64748b; font-weight:700; margin-top:3px;">
+                    📅 અઠવાડિયું: ${escapeHtml(startDate)} થી ${escapeHtml(todayStr)} • ગુજરાત ભરતી પેપર (gujaratbhartipaper.in)
+                  </div>
+                </div>
+                <div class="no-print" style="display:flex; gap:6px;">
+                  ${weekly.length > 0 ? `<button type="button" class="btn btn-primary btn-sm" data-action="print-rozgaar">🖨️ PDF / Print</button>` : ''}
+                  <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">✕ બંધ કરો</button>
+                </div>
+              </div>
+              <div style="margin-top:12px;">
+                ${weekly.length === 0 ? `
+                  <div class="news-empty">
+                    📭 <strong>${t('આ અઠવાડિયા માટે હાલ કોઈ રોજગાર સમાચાર ઉપલબ્ધ નથી.', 'No recruitment updates available for this week yet.')}</strong><br/>
+                    ${t('જ્યારે સત્તાવાર બોર્ડ (OJAS / GPSC / GSSSB) પરથી નવી અપડેટ આવશે ત્યારે અહીંયા અઠવાડિયાનો PDF સારાંશ આપમેળે બનશે.', 'Once verified updates arrive from official boards (OJAS / GPSC / GSSSB), the weekly summary will appear here automatically.')}
+                  </div>
+                ` : groups.map(([gKey, gTitle]) => {
+                  const list = weekly.filter(it => normalizeNewsCategory(it.category) === gKey);
+                  if (list.length === 0) return '';
+                  return `
+                    <div class="rozgaar-cat-block">
+                      <div class="rozgaar-cat-title">${gTitle} (${list.length})</div>
+                      ${list.map(it => {
+                        const safeUrl = (typeof it.officialUrl === 'string' && /^https?:\/\//i.test(it.officialUrl.trim())) ? it.officialUrl.trim() : '';
+                        return `
+                          <div class="rozgaar-item">
+                            <strong>${escapeHtml(it.title)}</strong>
+                            ${it.board ? ` <span style="color:#475569;">(${escapeHtml(it.board)})</span>` : ''}
+                            <div style="font-size:0.75rem; color:#64748b;">
+                              ${it.postedDate ? `📅 ${escapeHtml(it.postedDate)}` : ''}
+                              ${it.lastDate ? ` • ⏳ Last Date: <strong>${escapeHtml(it.lastDate)}</strong>` : ''}
+                              ${safeUrl ? ` • <a href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;">Official Link</a>` : ''}
+                            </div>
+                          </div>
+                        `;
+                      }).join('')}
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+              <div class="notes-verify-pill">⚠️ માત્ર માહિતી માટે — સત્તાવાર બોર્ડની વેબસાઈટ (OJAS / GPSC / GSSSB) પરથી અંતિમ તારીખ અને વિગતો ચકાસવી.</div>
+            </div>
+          </div>
+        `;
+      } catch (_) { return ''; }
+    }
+
+    function printRozgaarWeekly() {
+      try {
+        document.body.classList.add('rozgaar-print-mode');
+        window.print();
+        setTimeout(() => document.body.classList.remove('rozgaar-print-mode'), 600);
+      } catch (_) {
+        document.body.classList.remove('rozgaar-print-mode');
+      }
+    }
+
+    // --- Feature 5: Study Material / Short Notes (Built-in + Print/PDF) ---
+    const STUDY_NOTES_DB = {
+      maths: {
+        labelGu: '🧮 ગણિત સૂત્રો (Maths)', labelEn: '🧮 Maths Formulas',
+        topics: [
+          {
+            title: 'ટકાવારી, નફો-ખોટ અને વ્યાજ (Percentage, Profit-Loss, Interest)',
+            bullets: [
+              'ટકાવારી ફેરફાર (%) = (ફેરફાર / મૂળ કિંમત) × 100 | 1/2=50%, 1/3=33.33%, 1/4=25%, 1/5=20%, 1/6=16.67%, 1/8=12.5%.',
+              'નફો % = (નફો / મૂળ કિંમત) × 100 | ખોટ % = (ખોટ / મૂળ કિંમત) × 100 (હંમેશા મૂળ કિંમત CP પર ગણાય).',
+              'સાદું વ્યાજ (SI) = (P × R × T) / 100 | ચક્રવૃદ્ધિ રકમ (A) = P(1 + R/100)^T.',
+              '2 વર્ષ માટે CI અને SI વચ્ચેનો તફાવત = P × (R/100)².'
+            ]
+          },
+          {
+            title: 'સમય-કાર્ય, ઝડપ-અંતર અને સરેરાશ (Time-Work, Speed, Average)',
+            bullets: [
+              'અંતર = ઝડપ × સમય | km/hr ને m/s માં ફેરવવા × 5/18 અને m/s ને km/hr માં ફેરવવા × 18/5.',
+              'જો A કામ x દિવસમાં અને B y દિવસમાં કરે, તો બંને સાથે = (x × y) / (x + y) દિવસ.',
+              'સમાન અંતર x અને y ઝડપે કાપતા સરેરાશ ઝડપ = (2xy) / (x + y).',
+              'પ્રથમ n પ્રાકૃતિક સંખ્યાઓનો સરવાળો = n(n+1)/2 અને સરેરાશ = (n+1)/2.'
+            ]
+          }
+        ]
+      },
+      reasoning: {
+        labelGu: '🧠 રીઝનિંગ ટ્રિક્સ (Reasoning)', labelEn: '🧠 Reasoning Tricks',
+        topics: [
+          {
+            title: 'કોડિંગ, શ્રેણી અને દિશા (Coding, Series & Direction)',
+            bullets: [
+              'EJOTY નિયમ: E=5, J=10, O=15, T=20, Y=25 | વિરુદ્ધ અક્ષરોનો સરવાળો હંમેશા 27 થાય (A-Z, B-Y, M-N).',
+              'નંબર સિરીઝમાં પહેલા તફાવત (difference), પછી ગુણાકાર/ભાગાકાર અને પછી વર્ગ/ઘન (n²±1, n³±1) ચકાસો.',
+              'દિશાના પ્રશ્નોમાં N-E-S-W ઘડિયાળની દિશામાં (Clockwise) 90° ફરે; ત્રાંસા અંતર માટે પાયથાગોરસ √(a²+b²) વાપરો.'
+            ]
+          },
+          {
+            title: 'ઘડિયાળ, કેલેન્ડર અને લોહીના સંબંધો (Clock, Calendar, Blood)',
+            bullets: [
+              'ઘડિયાળના બંને કાંટા વચ્ચેનો ખૂણો = |30H − 5.5M| (જો 180° થી વધુ આવે તો 360° માંથી બાદ કરો).',
+              'સામાન્ય વર્ષમાં 1 વધારાનો દિવસ (365 = 52 અઠવાડિયા + 1), લિપ વર્ષમાં 2 વધારાના દિવસ.',
+              'લોહીના સંબંધોમાં પુરુષ (+), સ્ત્રી (−), પતિ-પત્ની (=), ભાઈ-બહેન (—) અને પેઢી માટે ઊભી લીટી દોરો.'
+            ]
+          }
+        ]
+      },
+      gujarat_gk: {
+        labelGu: '🦁 ગુજરાત GK', labelEn: '🦁 Gujarat GK',
+        topics: [
+          {
+            title: 'ગુજરાતની ભૂગોળ, નદીઓ અને અભયારણ્ય',
+            bullets: [
+              'ગુજરાતનો દરિયાકિનારો આશરે 1600 કિમી (ભારતમાં સૌથી લાંબો); કચ્છ સૌથી મોટો અને ડાંગ સૌથી નાનો જિલ્લો.',
+              'નર્મદા (ગુજરાતની જીવાદોરી, સરદાર સરોવર), તાપી (ઉકાઈ), મહી (કડાણા — કર્કવૃત્તને બે વાર ઓળંગે), સાબરમતી (ધરોઈ).',
+              'ગીર રાષ્ટ્રીય ઉદ્યાન (એશિયાટિક સિંહ), વેળાવદર (કાળિયાર), વાંસદા (નવસારી), મરીન નેશનલ પાર્ક (જામનગર).'
+            ]
+          },
+          {
+            title: 'ગુજરાતનો ઇતિહાસ અને સ્થાપના',
+            bullets: [
+              '1 મે 1960 ના રોજ મહાગુજરાત આંદોલન બાદ ગુજરાત રાજ્યની સ્થાપના; પ્રથમ મુખ્યમંત્રી ડૉ. જીવરાજ મહેતા, પ્રથમ રાજ્યપાલ મહેંદી નવાઝ જંગ.',
+              'સિંધુ સંસ્કૃતિના મુખ્ય સ્થળો: લોથલ (અમદાવાદ — પ્રાચીન બંદર), ધોળાવીરા (કચ્છ — UNESCO વર્લ્ડ હેરિટેજ), રંગપુર (સુરેન્દ્રનગર).',
+              'સોલંકી યુગ (સુવર્ણયુગ): મૂળરાજ સોલંકી, ભીમદેવ-1 (મોઢેરા સૂર્યમંદિર, રાણીની વાવ), સિદ્ધરાજ જયસિંહ, કુમારપાળ.'
+            ]
+          }
+        ]
+      },
+      gk: {
+        labelGu: '🌍 ભારત GK & બંધારણ', labelEn: '🌍 India GK & Polity',
+        topics: [
+          {
+            title: 'ભારતનું બંધારણ — મુખ્ય અનુચ્છેદો (Key Articles)',
+            bullets: [
+              'ભાગ-3 મૂળભૂત અધિકારો (અનુચ્છેદ 12–35): સમાનતા (14–18), સ્વતંત્રતા (19–22), બંધારણીય ઇલાજો (અનુ. 32 — ડૉ. આંબેડકરે બંધારણનો આત્મા કહ્યો).',
+              'અનુચ્છેદ 40: ગ્રામ પંચાયતની રચના | 51A: મૂળભૂત ફરજો (42મો સુધારો 1976) | 73મો સુધારો (1992): પંચાયતી રાજ.',
+              'અનુચ્છેદ 52: રાષ્ટ્રપતિ | 110: નાણાં ખરડો | 280: નાણાં પંચ | 324: ચૂંટણી પંચ | 352/356/360: કટોકટી.'
+            ]
+          },
+          {
+            title: 'સામાન્ય વિજ્ઞાન મુખ્ય તથ્યો (General Science)',
+            bullets: [
+              'વિટામિન ઉણપ: A (રતાંધળાપણું), B1 (બેરીબેરી), C (સ્કર્વી), D (સુક્તાન/Rickets), K (લોહી ન જામવું).',
+              'માનવ શરીર: સામાન્ય તાપમાન 37°C (98.6°F), રક્ત pH ~7.4, O− સાર્વત્રિક દાતા, AB+ સાર્વત્રિક ગ્રાહક.',
+              'SI એકમો: બળ = ન્યૂટન (N), કાર્ય/ઊર્જા = જૂલ (J), પાવર = વોટ (W), વિદ્યુત પ્રવાહ = એમ્પિયર (A).'
+            ]
+          }
+        ]
+      },
+      english: {
+        labelGu: '🔤 English Grammar', labelEn: '🔤 English Grammar',
+        topics: [
+          {
+            title: 'Tenses, Active-Passive & Prepositions',
+            bullets: [
+              'Since (ચોક્કસ સમય: since 2020, since Monday) vs For (સમયગાળો: for 3 hours, for 5 years).',
+              'Active → Passive: Object આગળ આવે + યોગ્ય be રૂપ + હંમેશા ક્રિયાપદનું ત્રીજું રૂપ (V3).',
+              'Prepositions: Between (2 વચ્ચે) vs Among (2 થી વધુ વચ્ચે); Beside (બાજુમાં) vs Besides (ઉપરાંત); Prefer to (than નહીં).',
+              'Articles: સ્વર ઉચ્ચાર (a, e, i, o, u sound) પહેલા "an" (an hour, an honest man); વ્યંજન ઉચ્ચાર પહેલા "a" (a university).'
+            ]
+          }
+        ]
+      },
+      computer: {
+        labelGu: '💻 કમ્પ્યુટર (Computer)', labelEn: '💻 Computer Basics',
+        topics: [
+          {
+            title: 'મેમરી, ફુલ ફોર્મ અને શોર્ટકટ કી (Shortcuts)',
+            bullets: [
+              '1 Byte = 8 Bits | 1 KB = 1024 Bytes | 1 MB = 1024 KB | 1 GB = 1024 MB | 1 TB = 1024 GB.',
+              'RAM (Volatile / અસ્થાયી પ્રાથમિક મેમરી) vs ROM (Non-volatile / સ્થાયી મેમરી — BIOS સંગ્રહ).',
+              'ફુલ ફોર્મ: CPU (Central Processing Unit), HTTP (HyperText Transfer Protocol), URL (Uniform Resource Locator), PDF (Portable Document Format).',
+              'શોર્ટકટ: Ctrl+C (Copy), Ctrl+V (Paste), Ctrl+Z (Undo), Ctrl+Y (Redo), Ctrl+F (Find), Ctrl+P (Print), Alt+F4 (Close).'
+            ]
+          }
+        ]
+      }
+    };
+
+    function renderStudyNotesSection() {
+      try {
+        const subKeys = Object.keys(STUDY_NOTES_DB);
+        const curSub = STUDY_NOTES_DB[state.notesSubject] ? state.notesSubject : 'maths';
+        const subData = STUDY_NOTES_DB[curSub];
+        const tIdx = Math.min(state.notesTopicIdx || 0, subData.topics.length - 1);
+        const topic = subData.topics[tIdx];
+        return `
+          <section id="notes-section" class="notes-section" aria-labelledby="notes-heading">
+            <div class="section-head-row">
+              <h2 id="notes-heading">📖 ${t('સ્ટડી મટિરિયલ / શોર્ટ નોટ્સ (Study Notes PDF)', 'Study Material / Short Notes')}</h2>
+              <button type="button" class="btn btn-outline btn-sm" data-action="print-notes">🖨️ ${t('Notes PDF / Print', 'Print / Save PDF')}</button>
+            </div>
+            <div class="notes-sub-tabs">
+              ${subKeys.map(k => `
+                <button type="button" class="notes-tab-btn ${curSub === k ? 'active' : ''}" data-action="notes-sub" data-nsub="${k}">
+                  ${t(STUDY_NOTES_DB[k].labelGu, STUDY_NOTES_DB[k].labelEn)}
+                </button>
+              `).join('')}
+            </div>
+            ${subData.topics.length > 1 ? `
+              <div class="notes-topic-tabs">
+                ${subData.topics.map((tp, idx) => `
+                  <button type="button" class="notes-topic-btn ${tIdx === idx ? 'active' : ''}" data-action="notes-topic" data-ntopic="${idx}">
+                    ${escapeHtml(tp.title)}
+                  </button>
+                `).join('')}
+              </div>
+            ` : ''}
+            <div id="notes-printable-area" class="notes-reader">
+              <h3>${escapeHtml(t(subData.labelGu, subData.labelEn))} — ${escapeHtml(topic.title)}</h3>
+              <ul>
+                ${topic.bullets.map(b => `<li>${escapeHtml(b)}</li>`).join('')}
+              </ul>
+              <div class="notes-verify-pill">📌 Practice notes — સત્તાવાર અભ્યાસક્રમથી ચકાસવું (Verify with official syllabus) • gujaratbhartipaper.in</div>
+            </div>
+          </section>
+        `;
+      } catch (_) { return ''; }
+    }
+
+    function printSelectedStudyNotes() {
+      try {
+        document.body.classList.add('notes-print-mode');
+        window.print();
+        setTimeout(() => document.body.classList.remove('notes-print-mode'), 600);
+      } catch (_) {
+        document.body.classList.remove('notes-print-mode');
+      }
+    }
+
+    // --- Feature 6: Sunday Mega Test (Every Sunday 11:00 AM – 11:59 PM IST) ---
+    function getISTNowParts() {
+      const istMs = Date.now() + 330 * 60000;
+      const d = new Date(istMs);
+      return {
+        istMs,
+        day: d.getUTCDay(), // 0 = Sunday
+        hours: d.getUTCHours(),
+        minutes: d.getUTCMinutes(),
+        seconds: d.getUTCSeconds(),
+        dateStr: d.toISOString().slice(0, 10)
+      };
+    }
+
+    function getSundayMegaSlotInfo() {
+      const now = getISTNowParts();
+      const isLive = (now.day === 0 && now.hours >= 11 && now.hours <= 23);
+      let targetMs;
+      let slotDateStr;
+      if (isLive) {
+        // End of today's Sunday window (23:59:59 IST)
+        const endTodayUtc = Date.UTC(
+          Number(now.dateStr.slice(0, 4)),
+          Number(now.dateStr.slice(5, 7)) - 1,
+          Number(now.dateStr.slice(8, 10)),
+          23, 59, 59
+        );
+        targetMs = endTodayUtc;
+        slotDateStr = now.dateStr;
+      } else {
+        let daysUntilSun = (7 - now.day) % 7;
+        if (now.day === 0 && now.hours < 11) daysUntilSun = 0;
+        const baseUtc = Date.UTC(
+          Number(now.dateStr.slice(0, 4)),
+          Number(now.dateStr.slice(5, 7)) - 1,
+          Number(now.dateStr.slice(8, 10)) + daysUntilSun,
+          11, 0, 0
+        );
+        targetMs = baseUtc;
+        slotDateStr = new Date(baseUtc).toISOString().slice(0, 10);
+      }
+      const diffSec = Math.max(0, Math.floor((targetMs - now.istMs) / 1000));
+      return {
+        isLive,
+        slotDateStr,
+        days: Math.floor(diffSec / 86400),
+        hours: Math.floor((diffSec % 86400) / 3600),
+        minutes: Math.floor((diffSec % 3600) / 60),
+        seconds: diffSec % 60
+      };
+    }
+
+    function renderSundayMegaBanner() {
+      try {
+        const info = getSundayMegaSlotInfo();
+        return `
+          <section id="mega-section" class="mega-banner" aria-labelledby="mega-heading">
+            <div class="mega-copy">
+              <div class="mega-badge">${info.isLive ? '🔴 LIVE NOW • રવિવાર 11:00 AM – 11:59 PM IST' : '🏆 દર રવિવારે સવારે 11:00 વાગ્યે (IST) • 0 જાહેરાત'}</div>
+              <h2 id="mega-heading" class="mega-title">🎯 ${t('Sunday Mega Test / રવિવાર મેગા ટેસ્ટ', 'Sunday Mega Test (100 Qs / 120 Min)')}</h2>
+              <p class="mega-sub">
+                ${t('બધા વિદ્યાર્થીઓ માટે એક જ રવિવારનું સમાન 100 પ્રશ્નો (120 મિનિટ) નું મિક્સ પેપર • અંદાજિત પર્સેન્ટાઇલ અને રેન્ક બેન્ડ સાથે.', 'Same 100-question (120-min) date-seeded mixed paper for all students every Sunday 11:00 AM–11:59 PM IST.')}
+              </p>
+              <div class="mega-countdown" id="mega-countdown-box">
+                <div class="mega-cd-box"><span class="mega-cd-num" id="mega-cd-d">${info.days}</span><span class="mega-cd-lbl">${t('દિવસ', 'Days')}</span></div>
+                <div class="mega-cd-box"><span class="mega-cd-num" id="mega-cd-h">${String(info.hours).padStart(2, '0')}</span><span class="mega-cd-lbl">${t('કલાક', 'Hrs')}</span></div>
+                <div class="mega-cd-box"><span class="mega-cd-num" id="mega-cd-m">${String(info.minutes).padStart(2, '0')}</span><span class="mega-cd-lbl">${t('મિનિટ', 'Min')}</span></div>
+                <div class="mega-cd-box"><span class="mega-cd-num" id="mega-cd-s">${String(info.seconds).padStart(2, '0')}</span><span class="mega-cd-lbl">${t('સેકન્ડ', 'Sec')}</span></div>
+              </div>
+            </div>
+            <div class="mega-actions">
+              <button type="button" class="mega-start-btn" data-action="start-mega" ${info.isLive ? '' : 'disabled'}>
+                ${info.isLive ? t('🚀 Sunday Mega Test શરૂ કરો', '🚀 Start Sunday Mega Test') : t('⏳ રવિવાર 11:00 AM એ ખુલશે', '⏳ Opens Sunday 11:00 AM IST')}
+              </button>
+              <div class="mega-honest-note">
+                ℹ️ ${t('રેન્ક બેન્ડ અંદાજિત (Estimated) છે — રિયલ-ટાઈમ લાઈવ રેન્ક માટે બેકએન્ડ/લાઈવ લીડરબોર્ડ જરૂરી છે.', 'Rank band is an estimate from percentile, not a live all-Gujarat backend rank.')}
+              </div>
+            </div>
+          </section>
+        `;
+      } catch (_) { return ''; }
+    }
+
+    function updateSundayMegaCountdownTick() {
+      try {
+        const dEl = document.getElementById('mega-cd-d');
+        if (!dEl) return;
+        const info = getSundayMegaSlotInfo();
+        dEl.textContent = String(info.days);
+        const hEl = document.getElementById('mega-cd-h');
+        const mEl = document.getElementById('mega-cd-m');
+        const sEl = document.getElementById('mega-cd-s');
+        if (hEl) hEl.textContent = String(info.hours).padStart(2, '0');
+        if (mEl) mEl.textContent = String(info.minutes).padStart(2, '0');
+        if (sEl) sEl.textContent = String(info.seconds).padStart(2, '0');
+      } catch (_) {}
+    }
+
+    function startSundayMegaTest() {
+      try {
+        const info = getSundayMegaSlotInfo();
+        if (!info.isLive) {
+          showToast(t('Sunday Mega Test દર રવિવારે 11:00 AM થી 11:59 PM IST દરમિયાન ચાલુ રહે છે.', 'Sunday Mega Test is open every Sunday 11:00 AM–11:59 PM IST.'), 'warn');
+          return;
+        }
+        const pool = collectUnifiedQuestionPool();
+        const seedStr = 'gbp_sunday_mega_' + info.slotDateStr;
+        let seed = 2166136261;
+        for (let i = 0; i < seedStr.length; i++) {
+          seed ^= seedStr.charCodeAt(i);
+          seed = Math.imul(seed, 16777619) >>> 0;
+        }
+        function nextRand() {
+          seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+          return seed / 4294967296;
+        }
+        const copy = pool.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(nextRand() * (i + 1));
+          const tmp = copy[i]; copy[i] = copy[j]; copy[j] = tmp;
+        }
+        const letters = ['A', 'B', 'C', 'D'];
+        const qs = copy.slice(0, Math.min(100, copy.length)).map((item, idx) => ({
+          id: idx + 1,
+          q: item.q,
+          options: { A: item.opts[0], B: item.opts[1], C: item.opts[2], D: item.opts[3] },
+          ans: letters[item.ans] || 'A',
+          exp: item.exp || 'સાચો જવાબ.',
+          subject: item.subject || 'Mega Mix'
+        }));
+        clearTimer();
+        state.megaActive = true;
+        state.activeExamId = 'sunday_mega';
+        state.activeShift = 'sunday';
+        state.activeExamConfig = {
+          id: 'sunday_mega',
+          nameGu: '🎯 Sunday Mega Test (' + info.slotDateStr + ')',
+          nameEn: 'Sunday Mega Test',
+          totalQuestions: qs.length,
+          durationMinutes: 120,
+          marksPerQuestion: 1,
+          negativeMarks: 0.25,
+          hasOptionE: true
+        };
+        state.paperSource = 'sunday_mega_seeded';
+        state.questions = qs;
+        state.answers = {};
+        state.currentIndex = 0;
+        state.paletteChunk = 0;
+        state.timeLeftSec = 120 * 60;
+        state.examStartTimeMs = Date.now();
+        state.autoSubmitted = false;
+        state.view = 'exam';
+        render();
+        startTimer();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch (_) {}
+    }
+
+    // --- Feature 3: Performance Graph Modal (Plain <canvas>, no external chart lib) ---
+    function getMergedPerformanceAttempts() {
+      try {
+        const local = Array.isArray(state.attemptHistory) ? state.attemptHistory : [];
+        const cloud = Array.isArray(state.cloudAttempts) ? state.cloudAttempts : [];
+        const seen = new Set();
+        const merged = [];
+        [...local, ...cloud].forEach(a => {
+          if (!a) return;
+          const total = Number(a.totalMarks || a.total || 100) || 100;
+          const sc = Number(a.score || 0);
+          const ts = Number(a.timestamp || 0) || Date.parse(a.date || '') || 0;
+          const key = `${a.examId || ''}_${a.date || ''}_${Math.round(sc * 10)}_${Math.floor(ts / 5000)}`;
+          if (seen.has(key)) return;
+          seen.add(key);
+          const pct = Math.max(0, Math.min(100, Math.round((sc / total) * 100)));
+          merged.push({
+            date: a.date || (ts ? new Date(ts).toISOString().slice(0, 10) : ''),
+            pct,
+            score: sc,
+            total,
+            ts,
+            subjectBreakdown: a.subjectBreakdown || null
+          });
+        });
+        merged.sort((a, b) => (a.ts || 0) - (b.ts || 0));
+        return merged;
+      } catch (_) { return []; }
+    }
+
+    function computeSubjectAnalysis(attempts) {
+      const agg = {};
+      let fromAttempts = false;
+      attempts.forEach(a => {
+        if (a.subjectBreakdown && typeof a.subjectBreakdown === 'object') {
+          Object.entries(a.subjectBreakdown).forEach(([sub, stat]) => {
+            if (!stat || !stat.total) return;
+            fromAttempts = true;
+            if (!agg[sub]) agg[sub] = { correct: 0, total: 0 };
+            agg[sub].correct += Number(stat.correct || 0);
+            agg[sub].total += Number(stat.total || 0);
+          });
+        }
+      });
+      if (fromAttempts) {
+        return {
+          basisGu: 'આધાર: તમારા સબમિટ કરેલા પેપરના વિષય મુજબ સાચા જવાબો (%)',
+          basisEn: 'Basis: Subject-wise accuracy from your submitted papers',
+          rows: Object.entries(agg).map(([sub, st]) => ({
+            sub,
+            pct: st.total > 0 ? Math.round((st.correct / st.total) * 100) : 0,
+            label: `${st.correct}/${st.total} (${st.total > 0 ? Math.round((st.correct / st.total) * 100) : 0}%)`
+          })).sort((a, b) => a.pct - b.pct).slice(0, 8)
+        };
+      }
+      // Honest fallback from saved wrong/bookmarked questions
+      const saved = loadSavedQuestions();
+      const wrongBySub = {};
+      saved.forEach(item => {
+        const sub = String(item.source || 'General').split('(')[0].trim() || 'General';
+        wrongBySub[sub] = (wrongBySub[sub] || 0) + 1;
+      });
+      const entries = Object.entries(wrongBySub).sort((a, b) => b[1] - a[1]).slice(0, 6);
+      const maxCnt = entries.length ? entries[0][1] : 1;
+      return {
+        basisGu: 'આધાર: તમારા સાચવેલા ખોટા / બુકમાર્ક પ્રશ્નોની સંખ્યા (વધુ ખોટા = વધુ રિવિઝન જરૂરી)',
+        basisEn: 'Basis: Count of your saved wrong/bookmarked questions per subject',
+        rows: entries.map(([sub, cnt]) => ({
+          sub,
+          pct: Math.max(15, Math.round((cnt / maxCnt) * 100)),
+          isWeakCount: true,
+          label: `${cnt} ${t('ખોટા/સાચવેલા', 'wrong/saved')}`
+        }))
+      };
+    }
+
+    function renderPerformanceModal() {
+      try {
+        const attempts = getMergedPerformanceAttempts();
+        const total = attempts.length;
+        const avg = total ? Math.round(attempts.reduce((s, a) => s + a.pct, 0) / total) : 0;
+        const best = total ? Math.max(...attempts.map(a => a.pct)) : 0;
+        const last = total ? attempts[attempts.length - 1].pct : 0;
+        const subAnalysis = computeSubjectAnalysis(attempts);
+
+        return `
+          <div class="modal-backdrop" data-action="close-modal-bg">
+            <div class="modal-box" style="max-width:680px; max-height:88vh; overflow-y:auto;">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+                <h3 style="margin:0;">📈 ${t('મારું Performance / Score Graph', 'My Performance Graph')}</h3>
+                <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">✕ ${t('બંધ કરો', 'Close')}</button>
+              </div>
+              ${total === 0 ? `
+                <div class="news-empty" style="margin-top:14px;">
+                  📊 <strong>${t('પહેલા પેપર આપો, પછી performance graph અહીંયા દેખાશે', 'Take your first paper to see your performance graph here')}</strong><br/>
+                  ${t('તમારા બધા સબમિટ કરેલા પેપરનો સ્કોર ટ્રેન્ડ અને નબળા-મજબૂત વિષયો અહીંયા દેખાશે.', 'Your score history chart and weak/strong subject analysis will appear here automatically.')}
+                </div>
+              ` : `
+                <div class="perf-kpi-grid">
+                  <div class="perf-kpi-card"><div class="perf-kpi-val">${total}</div><div class="perf-kpi-lbl">${t('કુલ પ્રયાસ', 'Total Attempts')}</div></div>
+                  <div class="perf-kpi-card"><div class="perf-kpi-val">${avg}%</div><div class="perf-kpi-lbl">${t('સરેરાશ', 'Average')}</div></div>
+                  <div class="perf-kpi-card"><div class="perf-kpi-val">${best}%</div><div class="perf-kpi-lbl">${t('શ્રેષ્ઠ સ્કોર', 'Best Score')}</div></div>
+                  <div class="perf-kpi-card"><div class="perf-kpi-val">${last}%</div><div class="perf-kpi-lbl">${t('છેલ્લો સ્કોર', 'Last Score')}</div></div>
+                </div>
+                <div class="perf-canvas-wrap">
+                  <div style="font-size:0.78rem; font-weight:800; color:#475569; margin-bottom:6px;">${t('તારીખ મુજબ સ્કોર % (Score History)', 'Date vs Score %')}</div>
+                  <canvas id="perf-chart-canvas" width="600" height="210"></canvas>
+                </div>
+              `}
+              ${subAnalysis.rows.length > 0 ? `
+                <div style="margin-top:10px;">
+                  <div style="font-weight:800; font-size:0.9rem; color:#0f172a; margin-bottom:4px;">🎯 ${t('વિષય મુજબ વિશ્લેષણ (Weak / Strong)', 'Subject-wise Analysis')}</div>
+                  <div style="font-size:0.74rem; color:#64748b; margin-bottom:10px;">${t(subAnalysis.basisGu, subAnalysis.basisEn)}</div>
+                  ${subAnalysis.rows.map(r => {
+                    const barColor = r.isWeakCount ? '#f59e0b' : (r.pct >= 70 ? '#16a34a' : (r.pct >= 45 ? '#f59e0b' : '#dc2626'));
+                    return `
+                      <div class="perf-sub-row">
+                        <div class="perf-sub-top"><span>${escapeHtml(r.sub)}</span><span>${escapeHtml(r.label)}</span></div>
+                        <div class="perf-bar-bg"><div class="perf-bar-fill" style="width:${r.pct}%; background:${barColor};"></div></div>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      } catch (_) { return ''; }
+    }
+
+    function drawPerformanceChartSafe() {
+      try {
+        const canvas = document.getElementById('perf-chart-canvas');
+        if (!canvas || !canvas.getContext) return;
+        const attempts = getMergedPerformanceAttempts().slice(-12);
+        if (attempts.length === 0) return;
+        const ctx = canvas.getContext('2d');
+        const W = canvas.width, H = canvas.height;
+        ctx.clearRect(0, 0, W, H);
+        const padL = 38, padR = 16, padT = 18, padB = 34;
+        const plotW = W - padL - padR, plotH = H - padT - padB;
+
+        ctx.strokeStyle = '#cbd5e1';
+        ctx.fillStyle = '#64748b';
+        ctx.font = '11px sans-serif';
+        [0, 25, 50, 75, 100].forEach(val => {
+          const y = padT + plotH - (val / 100) * plotH;
+          ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(W - padR, y); ctx.stroke();
+          ctx.fillText(val + '%', 4, y + 4);
+        });
+
+        const stepX = attempts.length > 1 ? plotW / (attempts.length - 1) : 0;
+        const pts = attempts.map((a, i) => ({
+          x: attempts.length > 1 ? padL + i * stepX : padL + plotW / 2,
+          y: padT + plotH - (a.pct / 100) * plotH,
+          pct: a.pct,
+          lbl: (a.date || '').slice(5) || ('#' + (i + 1))
+        }));
+
+        ctx.strokeStyle = '#2563eb';
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        pts.forEach((p, i) => { if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y); });
+        ctx.stroke();
+
+        pts.forEach(p => {
+          ctx.fillStyle = '#1e3a8a';
+          ctx.beginPath(); ctx.arc(p.x, p.y, 4.5, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#0f172a';
+          ctx.font = 'bold 10px sans-serif';
+          ctx.fillText(p.pct + '%', p.x - 10, p.y - 8);
+          ctx.fillStyle = '#64748b';
+          ctx.font = '10px sans-serif';
+          ctx.fillText(p.lbl, p.x - 14, H - 10);
+        });
+      } catch (_) {}
+    }
+
+    // --- Feature 7: PWA Install Prompt & Guarded Service Worker ---
+    function initPwaSupport() {
+      try {
+        if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) {
+          state.pwaInstalled = true;
+        }
+        window.addEventListener('beforeinstallprompt', (e) => {
+          try {
+            e.preventDefault();
+            state.pwaPromptEvent = e;
+          } catch (_) {}
+        });
+        window.addEventListener('appinstalled', () => {
+          state.pwaInstalled = true;
+          state.pwaPromptEvent = null;
+          if (state.view === 'home') render();
+        });
+        if ('serviceWorker' in navigator && window.location.protocol === 'https:') {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        }
+      } catch (_) {}
+    }
+
+    async function triggerPwaInstall() {
+      try {
+        if (state.pwaInstalled) {
+          showToast(t('ગુજરાત ભરતી પેપર App પહેલેથી Install થયેલ છે.', 'Gujarat Bharti Paper App is already installed.'), 'ok');
+          return;
+        }
+        if (state.pwaPromptEvent && typeof state.pwaPromptEvent.prompt === 'function') {
+          state.pwaPromptEvent.prompt();
+          const res = await state.pwaPromptEvent.userChoice;
+          state.pwaPromptEvent = null;
+          if (res && res.outcome === 'accepted') {
+            state.pwaInstalled = true;
+            render();
+          }
+          return;
+        }
+        state.modal = 'pwa-help';
+        render();
+      } catch (_) {
+        state.modal = 'pwa-help';
+        render();
+      }
+    }
+
+    function renderPwaHelpModal() {
+      return `
+        <div class="modal-backdrop" data-action="close-modal-bg">
+          <div class="modal-box" style="max-width:460px;">
+            <h3>📲 ${t('App Install કરવાની રીત (Install as App)', 'How to Install as App')}</h3>
+            <p style="font-size:0.86rem; color:#334155; line-height:1.5;">
+              <strong>🤖 Android (Chrome):</strong> બ્રાઉઝરના ઉપરના <strong>⋮ Menu</strong> પર ક્લિક કરો → <strong>"Install app"</strong> અથવા <strong>"Add to Home screen"</strong> પસંદ કરો.<br/><br/>
+              <strong>🍎 iPhone / iPad (Safari):</strong> નીચેના <strong>Share (⬆️)</strong> બટન પર ક્લિક કરો → <strong>"Add to Home Screen"</strong> પસંદ કરો → <strong>Add</strong> દબાવો.
+            </p>
+            <div class="modal-actions">
+              <button type="button" class="btn btn-primary" data-action="close-modal">${t('સમજાઈ ગયું', 'Got it')}</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     render();
     initFirebaseIfConfigured();
+    fetchDailyCurrentAffairs();
+    initPwaSupport();
+    setInterval(updateSundayMegaCountdownTick, 1000);
     window.addEventListener('hashchange', applyExamHashRoute);
     fetchBhartiNews();
     const d10OverlayEl = document.getElementById('daily10-overlay');
@@ -5382,6 +6607,8 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
         if (act === 'close') { closeDaily10Overlay(); }
         else if (act === 'retry') {
           if (d10State.mode === 'savedq_retry') openSavedQRetry(state.savedQFilter || 'all');
+          else if (d10State.mode === 'ca_mcq') startCurrentAffairsMcqPractice();
+          else if (String(d10State.mode || '').startsWith('chapter_')) launchQuickPracticeOverlay(d10State.mode, d10State.customTitle, d10State.questions);
           else openDaily10Practice();
         } else if (act === 'opt' && !d10State.answered) {
           const idx = Number(btn.getAttribute('data-idx'));

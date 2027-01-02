@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:14:31.210Z",
+  "updatedAt": "2027-01-02T19:26:01.193Z",
   "papers": [
     {
       "examId": "cce",
@@ -27,6 +27,13 @@
       "date": "2027-01-02",
       "shift": "morning",
       "file": "data/cce/2027-01-02-morning.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "cce",
+      "date": "2027-01-03",
+      "shift": "morning",
+      "file": "data/cce/2027-01-03-morning.json",
       "totalQuestions": 100
     },
     {
@@ -107,6 +114,13 @@
       "totalQuestions": 100
     },
     {
+      "examId": "gram_sevak",
+      "date": "2027-01-03",
+      "shift": "morning",
+      "file": "data/gram_sevak/2027-01-03-morning.json",
+      "totalQuestions": 100
+    },
+    {
       "examId": "gsssb",
       "date": "2026-12-31",
       "shift": "evening",
@@ -146,6 +160,13 @@
       "date": "2027-01-02",
       "shift": "morning",
       "file": "data/gsssb/2027-01-02-morning.json",
+      "totalQuestions": 100
+    },
+    {
+      "examId": "gsssb",
+      "date": "2027-01-03",
+      "shift": "morning",
+      "file": "data/gsssb/2027-01-03-morning.json",
       "totalQuestions": 100
     },
     {
@@ -240,6 +261,13 @@
       "totalQuestions": 100
     },
     {
+      "examId": "other",
+      "date": "2027-01-03",
+      "shift": "morning",
+      "file": "data/other/2027-01-03-morning.json",
+      "totalQuestions": 100
+    },
+    {
       "examId": "psi",
       "date": "2026-12-31",
       "shift": "morning",
@@ -265,6 +293,13 @@
       "date": "2027-01-02",
       "shift": "morning",
       "file": "data/psi/2027-01-02-morning.json",
+      "totalQuestions": 200
+    },
+    {
+      "examId": "psi",
+      "date": "2027-01-03",
+      "shift": "morning",
+      "file": "data/psi/2027-01-03-morning.json",
       "totalQuestions": 200
     },
     {
@@ -303,6 +338,13 @@
       "totalQuestions": 100
     },
     {
+      "examId": "talati",
+      "date": "2027-01-03",
+      "shift": "morning",
+      "file": "data/talati/2027-01-03-morning.json",
+      "totalQuestions": 100
+    },
+    {
       "examId": "tet",
       "date": "2026-12-31",
       "shift": "evening",
@@ -321,6 +363,13 @@
       "date": "2027-01-02",
       "shift": "morning",
       "file": "data/tet/2027-01-02-morning.json",
+      "totalQuestions": 150
+    },
+    {
+      "examId": "tet",
+      "date": "2027-01-03",
+      "shift": "morning",
+      "file": "data/tet/2027-01-03-morning.json",
       "totalQuestions": 150
     }
   ]

@@ -1,0 +1,1177 @@
+{
+ "papers": [
+  {
+   "year": 2026,
+   "title": "Junior Clerk / Account Clerk 2026 (GPSSB Advt 13/2025-26, 18 Feb 2026 Shift 2) — Official Answer Key",
+   "durationMinutes": 60,
+   "totalMarks": 100,
+   "negativeMarking": 0.3,
+   "questions": [
+    {
+     "question": "A, B, C, D, E અને F દરેકે અલગ અલગ ગુણ મેળવ્યા. માત્ર બે જણે D કરતાં વધુ ગુણ મેળવ્યા. D એ A કરતાં વધુ પણ F કરતાં ઓછા ગુણ મેળવ્યા. F એ મહત્તમ ગુણ મેળવ્યા નથી. E એ C કરતાં વધુ પણ A કરતાં ઓછા ગુણ મેળવ્યા. તો તેમાંથી સૌથી વધુ ગુણ કોણે મેળવ્યા?",
+     "options": [
+      "B",
+      "A",
+      "E",
+      "C"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) B",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક ચોક્કસ સાંકેતિક ભાષામાં, A + B નો અર્થ થાય છે કે 'A એ B ના પિતા છે' A - B નો અર્થ થાય છે કે 'A એ B નો પતિ છે' A × B નો અર્થ થાય છે કે 'A એ B ની બહેન છે' A ÷ B નો અર્થ થાય છે કે 'A એ B ની માતા છે' ઉપરોક્તના આધારે, જો 'N - R ÷ K + J × C' હોય તો N નો C સાથે શું સંબંધ છે?",
+     "options": [
+      "ભાઈ",
+      "પિતા",
+      "માતાના પિતા",
+      "પિતાના પિતા"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) પિતાના પિતા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "R એ S નો પતિ છે. S એ L ની માતા છે. L એ K નો ભાઈ છે. K એ T ના પિતા છે. તો R ને T સાથે શું સંબંધ છે?",
+     "options": [
+      "પિતાનો ભાઈ",
+      "પિતાના પિતા",
+      "માતાનો ભાઈ",
+      "પુત્ર"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) પિતાના પિતા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જો સંખ્યા 78562341 ના દરેક એકી અંકમાં 2 ઉમેરવામાં આવે અને દરેક બેકી અંકમાંથી 1 બાદ કરવામાં આવે, તો આ રીતે બનેલી નવી સંખ્યામાં કેટલા અંક એક કરતા વધુ વખત દેખાશે?",
+     "options": [
+      "કોઈ પણ નહીં",
+      "એક",
+      "બે",
+      "ત્રણ"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) ત્રણ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક ચોક્કસ તર્કને અનુસારીને, 44 એ 57 સાથે સંબંધિત છે. એ જ તર્કને અનુસારીને 72 એ 85 સાથે સંબંધિત છે. તો સમાન તર્કને અનુસારીને 53 નીચેનામાંથી કોની સાથે સંબંધિત છે? (નોંધ: સંખ્યાઓને તેમના ઘટક અંકોમાં અલગ કર્યા વિના, પૂર્ણ સંખ્યાઓ પર ક્રિયાઓ કરવાની છે. દા.ત. 13 લઈએ – તો 13 પર સરવાળો/ બાદબાકી/ ગુણાકાર વગેરે ક્રિયાઓ કરી શકાય. 13 ને 1 અને 3 માં અલગ કરીને ત્યારબાદ 1 અને 3 પર ગાણિતિક ક્રિયાઓ કરવાની છૂટ નથી.)",
+     "options": [
+      "66",
+      "65",
+      "69",
+      "63"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) 66",
+     "subject": "PYQ"
+    },
+    {
+     "question": "માનવ ધર્મ સભાની સ્થાપના ગુજરાતના કયા શહેરમાં થઈ હતી?",
+     "options": [
+      "અમદાવાદ",
+      "સુરત",
+      "બરોડા",
+      "ગાંધીનગર"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સુરત",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કોણ આર્ય સમાજના સ્થાપક હતા?",
+     "options": [
+      "સ્વામી વિવેકાનંદ",
+      "સ્વામી શિવાનંદ",
+      "સ્વામી દયાનંદ સરસ્વતી",
+      "સ્વામી શ્રદ્ધાનંદ"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) સ્વામી દયાનંદ સરસ્વતી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સર સૈયદ અહેમદ ખાનના નેતૃત્વમાં શરૂ કરાયેલ અલીગઢ ચળવળનો મુખ્ય ઉદ્દેેશ્ય શું હતો?",
+     "options": [
+      "મુસ્લિમોમાં પશ્ચિ મી શિક્ષણનો પ્રચાર",
+      "પ્રાચીન હિન્દુ દર્શનને પુનર્જીવિત કરવા",
+      "સશસ્ત્ર સંઘર્ષ દ્વારા બ્રિ ટિશ શાસનનો વિરોધ કરવો.",
+      "સંસ્કૃત શીખવા માટે પ્રોત્સાહન આપવું"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) મુસ્લિમોમાં પશ્ચિ મી શિક્ષણનો પ્રચાર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "\"ભારતના લોખંડી પુરુષ\" તરીકે કોણ પ્રખ્યાત છે?",
+     "options": [
+      "જવાહરલાલ નહેરુ",
+      "મહાત્મા ગાંધી",
+      "સરદાર વલ્લભભાઈ પટેલ",
+      "રાજેન્દ્ર પ્રસાદ"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) સરદાર વલ્લભભાઈ પટેલ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં પ્રેમના પ્રતીક તરીકે ઓળખાતું નીચેનામાંથી કયું સ્મારક યુનેસ્કો વર્લ્ડ હેરિટેજ સાઇટ છે?",
+     "options": [
+      "લાલ કિલ્લો",
+      "કુતુબ મીનાર",
+      "તાજમહેલ",
+      "ચારમીનાર"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) તાજમહેલ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જૈન ધર્મના સ્થાપક કોને માનવામાં આવે છે?",
+     "options": [
+      "વર્ધમાન મહાવીર",
+      "ગૌતમ બુદ્ધ",
+      "જરથુસ્ત્ર",
+      "દયાનંદ સરસ્વતી"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) વર્ધમાન મહાવીર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેની નદીઓમાંથી કઈ નદી સૂર્ય મંદિરની નજીક વહે છે, જ્યાંાં ગુજરાતનો મોઢેરા નૃત્ય મહોત્સવ યોજાય છે?",
+     "options": [
+      "સાબરમતી નદી",
+      "પુષ્પાવતી નદી",
+      "વાત્રક નદી",
+      "નર્મદા નદી"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) પુષ્પાવતી નદી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "800થી વધુ જૈન મંદિરો માટે જાણીતા પાલિતાણા મંદિરો ગુજરાતમાં કઈ ટેકરી પર આવેલા છે?",
+     "options": [
+      "પાવાગઢ ટેકરી",
+      "શત્રુંજય ટેકરી",
+      "ગિરનાર ટેકરી",
+      "માંડવી ટેકરી"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) શત્રુંજય ટેકરી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ઉત્તરીય ગોળાર્ધમાં કઈ ઘટના ઉનાળાની શરૂઆતનો સંકેત આપે છે?",
+     "options": [
+      "પાનખર સંપાત (Autumnal Equinox)",
+      "વસંત સંપાત (Vernal Equinox)",
+      "ગ્રીષ્મ અયનકાળ (Summer Solstice)",
+      "શિયાળુ અયનકાળ (Winter Solstice)"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) ગ્રીષ્મ અયનકાળ (Summer Solstice)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કયો દરિયાકાંઠો વિસ્તાર (region) ચિલિકા તળાવ માટે જાણીતો છે?",
+     "options": [
+      "ગુજરાતનો દરિયાકિનારો",
+      "કોંકણનો દરિયાકિનારો",
+      "ઓડિશાનો દરિયાકિનારો",
+      "માલાબારનો દરિયાકિનારો"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) ઓડિશાનો દરિયાકિનારો",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનીમાંથી કઈ નદી ગુજરાતમાંથી વહેતી નથી?",
+     "options": [
+      "હિરની",
+      "કપિલા",
+      "ઓઝાત",
+      "ગોદાવરી"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) ગોદાવરી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "દ્રોણાચાર્ય પુરસ્કાર નીચેની કઈ શ્રેણીની વ્યક્તિ ઓને આપવામાં આવે છે?",
+     "options": [
+      "રમતવીરો",
+      "રમતગમતના કોચ",
+      "રમતગમતના પત્રકારો",
+      "રમતગમતના સંચાલકો"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) રમતગમતના કોચ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "અર્જુન પુરસ્કાર નીચેની કઈ શ્રેણીમાં શ્રેષ્ઠતા માટે આપવામાં આવે છે?",
+     "options": [
+      "વિદ્વાનો (Academics)",
+      "રમતગમત (Sports)",
+      "સમાજ સેવા (Social service)",
+      "સાહિત્ય (Literature)"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) રમતગમત (Sports)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ઓલિમ્પિકમાં વ્યક્તિ ગત સ્પર્ધા (ઈવેન્ટ) માં ચંદ્રક (મેડલ) જીતનાર પ્રથમ ભારતીય કોણ હતા?",
+     "options": [
+      "ધ્યાનચંદ",
+      "કે. ડી. જાધવ",
+      "મિલ્ખા સિંંઘ",
+      "સુશીલ કુમાર"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) કે. ડી. જાધવ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કોણ બે ઓલિમ્પિક મેડલ જીતનાર પ્રથમ ભારતીય મહિલા બની?",
+     "options": [
+      "સાયના નેહવાલ",
+      "પી. વી. સિંંધુ",
+      "મેરી કોમ",
+      "સાક્ષી મલિક"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) પી. વી. સિંંધુ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગેરકાયદેસર રીતે અટકાયતમાં લેવાયેલી વ્યક્તિ ને મુક્ત કરવા માટે ભારતીય અદાલત દ્વારા નીચેનીમાંથી કઈ રિટ (writs) જારી કરવામાં આવે છે?",
+     "options": [
+      "મેન્ડમસ (Mandamus)",
+      "હેબિયસ કોર્પસ (Habeas Corpus)",
+      "સર્ટીઓરારી (Certiorari)",
+      "ક્વોો વોરંટી (Quo Warranto)"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) હેબિયસ કોર્પસ (Habeas Corpus)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયા કેસમાં સુપ્રીમ કોર્ટે જાહેર કર્યું કે પ્રસ્તાવના (Preamble) નો ઉપયોગ ચોક્કસ બંધારણીય જોગવાઈઓને ઓવરરાઇડ કરવા માટે થઈ શકતો નથી?",
+     "options": [
+      "બરુબારી યુનિયન કેસ (1960)",
+      "કેશવાનંદ ભારતી કેસ (1973)",
+      "મિનર્વા મિલ્સ કેસ (1980)",
+      "ગોલકનાથ કેસ (1967)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) બરુબારી યુનિયન કેસ (1960)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં ન્યાયિક સક્રિયતાને નીચેની કઈ પદ્ધતિઓ દ્વારા પ્રાધાન્ય મળ્યું?",
+     "options": [
+      "સલાહકારી મંતવ્યો",
+      "જાહેર હિતની અરજીઓ (PILs)",
+      "ન્યાયિક નિમણૂકો",
+      "વટહુકમ બનાવવાની સત્તાઓ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) જાહેર હિતની અરજીઓ (PILs)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં પ્રથમ વર્ગના ન્યાયિક મેજિસ્ટ્રેેટને મહત્તમ કેટલા વર્ષની સજા ફટકારવાનો અધિકાર છે?",
+     "options": [
+      "1 વર્ષ",
+      "3 વર્ષ",
+      "5 વર્ષ",
+      "7 વર્ષ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) 3 વર્ષ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતીય બંધારણના નીચેનામાંથી કયા અનુચ્છેદ હેઠળ પર્યાવરણનું રક્ષણ અને સુધારણા અને જંગલોનું સંરક્ષણ પૂરું પાડવામાં આવ્યું છે?",
+     "options": [
+      "અનુચ્છેદ 47",
+      "અનુચ્છેદ 48A",
+      "અનુચ્છેદ 49",
+      "અનુચ્છેદ 50"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) અનુચ્છેદ 48A",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં પંચાયતી રાજ પ્રણાલીને કયા બંધારણીય સુધારા દ્વારા બંધારણીય દરજ્જોો આપવામાં આવ્યો?",
+     "options": [
+      "42મો સુધારા અધિનિયમ, 1976",
+      "44મો સુધારા અધિનિયમ, 1978",
+      "73મો સુધારા અધિનિયમ, 1992",
+      "74મો સુધારા અધિનિયમ, 1992"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) 73મો સુધારા અધિનિયમ, 1992",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતીય બંધારણનો કયો ભાગ પંચાયતી રાજ વ્યવસ્થા સાથે સંબંધિત છે?",
+     "options": [
+      "ભાગ VIII",
+      "ભાગ IX",
+      "ભાગ IX-A",
+      "ભાગ X"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ભાગ IX",
+     "subject": "PYQ"
+    },
+    {
+     "question": "બંધારણની કઈ અનુસૂચીમાં પંચાયતોની કાર્યાત્મક યાદી (લિસ્ટ) છે?",
+     "options": [
+      "નવમી અનુસૂચી",
+      "દશમી અનુસૂચી",
+      "અગિયારમી અનુસૂચી",
+      "બારમી અનુસૂચિ"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) અગિયારમી અનુસૂચી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયો વિષય ભારતીય બંધારણની અગિયારમી અનુસૂચિ હેઠળ સૂચિબદ્ધ 29 વિષયોમાંથી એક નથી?",
+     "options": [
+      "કૃષિ અને જમીન સુધારા",
+      "આરોગ્ય અને સ્વચ્છતા",
+      "અવકાશ સંશોધન",
+      "મહિલા અને બાળ વિકાસ"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) અવકાશ સંશોધન",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં, પંચાયતી રાજ મંત્રાલય મુખ્યત્વે નીચેનામાંથી કયા ક્ષેત્રો પર ધ્યાન કેન્દ્રિ ત કરે છે?",
+     "options": [
+      "શહેરી વિકાસ",
+      "ગ્રામીણ રોજગાર યોજનાઓ",
+      "વિકેન્દ્રીકરણ અને સ્થાનિક શાસન",
+      "કૃષિ સુધારા"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) વિકેન્દ્રીકરણ અને સ્થાનિક શાસન",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નમો લક્ષ્મી યોજના (Namo Lakshmi Yojana) મુખ્યત્વે નાણાકીય સહાય અને સપોર્ટ માટે લાભાર્થીઓના કયા જૂથને લક્ષ્ય બનાવે છે?",
+     "options": [
+      "ધોરણ 9થી 12માં ભણતી છોકરીઓ",
+      "ધોરણ 6 થી 8માં ભણતી છોકરીઓ",
+      "કોલેજોમાં ઉચ્ચ શિક્ષણ મેળવનાર મહિલાઓ",
+      "કૌશલ્ય વિકાસ તાલીમ કાર્યક્રમોમાં નોંધણી કરાવેલ મહિલાઓ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ધોરણ 9થી 12માં ભણતી છોકરીઓ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગુજરાત સરકારની નીચેની કઈ યોજના મહિલા ઉદ્યોગસાહસિકોને નાના વ્યવસાયો શરૂ કરવા અથવા વિસ્તરણ કરવા માટે તાલીમ અને કૌશલ્ય વિકાસ સહાય સાથે કોલેટરલ (ગીરો મિલકત) વિના ₹1 લાખ સુધીની વ્યાજમુક્ત લોન પૂરી પાડે છે?",
+     "options": [
+      "મુખ્યમંત્રી મહિલા ઉત્કર્ષ યોજના",
+      "ગુજરાત મહિલા ઉદ્યોગ સહાય મિશન",
+      "સક્ષમ નારી લઘુ ધિરાણ પહેલ",
+      "સ્ત્રી શક્તિ આર્થિક સશક્તિ કરણ યોજના"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) મુખ્યમંત્રી મહિલા ઉત્કર્ષ યોજના",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગુજરાત સરકારની કઈ યોજના પસંદગીની ગ્રાન્ટ-ઇન-એઇડ (અનુદાનિત) માધ્યમિક અને ઉચ્ચતર માધ્યમિક શાળાઓને તેમની માળખાકીય સુવિધાઓ વધારવા માટે 80:20 ના ગુણોત્તરમાં નાણાકીય સહાય પૂરી પાડે છે?",
+     "options": [
+      "મિશન સ્કૂલ ઓફ એક્સેલન્સ 2.0",
+      "ગુજરાત શિક્ષણ સહાય યોજના",
+      "શાળા માળખાગત સુવિધાઓ અપગ્રેડેશન મિશન",
+      "ગ્રાન્ટ-ઇન-એઇડ આધુનિકીકરણ કાર્યક્રમ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) મિશન સ્કૂલ ઓફ એક્સેલન્સ 2.0",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગુજરાત સરકારના કૃષિ, ખેડૂત કલ્યાણ અને સહકાર વિભાગ દ્વારા અમલમાં મુકવામાં આવેલી નીચેની યોજનાઓમાંથી કઈ યોજના ગૌશાળાઓ અને પાંજરાપોળોને ટેકો આપીને ગીર અને કાંકરેજ જેવી સ્વદેશી ગાયની જાતિઓના સંરક્ષણ અને પ્રોત્સાહન પર ધ્યાન કેન્દ્રિ ત કરે છે?",
+     "options": [
+      "ગૌશાળા/પંજરાપોલના ઉન્નતીકરણ માટેની યોજના",
+      "સ્વદેશી પશુ સંરક્ષણ મિશન",
+      "ગીર-કાંકરેજ ગાય વિકાસ કાર્યક્રમ",
+      "ગૌ સંવર્ધન અને પંચગવ્ય પ્રોત્સાહન યોજના"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ગૌશાળા/પંજરાપોલના ઉન્નતીકરણ માટેની યોજના",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતની બીજી પંચવર્ષીય યોજના (1956–1961) માં નીચેનામાંથી કયા ક્ષેત્ર પર મુખ્ય ધ્યાન કેન્દ્રિ ત કરવામાં આવ્યું હતું?",
+     "options": [
+      "કૃષિ વિકાસ અને ગ્રામીણ વિકાસ",
+      "ઔદ્યોગિક વિસ્તરણ અને ભારે ઉદ્યોગો",
+      "શૈક્ષણિક સુધારા અને સાક્ષરતા કાર્યક્રમો",
+      "પરિવહન અને સંચાર નેટવર્ક"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ઔદ્યોગિક વિસ્તરણ અને ભારે ઉદ્યોગો",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સરકારી બજેટના સંદર્ભમાં, ફ્રીી રાઈડર્સ (free-riders) એ ___________ તેઓ છે",
+     "options": [
+      "જે લોકો સરેરાશ કરદાતા કરતા વધુ કર ચૂકવે છે",
+      "જે લોકો જાહેર વસ્તુઓ અને સેવાઓનો ઉપયોગ તેમના માટે ચૂકવણી કર્યા વિના કરે છે",
+      "સરકારી કર્મચારીઓ જે જાહેર વસ્તુઓ અને સેવાઓ પૂરી પાડે છે",
+      "જે નાગરિકો કોઈપણ જાહેર સુવિધાનો ઉપયોગ કરવા માંગતા નથી"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) જે લોકો જાહેર વસ્તુઓ અને સેવાઓનો ઉપયોગ તેમના માટે ચૂકવણી કર્યા વિના કરે છે",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં નાણાકીય નીતિઓના અમલીકરણ માટે નીચેનામાંથી કોણ જવાબદાર છે?",
+     "options": [
+      "નાણાં મંત્રાલય, ભારત સરકાર",
+      "ભારતીય રિઝર્વ બેંક (RBI)",
+      "નેશનલ ઇન્સ્ટ િટ્યુુશન ફોર ટ્રાાન્સફોર્મિંગ ઇન્ડિયા (નીતિ આયોગ)",
+      "ભારતના નાણાપ્રધાન"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ભારતીય રિઝર્વ બેંક (RBI)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગ્રામીણ વિસ્તારોમાં પ્રાથમિક આરોગ્ય સંભાળ પૂરી પાડનાર પ્રથમ વ્યક્તિ નીચેનામાંથી કોણ છે?",
+     "options": [
+      "નિષ્ણાત ડૉક્ટર",
+      "સહાયક નર્સિંગ મિડવાઇફ (Midwife) (ANM)",
+      "ફાર્માસિસ્ટ",
+      "સર્જન"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સહાયક નર્સિંગ મિડવાઇફ (Midwife) (ANM)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "તમારા ઓનલાઈન એકાઉન્ટ્સ અને ઉપકરણો માટે મજબૂત પાસવર્ડ (strong password) બનાવવાનો અને તેનો ઉપયોગ કરવાનો મુખ્ય હેતુ શું છે?",
+     "options": [
+      "કમ્પ્યુટરની મેમરીને મોટી બનાવવા માટે",
+      "ઓપરેટિંંગ સિસ્ટમને આપમેળે અપડેટ કરવા માટે",
+      "સ્ક્રીન ડિસ્પ્લેનો રંગ બદલવા માટે",
+      "અનધિકૃત વપરાશકર્તાઓ (prevent unauthorized) ને તમારા એકાઉન્ટને ઍક્સેસ કરવાથી રોકવા માટે."
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) અનધિકૃત વપરાશકર્તાઓ (prevent unauthorized) ને તમારા એકાઉન્ટને ઍક્સેસ કરવાથી રોકવા માટે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયું સાયબર સુરક્ષાના સિદ્ધાંતનું ઉલ્લંઘન કરતી અનએથીકલ પ્રવૃત્તિ (unethical activity) નું ઉદાહરણ છે?",
+     "options": [
+      "ગેરકાયદેસર રીતે કોપિરાઇટ ધરાવતી ફિલ્મો ડાઉનલોડ કરવી",
+      "લાઇસન્સ પ્રાપ્ત વર્ડ પ્રોસેસરનો ઉપયોગ કરવો",
+      "તમારા ઓપરેટિંંગ સિસ્ટમ સોફ્ટવેરને અપડેટ કરવા.",
+      "પેન ડ્રાાઇવમાં મહત્વપૂર્ણ ડેટાનો બેકઅપ લેવો."
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ગેરકાયદેસર રીતે કોપિરાઇટ ધરાવતી ફિલ્મો ડાઉનલોડ કરવી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ઓઝોન સ્તર પૃથ્વી પરની જીવસૃષ્ટિને સૂર્યના હાનિકારક ___________ થી રક્ષણ આપે છે.",
+     "options": [
+      "અલ્ટ્રાાવાયોલેટ કિરણો",
+      "રેડિયો તરંગો",
+      "ન્યુક્લિયર વિકિરણ",
+      "ઉષ્મિય ઊર્જા"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) અલ્ટ્રાાવાયોલેટ કિરણો",
+     "subject": "PYQ"
+    },
+    {
+     "question": "બાયોગેસ ટેક્નોલોજીના ઉપયોગથી કઈ રીતે લેન્ડફિલ કચરો (landfill waste) ઘટાડીને પર્યાવરણીય રક્ષણમાં મદદ મળે છે?",
+     "options": [
+      "તે બિન-જૈવવિઘટનક્ષમ પ્લાસ્ટિકને દૂર કરે છે.",
+      "તે લેન્ડફિલ વિસ્તાર (area)માં વધારો કરે છે.",
+      "તે કાર્બનિક કચરાને ઊર્જા અને ખાતર (fertilizer)માં રૂપાંતરિત કરે છે.",
+      "તે તમામ પ્રકારનો કચરો બાળે છે."
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) તે કાર્બનિક કચરાને ઊર્જા અને ખાતર (fertilizer)માં રૂપાંતરિત કરે છે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "વન અને વન્યજીવન સંરક્ષણનો મુખ્ય ધ્યેય શું છે?",
+     "options": [
+      "કુદરતી રહેઠાણો અને પ્રજાતિઓનું રક્ષણ કરવું",
+      "શહેરી વિકાસ વધારવો",
+      "શિકાર પ્રવૃત્તિઓને પ્રોત્સાહન આપવું",
+      "ખેતી માટે જમીન સાફ (clear) કરવી"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) કુદરતી રહેઠાણો અને પ્રજાતિઓનું રક્ષણ કરવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "પોષણ, ટકાઉ સોર્સિંગ અને ફૂડ-સિસ્ટમ ટ્રાાન્સફોર્મેશનમાં ઉત્કૃષ્ટ પ્રયાસો બદલ વર્લ્ડ ફૂડ પ્રાઇઝ ફાઉન્ડેશન દ્વારા કયા ભારતીય રસોઇયાને 2025 ના ટોચના કૃષિ-ખાદ્ય પ્રણેતા તરીકે સન્માનિત કરવામાં આવ્યા હતા?",
+     "options": [
+      "પ્રતીક સાધુ",
+      "સંજીવ કપૂર",
+      "હિમાંશુ સૈની",
+      "ગૌરવ ખન્ના"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સંજીવ કપૂર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કઈ ભારતીય મહિલા ક્રિકેટર ICC મહિલા વર્લ્ડ કપ 2025 માં બીજા ક્રમે સૌથી વધુ રન બનાવનાર ખેલાડી છે?",
+     "options": [
+      "જેમિમા રોડ્રિગ્સ",
+      "સ્મૃતિ મંધાના",
+      "પ્રતીકા રાવલ",
+      "હરલીન દેઓલ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સ્મૃતિ મંધાના",
+     "subject": "PYQ"
+    },
+    {
+     "question": "શેરી ગરબા (SHERI GARBA) (શ્રેષ્ઠ નવરાત્રિ ગરબા 2025) ની ઉજવણી ગુજરાતના કયા શહેરમાં કરવામાં આવી હતી?",
+     "options": [
+      "રાજકોટ",
+      "જૂનાગઢ",
+      "અમદાવાદ",
+      "વડોદરા"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) અમદાવાદ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગુજરાત વિધાનસભામાં ગુજરાત ગુડ્સ એન્ડ સર્વિસ ટેક્સ (બીજો સુધારો) બિલ, 2025 ક્યારે રજૂ કરવામાં આવ્યું હતું?",
+     "options": [
+      "1 ઓગસ્ટ, 2025",
+      "12 ઓગસ્ટ, 2025",
+      "1 સપ્ટેમ્બર, 2025",
+      "8 સપ્ટેમ્બર, 2025"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) 8 સપ્ટેમ્બર, 2025",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ઓક્ટોબર 2025 માં, નીચેનામાંથી કયો દેશ દક્ષિણપૂર્વ એશિયન રાષ્ટ્રોોના સંગઠન (ASEAN) ના 11મો સભ્ય બન્યો છે?",
+     "options": [
+      "પાપુઆ ન્યૂ ગિની (Papua New Guinea)",
+      "પૂર્વ તિમોર (East Timor)",
+      "શ્રીલંકા (Sri Lanka)",
+      "ભૂતાન (Bhutan)"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) પૂર્વ તિમોર (East Timor)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સાચી જોડણી શોધો",
+     "options": [
+      "અનુકરણ",
+      "અતીરેક",
+      "કીશોર",
+      "નિધી"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) અનુકરણ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સાચી જોડણીવાળો શબ્દ શોધો.",
+     "options": [
+      "નીતી",
+      "નીતિ",
+      "નિતી",
+      "નિતિ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) નીતિ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "' બજારભાવ ' - સમાસનો વિગ્રહ શોધો.",
+     "options": [
+      "બજારની ભાવ",
+      "બજાર અને ભાવ",
+      "બજારનો ભાવ",
+      "બજાર ભાવનો સમૂહ"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) બજારનો ભાવ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "આપેલા શબ્દનો વિરુદ્ધાર્થી શોધો સૂર્યોદય",
+     "options": [
+      "પ્રભાત",
+      "પરોઢ",
+      "કિરણો",
+      "સૂર્યાસ્ત"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) સૂર્યાસ્ત",
+     "subject": "PYQ"
+    },
+    {
+     "question": "આપેલા શબ્દનો વિરુદ્ધાર્થી શોધો અન્યાય",
+     "options": [
+      "ન્યાય",
+      "અનીતિ",
+      "અધર્મ",
+      "અવ્યવસ્થા"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ન્યાય",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કહેવતનો અર્થ શોધો કણ કણ કરતાં મણ થાય",
+     "options": [
+      "કણ કણમાં ભગવાન હોય",
+      "કણની કિંંમત કરવી",
+      "કણ અને મણ સરખાં રાખવા",
+      "ત્રેવડથી બચત થાય"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) ત્રેવડથી બચત થાય",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ કહેવતનો સાચા અર્થવાળો વિકલ્પ પસંદ કરો. ઊગતા સૂરજને સૌ પૂજે.",
+     "options": [
+      "ચડતીમાં હોય તેને સહુ આવકારે.",
+      "સૂરજની જળ ચઢાવવું",
+      "સૂરજ ઊગે ત્યારે જાગવું",
+      "પરિસ્થિતિમાં પરિવર્તન આવવું"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ચડતીમાં હોય તેને સહુ આવકારે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ શબ્દનો સમાસનો પ્રકાર ઓળખાવો હિતેચ્છુ",
+     "options": [
+      "ઉપપદ સમાસ",
+      "કર્મધારય સમાસ",
+      "દ્વંદ્વ સમાસ",
+      "તત્પુરુષ સમાસ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઉપપદ સમાસ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ શબ્દનો સમાનાર્થી શોધો તિમિર",
+     "options": [
+      "સમીર",
+      "ખમીર",
+      "ઝમીર",
+      "અંધકાર"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) અંધકાર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કાશીમાએ કામ કાઢયું - અલંકાર ઓળખાવો",
+     "options": [
+      "યમક અલંકાર",
+      "વર્ણાનુપ્રાસ",
+      "શબ્દાનુપ્રાસ",
+      "અત્યાંનુપ્રાશ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) વર્ણાનુપ્રાસ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "દમયંતિનું વદન ચંદ્ર જેવુ સુંદર છે - અલંકાર ઓળખાવો",
+     "options": [
+      "ઉત્પ્રેક્ષા",
+      "ઉપમા",
+      "અનન્વય",
+      "વ્યતિરેક"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ઉપમા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સાચું વાક્ય શોધો",
+     "options": [
+      "ગામમાં એક શકભાજીવાળો ફેરિયો આવ્યો.",
+      "ગામમાં શાકભાજીવાળો એક ફેરિયો આવ્યો.",
+      "શકભાજીવાળો એક ફેરિયો ગામમાં આયો",
+      "એક ફેરિયો શકભાજીવાળો ગામમાં આવ્યો"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ગામમાં શાકભાજીવાળો એક ફેરિયો આવ્યો.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સાચું વાક્ય શોધો",
+     "options": [
+      "લોઢું ગરમ હોય ત્યારે તે તરત ટીપવું જોઈએ",
+      "લોઢું ગરમ હોઈ ત્યારે તે તરત ટીપવું જોઈએ .",
+      "લોઢું ગરમ હોઇ ત્યારે તે તરત ટીપવું જોએ .",
+      "લોઢું ગરમ હોય ત્યારે તે ટીપવું તરત જોઈએ ."
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) લોઢું ગરમ હોય ત્યારે તે તરત ટીપવું જોઈએ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "અલંકાર ઓળખો તરલ તરણી સમી સરલ તરતી",
+     "options": [
+      "ઉપમા",
+      "રૂપક",
+      "દીપક",
+      "સજીવારોપણ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઉપમા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જાગને જાદવા કૃષ્ણ ગોવાળિયા તુજ વિના ધેનમાં કોણ જાશે ? - છંદ ઓળખવો",
+     "options": [
+      "હરિગીત",
+      "ઝૂલણા",
+      "ચોપાઈ",
+      "દોહરો"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ઝૂલણા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "મહા+ઉદય - સંધિનું સાચું જોડાણ શોધો",
+     "options": [
+      "મહાઊદય",
+      "મહોદય",
+      "મહાઉદય",
+      "મહાદય"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) મહોદય",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જળ+આશય -સંધિનું જોડાણ શોધો",
+     "options": [
+      "જળાશય",
+      "જળઆશય",
+      "જળઆસય",
+      "જળાસય"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) જળાશય",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નવોઢા - શબ્દનું સંધિ વિગ્રહ શોધો",
+     "options": [
+      "નવ+ઊઢા",
+      "નવ+ઉઢા",
+      "નવ+ઓઢા",
+      "નવ+એઢા"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) નવ+ઊઢા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નારીશ્વર -શબ્દનું સાચું સંધિ વિગહ શોધો",
+     "options": [
+      "નારી+ ઈશ્વર",
+      "નારી+ઈસ્વર",
+      "નારી+શ્વરી",
+      "નારી+શ્વર"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) નારી+ ઈશ્વર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલા વ્યંજન સંધિ છોડો સંચય",
+     "options": [
+      "સમ્ + ચય",
+      "ષમ + ચય",
+      "સ્ન્ + ચય",
+      "સં + ચય્"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) સમ્ + ચય",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the most appropriate option to fill in the blank. The teacher explained that ___ Earth revolves around ___ Sun due to gravitational force.",
+     "options": [
+      "the, the",
+      "a, the",
+      "the, a",
+      "a, a"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) the, the",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the most appropriate option to fill in the blank. During the trip, we visited ___ Shanti-Krishna Museum that showcased ancient coins from various civilizations.",
+     "options": [
+      "no article",
+      "a",
+      "an",
+      "the"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) the",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the most appropriate option to fill in the blank. The Indian Women's Cricket coach praised the team for their _____ effort during the final match.",
+     "options": [
+      "remark",
+      "remarkably",
+      "remarkable",
+      "remarking"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) remarkable",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the most appropriate option to fill in the blank. The hockey coach advised the players to focus ____ improving their footwork during practice.",
+     "options": [
+      "into",
+      "on",
+      "beyond",
+      "against"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) on",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the most appropriate option to fill in the blank. The principal _____ the students to maintain discipline during the annual function.",
+     "options": [
+      "advising",
+      "advise",
+      "advised",
+      "advice"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) advised",
+     "subject": "PYQ"
+    },
+    {
+     "question": "In the given question, a statement is divided into different segments. The first segment is fixed. Rearrange the other segments to form a coherent statement. Humans may come up / forces outside of our control (P) / determine whether they fail or succeed (Q) /, but ultimately (R) /with a number of ambitious ideas (S)",
+     "options": [
+      "SRPQ",
+      "PQRS",
+      "SPRQ",
+      "RQSP"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) SRPQ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "In the given question, a statement divided into different segments is provided. Rearrange all the segments to form a coherent statement. but this is more like (P) / building castles in the sky (Q) / establish a human habitation on Mars (R) / some people want to (S)",
+     "options": [
+      "RSPQ",
+      "PQRS",
+      "QRSP",
+      "SRPQ"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) SRPQ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "In the question given below, out of four alternatives, choose the one that can be substituted for the given group of words. Happening every second year",
+     "options": [
+      "Annual",
+      "Biannual",
+      "Biennial",
+      "Decade"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) Biennial",
+     "subject": "PYQ"
+    },
+    {
+     "question": "In the question given below, out of four alternatives, choose the one that can be substituted for the highlighted phrase. Her attitude and behaviour show she is a self-centred person.",
+     "options": [
+      "an egoist",
+      "an eccentric person",
+      "an optimist",
+      "a selfless person"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) an egoist",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Which of the following is the correct direct form of the given indirect sentence? Robert says that he has not made a mistake.",
+     "options": [
+      "Robert said, “I had not made a mistake.”",
+      "Robert said, “I have not made any mistake.”",
+      "Robert says, “I did not make a mistake.”",
+      "Robert says, “I have not made a mistake.”"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) Robert says, “I have not made a mistake.”",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Identify the error in the given sentence and select the option that rectifies it. He will works out in the gym at 7 AM tomorrow.",
+     "options": [
+      "He will worked out in the gym at 7 AM tomorrow.",
+      "He will be working out in the gym at 7 AM tomorrow.",
+      "He will have worked out in the gym at 7 AM tomorrow.",
+      "He will be work out in the gym at 7 AM tomorrow."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) He will be working out in the gym at 7 AM tomorrow.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Change the sentence from active voice to passive voice Will you give a dance performance?",
+     "options": [
+      "Is a dance performance given by you?",
+      "Was a dance performance given by you?",
+      "Will a dance performance be given by you?",
+      "Has a dance performance been given by you?"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) Will a dance performance be given by you?",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the wrongly spelt word.",
+     "options": [
+      "Course",
+      "Humorous",
+      "Attempt",
+      "Patrioot"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) Patrioot",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the wrongly spelt word.",
+     "options": [
+      "Thrive",
+      "Culmination",
+      "Magnificant",
+      "Imaginary"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) Magnificant",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the word that is opposite in meaning to the highlighted word. In that country, people wear strange clothes.",
+     "options": [
+      "rare",
+      "ordinary",
+      "good",
+      "bad"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ordinary",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the word that is closest in meaning to the highlighted word. There was a momentous moment in the cricket match.",
+     "options": [
+      "Important",
+      "Insignificant",
+      "Sudden",
+      "Abrupt"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) Important",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the word that is closest in meaning to the highlighted word. The dessert served at the party was absolutely delectable.",
+     "options": [
+      "Tasteless",
+      "Delicious",
+      "Ordinary",
+      "Bitter"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) Delicious",
+     "subject": "PYQ"
+    },
+    {
+     "question": "A statement is given below. You are required to replace the highlighted text with the correct idiom given in the options. The new manager wanted to dominate everyone, but he couldn't.",
+     "options": [
+      "to rule the roost",
+      "to show a clean pair of heels",
+      "to spill the beans",
+      "to change the game"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) to rule the roost",
+     "subject": "PYQ"
+    },
+    {
+     "question": "In the following question, a statement is given with highlighted text. You are required to replace the text with the correct proverb given in the options. Rina decided to participate in the singing competition, believing that everyone gets at least one chance to prove themselves.",
+     "options": [
+      "every cloud has a silver lining",
+      "actions speak louder than words",
+      "all that glitters is not gold",
+      "fortune knocks once at every man’s door"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) fortune knocks once at every man’s door",
+     "subject": "PYQ"
+    },
+    {
+     "question": "In the following question, a statement is given with highlighted text. You are required to select the correct proverb to match the situation. After losing the match, Rahul complained that his bat was old and the field was uneven, instead of accepting his mistakes.",
+     "options": [
+      "A poor workman always blames his tools",
+      "Practice makes a man perfect",
+      "Failure is the stepping stone to success",
+      "Rome was not built in a day"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) A poor workman always blames his tools",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક દુકાન બે પેકમાં પેન્સિલો વેચે છે. પેક A માં 4 પેન્સિલો છે, દરેક ₹10 માં. પેક B માં 6 પેન્સિલો છે, દરેક ₹5 માં. તો દરેક પેન્સિલની સરેરાશ ભારિત કિંંમત કેટલી છે?",
+     "options": [
+      "₹6",
+      "₹7",
+      "₹8",
+      "₹9"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ₹7",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક માણસે 2 વર્ષ માટે વાર્ષિક 8% ના સાદા વ્યાજના દરે ₹52000 નું રોકાણ કર્યું છે.તો 2 વર્ષ પછી તેને મળનારી રકમ (₹ માં) શોધો.",
+     "options": [
+      "60320",
+      "8320",
+      "61320",
+      "9320"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) 60320",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જો 5 પેનની કિંંમત ₹100 હોય, તો 3 પેનની કિંંમત કેટલી થશે?",
+     "options": [
+      "₹20",
+      "₹60",
+      "₹40",
+      "₹100"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ₹60",
+     "subject": "PYQ"
+    },
+    {
+     "question": "મૂલ્યાંકન કરો: 30 × 7 ÷ (8 - 3)",
+     "options": [
+      "42",
+      "41",
+      "43",
+      "44"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) 42",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક ટેબલની કિંંમત ₹2,000 છે. તેની કિંંમતમાં પહેલા 10% ઘટાડો કરવામાં આવે છે અને પછી 10% વધારો કરવામાં આવે છે. અંતિમ કિંંમત કેટલી થશે?",
+     "options": [
+      "₹1,800",
+      "₹1,900",
+      "₹1,980",
+      "₹1,890"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) ₹1,980",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક દુકાનદાર એક વસ્તુની છાપેલી કિંંમત (₹1000) પર 15 % નું ટ્રેેડ ડિસ્કાઉન્ટ અને 10 % નું સ્કીમ ડિસ્કાઉન્ટ આપે છે. બંને ડિસ્કાઉન્ટ પછી ચોખ્ખી કિંંમત (net price) કેટલી થશે?",
+     "options": [
+      "₹750",
+      "₹765",
+      "₹850",
+      "₹756"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ₹765",
+     "subject": "PYQ"
+    },
+    {
+     "question": "લંબચોરસની લંબાઈ અને પહોળાઈનો ગુણોત્તર 7 : 5 છે. જો લંબાઈ 21 cm હોય, તો પહોળાઈ કેટલી હશે?",
+     "options": [
+      "10 cm",
+      "12 cm",
+      "15 cm",
+      "18 cm"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) 15 cm",
+     "subject": "PYQ"
+    },
+    {
+     "question": "A અને B એક કામ અનુક્રમે 20 દિવસ અને 30 દિવસમાં પૂર્ણ કરી શકે છે. જો તેઓ સાથે મળીને કામ કરે, તો તેમને કામ પૂર્ણ કરવામાં કેટલો સમય લાગશે?",
+     "options": [
+      "12 દિવસ",
+      "15 દિવસ",
+      "18 દિવસ",
+      "25 દિવસ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) 12 દિવસ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "16 m પરિમિતિ ધરાવતા ચોરસનું ક્ષેત્રફળ શોધો.",
+     "options": [
+      "16 sq. m",
+      "20 sq. m",
+      "11 sq. m",
+      "8 sq. m"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) 16 sq. m",
+     "subject": "PYQ"
+    }
+   ]
+  }
+ ]
+}

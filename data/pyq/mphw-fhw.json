@@ -1,0 +1,2386 @@
+{
+ "papers": [
+  {
+   "year": 2026,
+   "title": "MPHW (Male) 2025-26 (GPSSB Advt 12/2025-26, QP2) — Official Answer Key",
+   "durationMinutes": 60,
+   "totalMarks": 100,
+   "negativeMarking": 0.25,
+   "questions": [
+    {
+     "question": "A, K, R, M અને S પૈકી દરેકની ઊંચાઈ અલગ-અલગ છે. S એ K કરતાં ઊંચો છે. માત્ર M એ R કરતાં નીચો છે. A એ S કરતાં ઊંચો છે. તો કેટલા લોકો K કરતાં ઊંચા છે?",
+     "options": [
+      "એક",
+      "બે",
+      "ત્રણ",
+      "ચાર"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) બે",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક ચોક્કસ સાંકેતિક ભાષામાં, A + B નો અર્થ થાય છે કે 'A એ B ની માતા છે', A - B નો અર્થ થાય છે કે 'A એ B નો ભાઈ છે', A x B નો અર્થ થાય છે કે 'A એ B ની પત્નીી છે', A % B નો અર્થ થાય છે કે 'A એ B ના પિતા છે'. ઉપરોક્તના આધારે, જો 'હર્ષ + ગણેશ x કાજલ % સ્નેહા - જોય' હોય, તો હર્ષ એ જોય સાથે કેવી રીતે સંબંધિત છે?",
+     "options": [
+      "માતાની માતા",
+      "માતાની બહેન",
+      "પિતાના માતા",
+      "પિતાના બહેન"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) માતાની માતા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભટાર્કે નીચેનામાંથી હાલના કયા ભારતીય રાજ્યના ભાગોમાં મૈત્રક સામ્રાાજ્યની સ્થાપના કરી હતી?",
+     "options": [
+      "ગુજરાત",
+      "ઓડિશા",
+      "છત્તીસગઢ",
+      "ઝારખંડ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ગુજરાત",
+     "subject": "PYQ"
+    },
+    {
+     "question": "દલિત વર્ગો માટે અલગ મતદારમંડળના મુદ્દાના ઉકેલ માટે, 1932 નો પૂના કરાર એ નીચેનામાંથી કયા નેતાઓ દ્વાારા હસ્તાક્ષરિત કરવામાં આવ્યો હતો?",
+     "options": [
+      "મહાત્મા ગાંધી અને ઇર્વિન",
+      "મહાત્મા ગાંધી અને મોતીલાલ નેહરુ",
+      "મહાત્મા ગાંધી અને એની બેસન્ટ",
+      "મહાત્મા ગાંધી અને બી. આર. આંબેડકર"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) મહાત્મા ગાંધી અને બી. આર. આંબેડકર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ઉત્તર ભારતમાં મુખ્યત્વે અનુસરવામાં આવતી સંગીત પરંપરા, જેને હિન્દુસ્તાની સંગીત કહેવાય છે, તેમાં અનેક મેલોડિક સ્વરૂપો (Melodic forms)નો સમાવેશ થાય છે. તો નીચેનામાંથી કયું સ્વરૂપ આમાંથી એક નથી?",
+     "options": [
+      "ખ્યાલ (Khayal)",
+      "ધ્રુુપદ (Dhrupad)",
+      "ઠુમરી (Thumri)",
+      "વર્ણમ (Varnam)"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) વર્ણમ (Varnam)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગુજરાતી સાહિત્યને પ્રોત્સાહન આપવા માટે ગુજરાતી સાહિત્ય પરિષદની સ્થાપના નીચેનામાંથી કોણે કરી હતી?",
+     "options": [
+      "રણજિતરામ મહેતા",
+      "મહાત્મા ગાંધી",
+      "કનૈયાલાલ મુંશી",
+      "હર્ષદ ત્રિવેદી"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) રણજિતરામ મહેતા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 2/23 નીચેનામાંથી કઈ નદી પૂર્વ તટીય મેદાન (East Coastal Plain) પર ડેલ્ટા (મુખત્રિકોણ) બનાવતી નથી?",
+     "options": [
+      "નર્મદા નદી",
+      "મહાનદી નદી",
+      "ગોદાવરી નદી",
+      "કૃષ્ણા નદી"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) નર્મદા નદી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "2014 એશિયન ગેમ્સમાં ગોલ્ડ મેડલ જીતનારી પ્રથમ ભારતીય મહિલા બોક્સર નીચેનામાંથી કોણ બની હતી?",
+     "options": [
+      "મેરી કોમ",
+      "લવલીના બોર્ગોહેન (Lovlina Borgohain)",
+      "નિખત ઝરીન (Nikhat Zareen)",
+      "પૂજા રાની"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) મેરી કોમ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "બંધારણમાં મૂળભૂત ફરજો શેના દ્વાારા ઉમેરવામાં આવી હતી?",
+     "options": [
+      "42મો સુધારો",
+      "44મો સુધારો",
+      "52મો સુધારો",
+      "86મો સુધારો"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) 42મો સુધારો",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતીય બંધારણમાં રાજ્યની નીતિના માર્ગદર્શક સિદ્ધાંતો નીચેનામાંથી કયા દેશમાંથી લેવામાં આવ્યા છે?",
+     "options": [
+      "કેનેડા",
+      "ફ્રાાન્સ",
+      "જર્મની",
+      "આયર્લેન્ડ 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 3/23"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) આયર્લેન્ડ 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 3/23",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં 'લોકશાહી વિકેન્દ્રીકરણ (Democratic Decentralisation)'ની ભલામણ કરવા માટે કઈ સમિતિ મુખ્યત્વે સંકળાયેલી છે?",
+     "options": [
+      "અશોક મહેતા સમિતિ",
+      "જી.વી.કે. રાવ સમિતિ",
+      "બળવંત રાય મહેતા સમિતિ",
+      "એલ.એમ. સિંંઘવી સમિતિ"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) બળવંત રાય મહેતા સમિતિ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયાને 'પંચાયત ઉન્નતિ સૂચકાંક (Panchayat Advancement Index)' માં એક પરિબળ/સૂચક ગણવામાં આવતું/આવતાં નથી?",
+     "options": [
+      "ઇન્ફ્રાાસ્ટ્રક્ચર",
+      "આરોગ્ય અને શિક્ષણ",
+      "વિદેશી મુદ્રા ભંડાર",
+      "પર્યાવરણીય ટકાઉપણું"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) વિદેશી મુદ્રા ભંડાર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગુજરાતની મુખ્ય શૈક્ષણિક કલ્યાણ પહેલોના ભાગરૂપે રાજ્ય સરકાર દ્વાારા વર્ષ 2024માં શરૂ કરવામાં આવેલી શિક્ષણ વિભાગે અમલમાં મૂકેલી કઈ યોજનાનો હેતુ વિદ્યાાર્થીઓને ધોરણ 10 પછી વિજ્ઞાાન પ્રવાહ પસંદ કરવા અને ટેકનોલોજીમાં કારકિર્દી બનાવવા માટે પ્રોત્સાહિત કરવાનો છે?",
+     "options": [
+      "નમો સરસ્વતી વિજ્ઞાાન સાધના યોજના",
+      "નમો લક્ષ્મી યોજના",
+      "ગુજરાત સાયન્સ એડવાન્સમેન્ટ મિશન",
+      "સ્ટુડન્ટ ટેકનોલોજી પ્રમોશન સ્કીમ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) નમો સરસ્વતી વિજ્ઞાાન સાધના યોજના",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કઈ પહેલ હેઠળ ગુજરાતનું ધોરડો ગામ રાજ્યનું ચોથું સંપૂર્ણ સૌર ઊર્જા-સંચાલિત ગામ બન્યું હતું અને આ સિદ્ધિ ને સપ્ટેમ્બર 2025માં વડાપ્રધાન નરેન્દ્ર મોદીએ રાષ્ટ્રને સમર્પિત કરી હતી?",
+     "options": [
+      "પીએમ સૂર્ય ઘર મુફ્ત બિજલી યોજના સોલર પાવર ઇનિશિયેટિવ",
+      "ગુજરાત રૂરલ રિન્યુએબલ એનર્જી એડવાન્સમેન્ટ સ્કીમ",
+      "નેશનલ વિલેજ સોલર ઇલેક્ટ્ રિફિકેશન મિશન",
+      "સ્ટેટ ક્લીન એનર્જી કૉમ્યુનિટી ડેવલપમેન્ટ પ્રોગ્રાામ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) પીએમ સૂર્ય ઘર મુફ્ત બિજલી યોજના સોલર પાવર ઇનિશિયેટિવ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતની હરિયાળી ક્રાંતિના પ્રણેતા તરીકે કોને ગણવામાં આવે છે?",
+     "options": [
+      "એમ. એસ. સ્વામીનાથન 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 4/23",
+      "વર્ગીઝ કુરિયન",
+      "પી. કે. સેઠી",
+      "વી. કુરિયન રાવ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) એમ. એસ. સ્વામીનાથન 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 4/23",
+     "subject": "PYQ"
+    },
+    {
+     "question": "વર્ષ 2025 માં, DRDO એ કઈ સંરક્ષણ પ્રણાલીનું પ્રથમ ઉડાન પરીક્ષણ (maiden flight test) કર્યું હતું?",
+     "options": [
+      "અગ્નિ-V",
+      "તેજસ Mk-2",
+      "ઇન્ટીગ્રેેટેડ એર ડિફેન્સ વેપન સિસ્ટમ",
+      "બ્રહ્મોોસ-NG"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) ઇન્ટીગ્રેેટેડ એર ડિફેન્સ વેપન સિસ્ટમ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગુજરાત ગ્લોબલ કેપેબિલિટી સેન્ટર (GCC) નીતિ 2025-30 હેઠળ, રાજ્ય સરકાર દ્વાારા નિર્ધારિત કરવામાં આવેલા અંદાજિત લક્ષ્યાંાંકો અંગે નીચેનામાંથી કયું વિધાન સાચું છે?",
+     "options": [
+      "150 GCCની સ્થાપના કરવી, ₹5,000 કરોડનું રોકાણ આકર્ષવું, 25,000 નોકરીઓનું સર્જન કરવું.",
+      "200 GCCની સ્થાપના કરવી, ₹8,000 કરોડનું રોકાણ આકર્ષવું, 40,000 નોકરીઓનું સર્જન કરવું.",
+      "250 GCCની સ્થાપના કરવી, ₹10,000 કરોડથી વધુ રોકાણ આકર્ષવું, 50,000થી વધુ નોકરીઓનું સર્જન કરવું.",
+      "300 GCCની સ્થાપના કરવી, ₹12,000 કરોડનું રોકાણ આકર્ષવું, 60,000 નોકરીઓનું સર્જન કરવું."
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) 250 GCCની સ્થાપના કરવી, ₹10,000 કરોડથી વધુ રોકાણ આકર્ષવું, 50,000થી વધુ નોકરીઓનું સર્જન કરવું.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયો આપત્તિ વ્યવસ્થાપન (disaster management)નો એક મુખ્ય ઉદ્દેશ છે?",
+     "options": [
+      "પર્યાવરણીય જાગૃતિ વધારવી.",
+      "જીવન અને મિલકતનું નુકસાન ઘટાડવું.",
+      "આર્થિક વૃદ્ધિ ને પ્રોત્સાહન આપવું.",
+      "શહેરો તરફ સ્થળાંતરને પ્રોત્સાહન આપવું."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) જીવન અને મિલકતનું નુકસાન ઘટાડવું.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સિસ્ટમની ફાઈલોને કરપ્ટ કરનાર કમ્પ્યુટર વાઈરસ, સિસ્ટમ પર કઈ રીતે અસર કરે છે?",
+     "options": [
+      "સ્ટોરેજ ક્ષમતાને વધારે છે.",
+      "સિસ્ટમમાં એરર્સ અને ખરાબી (malfunction)નું કારણ બને છે.",
+      "ફાઈલની ગોઠવણીને સુધારે છે.",
+      "સોફ્ટવેર લોડિંંગને ઑપ્ટિમાઇઝ (Optimize) કરે છે. 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 5/23"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સિસ્ટમમાં એરર્સ અને ખરાબી (malfunction)નું કારણ બને છે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ શબ્દનો સમાનાર્થી શોધો. ચિંંતા",
+     "options": [
+      "ઉચાટ",
+      "બેકફિર",
+      "બિન્દાસ",
+      "નફિકરું"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઉચાટ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ કહેવતનો અર્થ શોધો. . લખ્યા લેખ મીટે નહીં",
+     "options": [
+      "નસીબમાં લખ્યું હોય તે થાય જ.",
+      "લખેલું ભુંસાઈ નહીં",
+      "લખેલું વંચાય છે.",
+      "લેખ લખવો"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) નસીબમાં લખ્યું હોય તે થાય જ.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ કહેવતનો અર્થ શોધો રામ રાખે તેને કોણ ચાખે?",
+     "options": [
+      "જેની રક્ષા પ્રભુ કરે તેને કોઈ નુકસાન ન કરી શકે.",
+      "રામ શબરીના બોર ચાખે",
+      "રામને યાદ કરવા",
+      "રામ ભરોશે બેસવું"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) જેની રક્ષા પ્રભુ કરે તેને કોઈ નુકસાન ન કરી શકે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ રુઢિપ્રયોગનો યોગ્ય અર્થ પસંદ કરો. મોટો વાઘ મારવો",
+     "options": [
+      "બહુ મોટું જોખમી કામ પાર પાડવું",
+      "વાઘનો શિકાર કરવો",
+      "ખૂન કરી બેસવું",
+      "કોઇપણ કામ કરવું"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) બહુ મોટું જોખમી કામ પાર પાડવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલા વિકલ્પોમાંથી શુદ્ધજોડણી ધરાવતો વિકલ્પ પસંદ કરો.",
+     "options": [
+      "મુન્ના થી દવા પીવાશે.",
+      "મુન્નાથી દવા પીવાશે.",
+      "મુન્નાથી દવા પીવાશી.",
+      "મૂન્ના થી દવા પિવાશે."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) મુન્નાથી દવા પીવાશે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલા વિકલ્પોમાંથી શુદ્ધજોડણી ધરાવતો વિકલ્પ પસંદ કરો.",
+     "options": [
+      "દાદા ઠંડા પાણી એ નહવાય છીએ",
+      "દાદા થી ઠંડા પાણીએ નવાય છે",
+      "દાદા ઠંળા પાણી એ નહવાઈ છે",
+      "દાદા ઠંડા પાણીએ નહાશે."
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) દાદા ઠંડા પાણીએ નહાશે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ રુઢિપ્રયોગનો યોગ્ય અર્થ પસંદ કરો. માથું ન ઝુકાવવું",
+     "options": [
+      "હાર ન માનવી",
+      "મહેનત ન કરવી",
+      "માથામાં દુખવો થવો",
+      "ઊંચું જોવું"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) હાર ન માનવી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ પંક્તિ નો અલંકાર ઓળખાવો. નવા ચન્દ્રની કુંપળ જેવી નજર",
+     "options": [
+      "ઉપમા અલંકાર",
+      "સજીવારોપણ અલંકાર",
+      "અનન્વય અલંકાર",
+      "ઉત્પ્રેક્ષા અલંકાર"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઉપમા અલંકાર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ વાક્યનો અલંકાર ઓળખાવો. આ હોશિયાર વિદ્યાાર્થી બીજા નંબરના સ્થાનનો કટ્ટર વેરી છે.",
+     "options": [
+      "વ્યાજસ્તુતિ અલંકાર",
+      "ઉપમા અલંકાર",
+      "ઉત્પ્રેક્ષા અલંકાર",
+      "અનન્વય અલંકાર 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 7/23"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) વ્યાજસ્તુતિ અલંકાર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલા વિકલ્પોમાંથી ભાષાશુદ્ધિ ધરાવતો વિકલ્પ પસંદ કરો.",
+     "options": [
+      "મે ને માર વરે મહેનત કરવા માંડી.",
+      "મેં ને મા રા વરે મહેનત કરવા માંદિ",
+      "મે ન મારા વરે મહેનત કરવા માડી.",
+      "મેં ને મારા વરે મહેનત કરવા માંડી."
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) મેં ને મારા વરે મહેનત કરવા માંડી.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલા વિકલ્પોમાંથી શુદ્ધ લેખન ધરાવતો વિકલ્પ પસંદ કરો.",
+     "options": [
+      "તદ્દન સાદું છતાય સગવડવાળું ઘર હટુ.",
+      "તદ્દન સાદું છતાંય સગવડવાળું ઘર હતું.",
+      "તદ્દન સાદું છતાં ય સગવડવાળું ગર હતું",
+      "તદ્દન સાદૂ છતાંય સગવડવાળુ ઘર હતુ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) તદ્દન સાદું છતાંય સગવડવાળું ઘર હતું.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલા વિકલ્પોમાંથી ભાષાશુદ્ધિ ધરાવતો વિકલ્પ પસંદ કરો.",
+     "options": [
+      "કાલે અહી ખૂબ મોગરા ખીલશે.",
+      "કાલે અહીં ખૂબ મોગરા ખીલશે.",
+      "કાલે અહી ખુઅબ મોગરા ખીલશે.",
+      "કા લે અહીં ખૂબ મોગરા ખીલસે"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) કાલે અહીં ખૂબ મોગરા ખીલશે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ શબ્દસમૂહ માટે એક શબ્દનો યોગ્ય વિકલ્પ પસંદ કરો. રિસાઈને અમુકની સાથે ન બોલવું તે",
+     "options": [
+      "વાચાળ",
+      "તકરારી",
+      "અબોલા",
+      "લહિયો"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) અબોલા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ વ્યંજન સંધિ છોડો. મંગલ",
+     "options": [
+      "મઅન્ + ગલ",
+      "મમ્ + ગલ 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 8/23",
+      "મમ + ગળ",
+      "મન + ગલ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) મમ્ + ગલ 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 8/23",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ શબ્દસમૂહ માટે એક શબ્દનો યોગ્ય વિકલ્પ પસંદ કરો. ઘરમાં પાણીના વાસણ રાખવાની જગા",
+     "options": [
+      "પાણિયારું",
+      "મશક",
+      "કુંડાળું",
+      "પનઘટ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) પાણિયારું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate option to complete the given sentence. They met ___ honest man on the way.",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "No article required"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) an",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Complete the following sentence by using the correct option. She is ______ honest lady.4411",
+     "options": [
+      "the",
+      "a",
+      "an",
+      "at"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) an",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate option to fill in the blank. Birds have wings, so they can ______ in the sky.",
+     "options": [
+      "crawl",
+      "fly",
+      "jump",
+      "dance"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) fly",
+     "subject": "PYQ"
+    },
+    {
+     "question": "5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 9/23 In the given question, a statement is divided into different segments. The first segment is fixed. Rearrange the other segments to form a coherent statement. When Tom moved to the new city, (P) / but as daily challenges slowly increased, (Q) / he came to realise that such (R) / self-reliance was not enough without friends (S) / at first he relied only on his own skills to cope, (T)",
+     "options": [
+      "PQRST",
+      "PRQTS",
+      "PTSRQ",
+      "PTQRS"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) PTQRS",
+     "subject": "PYQ"
+    },
+    {
+     "question": "In the given question, a statement is divided into different segments. The first segment is fixed. Rearrange the other segments to form a coherent statement. As Pip stood alone by the marshes, (P) / and the unexpected sound frightened him so much, (Q) / that he turned around and (R) / saw a strange man standing in the fog (S) / a sudden voice called out to him from behind, (T)",
+     "options": [
+      "PQRST",
+      "PQSRT",
+      "PTQRS",
+      "PRQTS"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) PTQRS",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate option that can substitute the underlined segment in the given sentence. The child is loved for his friendly and pleasant personality.",
+     "options": [
+      "jovial",
+      "impulsive",
+      "reckless",
+      "withdrawn"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) jovial",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Everyone admired the carefully arranged bouquet on the table.",
+     "options": [
+      "scattered",
+      "organised",
+      "dull",
+      "complicated"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) organised",
+     "subject": "PYQ"
+    },
+    {
+     "question": "5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 10/23 Select the most appropriate ANTONYM of the underlined word in the given sentence. The movie was so boring that many students fell asleep.",
+     "options": [
+      "dull",
+      "slow",
+      "funny",
+      "exciting"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) exciting",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate ANTONYM of the underlined word in the given sentence. The students were impressed by the speaker’s clear explanation.",
+     "options": [
+      "simple",
+      "deep",
+      "vague",
+      "long"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) vague",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate proverb to substitute the underlined segment in the given sentence. Tina apologised quickly because she believed ending a conflict early prevents bigger problems.",
+     "options": [
+      "every dog has its day",
+      "silence is golden",
+      "slow and steady wins the race",
+      "a stitch in time saves nine"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) a stitch in time saves nine",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate idiom/proverb that can substitute the underlined segment in the given sentence. Vikram kept practising daily for the upcoming music competition because he understood that small, consistent efforts eventually bring significant improvement.",
+     "options": [
+      "all roads lead to Rome",
+      "Rome was not built in a day",
+      "the grass is always greener on the other side",
+      "a bad workman blames his tools"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) Rome was not built in a day",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Identify the sentence that is in the simple past tense.",
+     "options": [
+      "The dog barks at the stranger. 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 11/23",
+      "The dog barked at the stranger.",
+      "The dog is barking at the stranger",
+      "The dog will bark at the stranger."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) The dog barked at the stranger.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the correct passive voice for the following sentence. She uses perfume every day.",
+     "options": [
+      "Perfume was used by her every day.",
+      "Perfume is used by her every day.",
+      "Perfume has been used by her every day.",
+      "Perfume will be used by her every day."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) Perfume is used by her every day.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the most appropriate option to complete the indirect form of the given sentence in direct speech. Direct Speech: He said, “Don’t spill the milk.” Indirect Speech: He told me __________.",
+     "options": [
+      "don’t spill the milk",
+      "not spill the milk",
+      "not to spill the milk",
+      "that I can't spill the milk"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) not to spill the milk",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Choose the correct homonym according to the context of the sentence. We crossed the wooden board to reach the garden.",
+     "options": [
+      "board – a flat piece of wood",
+      "board – to get on or into a vehicle",
+      "board – a group of people managing an organization",
+      "board – to provide lodging or meals"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) board – a flat piece of wood",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કયું વિધાન નર્સિંગ ધોરણો મુજબ માનસિક સ્વાસ્થ્યના મુખ્ય ઘટક (key component)ને ચોકસાઈપૂર્વક પ્રતિબિંંબિત કરે છે?",
+     "options": [
+      "જીવનમાં બદલાવો અને પડકારો સાથે અસરકારક રીતે અનુકૂલન સાધવું",
+      "ક્યારેય નકારાત્મક લાગણીઓનો અનુભવ ન થવો",
+      "માત્ર શારીરિક સ્વાસ્થ્યના પરિણામો પર ધ્યાન કેન્દ્રિ ત કરવું",
+      "સ્વ-રક્ષા માટે અન્ય લોકોથી અલગ થઈ જવું 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 12/23"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) જીવનમાં બદલાવો અને પડકારો સાથે અસરકારક રીતે અનુકૂલન સાધવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નર્સિંગમાં, માનસિક સ્વાસ્થ્ય એ કયા મુખ્ય પાસા દ્વાારા ઓળખાય છે?",
+     "options": [
+      "સંતુલિત ભાવનાત્મક અને સામાજિક કાર્યક્ષમતા (functioning) જાળવવી",
+      "માત્ર તબીબી હસ્તક્ષેપો (medical interventions) પર નિર્ભર રહેવું",
+      "તમામ તણાવપૂર્ણ પરિસ્થિતિઓને સંપૂર્ણપણે ટાળવી",
+      "તમામ ભાવનાત્મક પ્રતિભાવોને દબાવી દેવા"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) સંતુલિત ભાવનાત્મક અને સામાજિક કાર્યક્ષમતા (functioning) જાળવવી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કઈ ક્રિયા માનસિક રીતે સ્વસ્થ વ્યક્તિ (mentally healthy individual) સૂચવે છે?",
+     "options": [
+      "સ્વસ્થ સંબંધો જાળવી રાખે છે.",
+      "સપોર્ટ માંગવાનો ઇનકાર કરે છે.",
+      "સમસ્યાઓની ચર્ચા કરવાનું ટાળે છે.",
+      "સતત ચીડિયાપણું દર્શાવે છે."
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) સ્વસ્થ સંબંધો જાળવી રાખે છે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "માનસિક બીમારી (mental illness)ના એક મનોવૈજ્ઞાાનિક કારણ તરીકે સામાન્ય રીતે કયા પરિબળને ઓળખવામાં આવે છે?",
+     "options": [
+      "આઘાતજનક અનુભવો (Traumatic experiences)",
+      "વારસાગત તબીબી વિકારો (Inherited medical disorders)",
+      "પોષણની ઉણપ",
+      "સામાજિક-આર્થિક સ્થિતિ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) આઘાતજનક અનુભવો (Traumatic experiences)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક નર્સ એવા દર્દીની સંભાળ લઈ રહી છે જેણે હળવી ચિંંતા (mild anxiety) જણાવી છે. હળવી ચિંંતા સાથે સૌથી સામાન્ય રીતે કઈ નાની માનસિક સ્વાસ્થ્યને લગતી બીમારી (minor mental health ailment) સંકળાયેલી છે?",
+     "options": [
+      "તણાવ સંબંધિત માથાનો દુખાવો (Stress-related headaches)",
+      "મોસમી અસરકારક વિકાર (Seasonal affective disorder)",
+      "ઓબ્સેસિવ કંપલ્સિવ ડિસઓર્ડર (Obsessive compulsive disorder)",
+      "સ્કિઝોફ્રેેનિયાના લક્ષણો (Schizophrenia symptoms)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) તણાવ સંબંધિત માથાનો દુખાવો (Stress-related headaches)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયું એ મેજર ડિપ્રેસિવ ડિસઓર્ડર (major depressive disorder)નું એક સામાન્ય લક્ષણ છે?",
+     "options": [
+      "ઉદાસીનતા અને નિરાશાની સતત ભાવના",
+      "ઉન્માદ અને ઉત્તેજનાના વારંવાર થતા હુમલા (એપિસોડ) 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 13/23",
+      "મોટર કોઓર્ડિનેશન અને સંતુલનનો અચાનક ઘટાડો",
+      "ત્વચા પર ફોલ્લીઓ (skin rashes) અને ખંજવાળનો ઝડપી વિકાસ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઉદાસીનતા અને નિરાશાની સતત ભાવના",
+     "subject": "PYQ"
+    },
+    {
+     "question": "માનસિક રીતે સ્વસ્થ વ્યક્તિ નીચેનામાંથી શેનો સામનો કરવા સક્ષમ હોય છે?",
+     "options": [
+      "જીવનની માત્ર સકારાત્મક ઘટનાઓ",
+      "માત્ર એવી સમસ્યાઓ જે બીજા લોકો તેમના માટે ઉકેલે છે",
+      "રોજિંંદા તણાવ અને પડકારો",
+      "એવી પરિસ્થિતિઓ કે જેમાં નિર્ણય લેવાની જરૂર ન હોય"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) રોજિંંદા તણાવ અને પડકારો",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કયું વર્તન નર્સમાં હકારાત્મક માનસિક સ્વાસ્થ્યના લક્ષણ (positive mental health trait)ને શ્રેષ્ઠ રીતે દર્શાવે છે?",
+     "options": [
+      "અન્ય લોકો સાથે સ્પષ્ટ સંવાદ (Communicate) કરે છે.",
+      "સાથીદારો (peers)ના પ્રતિભાવોને અવગણે છે.",
+      "ટીમવર્કમાં અણગમો (disinterest) દર્શાવે છે.",
+      "વારંવાર ભાવનાત્મક આક્રોશ (emotional outbursts) દર્શાવે છે."
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) અન્ય લોકો સાથે સ્પષ્ટ સંવાદ (Communicate) કરે છે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "બિહેવિયર ચેન્જ કોમ્યુનિકેશન (BCC) દ્વાારા મુખ્યત્વે નીચેનામાંથી શેને પ્રોત્સાહન આપવામાં આવે છે?",
+     "options": [
+      "કુટુંબ નિયોજન",
+      "બેંકિંંગ",
+      "રસોઈ",
+      "પરિવહન"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) કુટુંબ નિયોજન",
+     "subject": "PYQ"
+    },
+    {
+     "question": "પરામર્શ (Counselling) મુખ્યત્વે નીચેનામાંથી કયા પાસા સાથે સંબંધિત છે?",
+     "options": [
+      "માત્ર શૈક્ષણિક સમસ્યાઓ ઉકેલવા સાથે",
+      "વ્યક્તિ ને રોજિંંદી સમસ્યાઓમાં મદદ કરવા સાથે",
+      "ખરીદીના નિર્ણયો લેવામાં મદદ કરવા સાથે",
+      "રસોઈ વિશે સલાહ આપવા સાથે"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) વ્યક્તિ ને રોજિંંદી સમસ્યાઓમાં મદદ કરવા સાથે",
+     "subject": "PYQ"
+    },
+    {
+     "question": "આરોગ્ય શિક્ષણના સંદર્ભમાં, કયો અભિગમ સંરચિત સત્રો (structured sessions) દ્વાારા વલણ અને પ્રથાઓ (attitudes and practices) બદલવામાં મદદ કરે છે?",
+     "options": [
+      "ઈન્ફોર્મેશન એજ્યુકેશન કમ્યુનિકેશન (Information Education Communication)",
+      "ડાયરેક્ટ મેડિકલ એક્ઝામિનેશન",
+      "ટેક્નિકલ સ્કીલ એપ્લિકેશન",
+      "ન્યુટ્રીીશનલ થેરાપી કાઉન્સેલિંંગ (Nutritional Therapy Counseling)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઈન્ફોર્મેશન એજ્યુકેશન કમ્યુનિકેશન (Information Education Communication)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક નર્સ BCC નો ઉપયોગ કરીને ક્લાયન્ટને સ્વસ્થ વર્તણૂક વિશે શીખવી રહી છે. આરોગ્ય શિક્ષણમાં BCC નું પૂરું નામ શું થાય છે?",
+     "options": [
+      "બિહેવિયર ચેન્જ કમ્યુનિકેશન (Behavior Change Communication)",
+      "બેઝિક ક્લિનિકલ કાઉન્સેલિંંગ (Basic Clinical Counseling)",
+      "બાયોલોજિકલ કન્ડિશન કાઉન્સેલિંંગ (Biological Condition Counseling)",
+      "બેલેન્સ્ડ કેર કમ્યુનિકેશન (Balanced Care Communication)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) બિહેવિયર ચેન્જ કમ્યુનિકેશન (Behavior Change Communication)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "પરામર્શ (counselling) દરમિયાન, નર્સ અને દર્દી વચ્ચે વિશ્વાાસ સ્થાપિત કરવા માટે કઈ પદ્ધતિ સૌથી વધુ અસરકારક છે?",
+     "options": [
+      "દર્દીની વાત સક્રિયપણે સાંભળવી",
+      "તબીબી પ્રક્રિયાઓ (medical procedures)ને ઝડપથી સમજાવવી",
+      "દર્દી સાથે તકનીકી ભાષા (technical language)નો ઉપયોગ કરવો",
+      "દર્દીના ઇનપુટ વિના નિર્ણયો લેવા"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) દર્દીની વાત સક્રિયપણે સાંભળવી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "આરોગ્ય કાર્યક્રમોમાં ઇન્ફોર્મેશન, એજ્યુકેશન અને કોમ્યુનિકેશન (IEC)નો મુખ્ય હેતુ નીચેનામાંથી કયો વિકલ્પ શ્રેષ્ઠ રીતે દર્શાવે છે?",
+     "options": [
+      "સમુદાયનું મનોરંજન કરવું",
+      "સ્વસ્થ વર્તણૂક અને જાણકારી ધરાવતા (Informed) નિર્ણય લેવાની પ્રક્રિયાને પ્રોત્સાહન આપવું",
+      "વ્યાપારી ઉત્પાદનો (Commercial products)ની જાહેરાત કરવી",
+      "સાક્ષરતાના સ્તરને ઘટાડવું"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સ્વસ્થ વર્તણૂક અને જાણકારી ધરાવતા (Informed) નિર્ણય લેવાની પ્રક્રિયાને પ્રોત્સાહન આપવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "પરામર્શ (Counselling) આપવાનો મુખ્ય હેતુ શું છે?",
+     "options": [
+      "વર્તણૂકમાં પરિવર્તનને પ્રોત્સાહન આપવું",
+      "ડેટા એકત્રિત કરવો",
+      "ઉત્પાદનોની જાહેરાત કરવી",
+      "પ્રયોગશાળા પરીક્ષણો કરવા 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 15/23"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) વર્તણૂકમાં પરિવર્તનને પ્રોત્સાહન આપવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "આરોગ્ય શિક્ષણમાં બિહેવિયર ચેન્જ કોમ્યુનિકેશન (BCC) પ્રવૃત્તિઓમાં અસરકારક કોમ્યુનિકેશનમાં નીચેનામાંથી કયો એક અવરોધ છે?",
+     "options": [
+      "સક્રિય શ્રવણ",
+      "દ્રશ્ય સાધનો (Visual aids)નો ઉપયોગ",
+      "શિક્ષક (Educator) અને પ્રેક્ષકો (Audience) વચ્ચે સાંસ્કૃતિક તફાવત",
+      "ક્લાયન્ટ તરફથી પ્રતિસાદ"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) શિક્ષક (Educator) અને પ્રેક્ષકો (Audience) વચ્ચે સાંસ્કૃતિક તફાવત",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ફ્લોસિંંગ (Flossing)નો પ્રાથમિક હેતુ શું છે?",
+     "options": [
+      "દાંત સફેદ કરવા",
+      "દાંત વચ્ચેની પ્લાક (Plaque)ને દૂર કરવું",
+      "દંતવલ્ક (Enamel)ને મજબૂત બનાવવું",
+      "શ્વાાસને તાજું કરવું"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) દાંત વચ્ચેની પ્લાક (Plaque)ને દૂર કરવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "વ્યક્તિ ગત સ્વચ્છતા જાળવવાનો મુખ્ય હેતુ નીચેનામાંથી કયો છે?",
+     "options": [
+      "શારીરિક દેખાવમાં સુધારો કરવો",
+      "ચેપનું જોખમ ઘટાડવું",
+      "સામાજિક આદાનપ્રદાન (Social interactions) વધારવું",
+      "તબીબી સારવાર (Medical treatment)ને બદલવી"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ચેપનું જોખમ ઘટાડવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક બીમાર દર્દીને વ્યક્તિ ગત સ્વચ્છતામાં મદદ કરતી વખતે નીચેનામાંથી કયો સૌથી મહત્વનો સિદ્ધાંત છે?",
+     "options": [
+      "પ્રક્રિયા શક્ય તેટલી ઝડપથી પૂર્ણ કરવી.",
+      "દર્દીની ગોપનીયતા, ગરિમા અને સુરક્ષા જાળવવી.",
+      "આરામ માટે ઠંડા પાણીનો ઉપયોગ કરવો.",
+      "બારીઓ હંમેશા ખુલ્લી રાખવી."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) દર્દીની ગોપનીયતા, ગરિમા અને સુરક્ષા જાળવવી.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક નર્સ મૌખિક સ્વાસ્થ્ય મૂલ્યાંકન (oral health assessment) કરી રહી છે. દાંતની સારી સંભાળ સૂચવતું સંકેત (sign) કયું છે?",
+     "options": [
+      "દૃશ્યમાન પ્લાક (visible plaque)નો અભાવ",
+      "બ્રશ કર્યા પછી સોજી ગયેલા પેઢા (Swollen gums)",
+      "દંતવલ્ક (enamel) પર પીળા ડાઘ 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 16/23",
+      "દાંતમાં ફ્લોસિંંગ (flossing) કરતી વખતે રક્તસ્ત્રાાવ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) દૃશ્યમાન પ્લાક (visible plaque)નો અભાવ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક દર્દી પૂછે છે, 'વ્યક્તિ ગત સ્વચ્છતા (personal hygiene) એટલે શું?' આનો સૌથી સચોટ જવાબ કયો છે?",
+     "options": [
+      "શરીરને સ્વચ્છ અને સ્વસ્થ રાખતી પ્રથાઓ (Practices)",
+      "ટીમ વર્ક અને સહકારને પ્રોત્સાહન આપતી ક્રિયાઓ",
+      "દવા પાલન (medication adherence) સુધારવાની પ્રક્રિયાઓ",
+      "દર્દીના રેકોર્ડનું સંચાલન કરવાની તકનીકો"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) શરીરને સ્વચ્છ અને સ્વસ્થ રાખતી પ્રથાઓ (Practices)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કઈ બાબત નબળી મુખ સ્વચ્છતા (Poor Oral Hygiene) સૂચવે છે?",
+     "options": [
+      "ચોખ્ખું, ભેજવાળું મ્યુકોસા (Moist mucosa)",
+      "ફુદીના જેવી પ્રબળ ગંધ",
+      "પેઢામાંથી લોહી નીકળવું",
+      "ગુલાબી, મજબૂત પેઢા (Firm gums)"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) પેઢામાંથી લોહી નીકળવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "આરોગ્ય સંભાળના સ્થળોએ (Healthcare settings) વ્યક્તિ ગત સ્વચ્છતાનો મુખ્ય ઉદ્દેશ્ય નીચેનામાંથી કયો છે?",
+     "options": [
+      "દર્દીઓની સંખ્યા (Patient turnover)માં વધારો કરવો",
+      "વ્યક્તિ ઓ વચ્ચે ક્રોસ-કન્ટામિનેશન (Cross-contamination)ને અટકાવવું",
+      "દર્દીની સંભાળમાં લાગતા સમયને ઘટાડવો",
+      "તમામ સૂક્ષ્મજીવોનો નાશ કરવો"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) વ્યક્તિ ઓ વચ્ચે ક્રોસ-કન્ટામિનેશન (Cross-contamination)ને અટકાવવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક નર્સ દર્દીને વ્યક્તિ ગત સ્વચ્છતા (personal hygiene) વિશે સમજાવી રહી છે. શ્રેષ્ઠ સ્વચ્છતા માટે હાથ ધોયા પછી દર્દીએ હાથ કોરા કરવા માટે શેનો ઉપયોગ કરવો જોઈએ?",
+     "options": [
+      "સ્વચ્છ ડિસ્પોઝેબલ પેપર ટુવાલનો ઉપયોગ કરવો જોઈએ",
+      "વહેંચાયેલા (એકબીજાના વપરાશમાં લેવાયેલા) સુતરાઉ હાથરૂમાલનો ઉપયોગ કરવો",
+      "હવામાં લહેરાવીને હાથ સૂકવવા જોઈએ",
+      "કપડાંની બાય (clothing sleeves) પર હાથ સૂકવવા જોઈએ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) સ્વચ્છ ડિસ્પોઝેબલ પેપર ટુવાલનો ઉપયોગ કરવો જોઈએ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "રાષ્ટ્રીીય આરોગ્ય નીતિ (NHP) 1983 કયા કેન્દ્રીય વિચાર (central idea) પર ભાર મૂકે છે?",
+     "options": [
+      "ખાનગી હોસ્પિટલ નેટવર્કમાં સુધારો કરવો 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 17/23",
+      "પ્રબળ પ્રાથમિક આરોગ્યસંભાળ પ્રણાલી (strong primary healthcare system)નું નિર્માણ કરવું",
+      "વીમા નોંધણી (insurance enrollment)માં વધારો કરવો",
+      "મેડિકલ ટૂરિઝમનો વિકાસ કરવો"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) પ્રબળ પ્રાથમિક આરોગ્યસંભાળ પ્રણાલી (strong primary healthcare system)નું નિર્માણ કરવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કઈ રાષ્ટ્રીીય આરોગ્ય નીતિએ \"2000 સુધીમાં સૌ માટે આરોગ્ય (Health for All by 2000)\"ની ભારતની પ્રતિબદ્ધતાને સશક્ત કરી?",
+     "options": [
+      "રાષ્ટ્રીીય આરોગ્ય નીતિ (NHP) 1983",
+      "રાષ્ટ્રીીય આરોગ્ય નીતિ (NHP) 2002",
+      "રાષ્ટ્રીીય આરોગ્ય નીતિ (NHP) 2017",
+      "રાષ્ટ્રીીય આરોગ્ય નીતિ (NHP) 1992"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) રાષ્ટ્રીીય આરોગ્ય નીતિ (NHP) 1983",
+     "subject": "PYQ"
+    },
+    {
+     "question": "રાષ્ટ્રીીય આરોગ્ય નીતિ, 2017 હેઠળ કયા ઈનોવેશન ક્ષેત્રને મજબૂત સમર્થન (strong support) મળે છે?",
+     "options": [
+      "ઔષધ નિકાસ (Drug exports)",
+      "ડિજિટલ અને ઈ-હેલ્થ ટેક્નોલોજી",
+      "મેડિકલ ટુરિઝમ (Medical tourism)",
+      "ખર્ચાળ હોસ્પિટલ સેવાઓ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ડિજિટલ અને ઈ-હેલ્થ ટેક્નોલોજી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ચઢ્ઢાા સમિતિ (Chaddah Committee)એ ભારતમાં કયા રોગના નિયંત્રણ માટે ભલામણો કરી હતી?",
+     "options": [
+      "મેલેરિયા નિયંત્રણ",
+      "ક્ષય રોગ નિયંત્રણ",
+      "રક્તપિત્ત નિયંત્રણ",
+      "પોલિયો નિયંત્રણ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) મેલેરિયા નિયંત્રણ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "NHP 2017 એ મેટરનલ મોર્ટાલિટી રેશિયો (MMR) માટે કયો નીતિ લક્ષ્યાંાંક (policy goal) નિર્ધારિત કર્યો છે?",
+     "options": [
+      "MMR ને 100 થી નીચે લાવવું",
+      "MMR ને 70 થી નીચે લાવવું",
+      "MMR ને 50 થી નીચે લાવવું",
+      "MMR ને 20 થી નીચે લાવવું"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) MMR ને 100 થી નીચે લાવવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "1983ની રાષ્ટ્રીીય આરોગ્ય નીતિમાં નીચેનામાંથી શું બનાવવાનો પ્રસ્તાવ મૂકવામાં આવ્યો હતો?",
+     "options": [
+      "હેલ્થ મેનેજમેન્ટ ઇન્ફોર્મેશન સિસ્ટમ",
+      "રેલવે સેફ્ટી સિસ્ટમ",
+      "બેંકિંંગ મોનિટરિંંગ સિસ્ટમ",
+      "ઈન્ડસ્ટ્ રિયલ ડેટાબેઝ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) હેલ્થ મેનેજમેન્ટ ઇન્ફોર્મેશન સિસ્ટમ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભોરે સમિતિ (Bhore Committee)નું બીજું નામ શું છે?",
+     "options": [
+      "હેલ્થ ઇન્શ્યોરન્સ કમિટી",
+      "હેલ્થ સર્વે એન્ડ ડેવલપમેન્ટ કમિટી",
+      "પોપ્યુલેશન કન્ટ્રોોલ કમિટી",
+      "કોમ્યુનિટી મેડિસિન બોર્ડ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) હેલ્થ સર્વે એન્ડ ડેવલપમેન્ટ કમિટી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "NHP 2017 મુજબ, કઈ કેટેગરી (category) મફત ઈમર્જન્સી અને ટ્રોોમા સેવાઓ મેળવવા માટે હકદાર છે?",
+     "options": [
+      "બાળકો",
+      "સગર્ભા સ્ત્રીીઓ (Pregnant women)",
+      "માર્ગ વાહતૂક અકસ્માત (Traffic accident)ના કિસ્સાઓ",
+      "બધા લોકો"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) બધા લોકો",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં આરોગ્ય વહીવટના સુધારા સાથે સંબંધિત મુખર્જી સમિતિ સાથે નીચેનામાંથી કયું વર્ષ યોગ્ય રીતે સંકળાયેલું છે?",
+     "options": [
+      "1957",
+      "1965",
+      "1974",
+      "1980"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) 1965",
+     "subject": "PYQ"
+    },
+    {
+     "question": "રાષ્ટ્રીીય આરોગ્ય નીતિ (National Health Policy) 2017 મુખ્યત્વે નીચેનામાંથી કયા ક્ષેત્રમાં સુધારણા પર ધ્યાન કેન્દ્રિ ત કરે છે?",
+     "options": [
+      "ઔદ્યોોગિક વિકાસ",
+      "વસ્તી સ્થળાંતર",
+      "આરોગ્યસંભાળની ગુણવત્તા અને સુલભતા",
+      "માત્ર તૃતીયક સંભાળ હોસ્પિટલો"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) આરોગ્યસંભાળની ગુણવત્તા અને સુલભતા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "શ્રીવાસ્તવ સમિતિ દ્વાારા સામુદાયિક ભાગીદારી (community participation) માટે કઈ વિભાવના (concept) રજૂ કરવામાં આવી હતી?",
+     "options": [
+      "રોગી કલ્યાણ સમિતિ (Rogi Kalyan Samiti)",
+      "કમ્યુનિટી હેલ્થ સેન્ટર્સ (Community Health Centres)",
+      "વિલેજ હેલ્થ ગાઈડ્સ (Village Health Guides)",
+      "ડિસ્ટ્ રિક્ટ હેલ્થ મિશન (District Health Mission)"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) વિલેજ હેલ્થ ગાઈડ્સ (Village Health Guides)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "મહત્ત્વપૂર્ણ આંકડાશાસ્ત્રીીય પદ્ધતિઓ (Vital Statistics Systems)માં નોંધણી માટે મુખ્ય સત્તા અને જવાબદારી કોણ ધરાવે છે?",
+     "options": [
+      "શિક્ષકો",
+      "રજિસ્ટ્રાાર",
+      "દુકાનદારો",
+      "વિદ્યાાર્થીઓ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) રજિસ્ટ્રાાર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 20/23 સામાન્ય શરદીનો ફેલાવો અટકાવવા માટે નીચેનામાંથી કયું પગલું મદદરૂપ છે?",
+     "options": [
+      "વ્યક્તિ ગત વસ્તુઓ શેર કરવી",
+      "હાથ ધોવાનું ટાળવું",
+      "વારંવાર હાથ ધોવા",
+      "વારંવાર ચહેરાને સ્પર્શ કરવો"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) વારંવાર હાથ ધોવા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ક્ષય રોગનું નિદાન થયેલ દર્દીને દવા લખી આપવામાં આવી છે. ક્ષય રોગ માટે પ્રથમ હરોળ (First-line)ની સારવાર તરીકે કઈ દવા સામાન્ય રીતે વપરાય છે?",
+     "options": [
+      "આઇસોનિયાઝિડ (Isoniazid)",
+      "એમોક્સિસિલિન (Amoxicillin)",
+      "મેટ્રોોનિડાઝોલ (Metronidazole)",
+      "ક્લિન્ડામાયસિન (Clindamycin)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) આઇસોનિયાઝિડ (Isoniazid)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સમુદાયો (communities)માં ટાઈફોઈડ તાવનો ફેલાવો ઘટાડવા માટે નીચેનામાંથી કયું એક મુખ્ય નિવારક પગલું (key preventive measure) છે?",
+     "options": [
+      "સુરક્ષિત પીવાના પાણીનો ઉપયોગ",
+      "શારીરિક વ્યાયામની દિનચર્યા (Physical exercise routine)",
+      "સૂર્યપ્રકાશના સંપર્કની આદત (Sunlight exposure habit)",
+      "ગરમ કપડાં પહેરવા"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) સુરક્ષિત પીવાના પાણીનો ઉપયોગ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જન્મ નોંધણી અધિનિયમ (Birth Registration Act) હેઠળ જન્મની નોંધણી કેટલા સમયગાળામાં થવી જોઈએ?",
+     "options": [
+      "ઘટના (event)ના એકવીસ દિવસની અંદર",
+      "ઘટના (event)ના સાઈઠ દિવસની અંદર",
+      "ઘટના (event)ના એક વર્ષની અંદર",
+      "ઘટના (event)ના દસ દિવસની અંદર"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઘટના (event)ના એકવીસ દિવસની અંદર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કોલેરાનું જોખમ ઘટાડવા માટે કયો ખોરાક ટાળવો જોઈએ?",
+     "options": [
+      "રાંધેલા શાકભાજી",
+      "છાલ વગરના ફળો અને શાકભાજી",
+      "ગરમ ચા અને કોફી 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 21/23",
+      "બાફેલા ભાત"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) છાલ વગરના ફળો અને શાકભાજી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ટાઈફોઈડ તાવ ધરાવતા દર્દીઓ માટે કયા પ્રકારની આઈસોલેશન સાવચેતી (isolation precaution)ની ભલામણ કરવામાં આવે છે?",
+     "options": [
+      "હવા દ્વાારા ફેલાતા ચેપ સામે સાવચેતી (Airborne precautions)",
+      "રિવર્સ આઈસોલેશન (Reverse isolation)",
+      "એન્ટેરિક સાવચેતીઓ (Enteric precautions)",
+      "માત્ર સંપર્ક સાવચેતીઓ (Contact precautions)"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) એન્ટેરિક સાવચેતીઓ (Enteric precautions)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "હોસ્પિટલમાં થતા જન્મ અથવા મૃત્યુની જાણ કોણે કરવી જોઈએ?",
+     "options": [
+      "હેડ નર્સ",
+      "મેડિકલ ઓફિસર ઇન્ચાર્જ",
+      "સંબંધીઓ",
+      "હોસ્પિટલ મેનેજમેન્ટ કમિટી"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) મેડિકલ ઓફિસર ઇન્ચાર્જ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "પ્રાણાયામનો અર્થ શું છે?",
+     "options": [
+      "વાણી પર નિયંત્રણ",
+      "શ્વાાસ પર નિયંત્રણ",
+      "પાચન પર નિયંત્રણ",
+      "ઊંઘ પર નિયંત્રણ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) શ્વાાસ પર નિયંત્રણ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નિયમિત રીતે પ્રાણાયામ (Pranayama) કરવાનો મુખ્ય ફાયદો શું છે?",
+     "options": [
+      "હાડકાના સ્વાસ્થ્ય (bone health)માં સુધારો",
+      "ફેફસાંની ક્ષમતામાં સુધારો",
+      "વજનમાં વધારો",
+      "સ્નાયુ સમૂહ (muscle mass)માં વધારો"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ફેફસાંની ક્ષમતામાં સુધારો",
+     "subject": "PYQ"
+    },
+    {
+     "question": "વનસ્પતિજન્ય ખોરાક (plant-based foods)માંથી આયર્ના અવશોષણમાં કયું વિટામિન મદદ કરે છે?",
+     "options": [
+      "વિટામિન C",
+      "વિટામિન A",
+      "વિટામિન D 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 22/23",
+      "વિટામિન K"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) વિટામિન C",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કઈ બાબતને અસરકારક પોષણ શિક્ષણનો મૂળભૂત ઘટક (basic component) માનવામાં આવે છે?",
+     "options": [
+      "સંતુલિત આહાર વિશે માહિતી પૂરી પાડવી",
+      "કડક કેલરી પ્રતિબંધ (strict calorie restriction)ની ભલામણ કરવી",
+      "માત્ર વિટામિન પૂરકો (supplements) પર ધ્યાન કેન્દ્રિ ત કરવું",
+      "માત્ર કસરત કાર્યક્રમો પર ભાર મૂકવો"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) સંતુલિત આહાર વિશે માહિતી પૂરી પાડવી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "યોગ પરિચય (yoga introduction)ના સંદર્ભમાં, તણાવ ઘટાડવા (stress reduction) માટે કઈ પદ્ધતિ (practice)ની ભલામણ કરવામાં આવે છે?",
+     "options": [
+      "યોગ આરામ (relaxation) અને તણાવ નિયંત્રણને પ્રોત્સાહન આપે છે.",
+      "યોગ માત્ર તીવ્ર શારીરિક પરિશ્રમ (intense physical exertion)ને પ્રોત્સાહન આપે છે.",
+      "યોગ સ્પર્ધાત્મક દોડ (competitive running) અને રમતગમત પર ધ્યાન કેન્દ્રિ ત કરે છે.",
+      "યોગ માત્ર જૂથ પ્રવૃત્તિઓ (group activities) પર ભાર મૂકે છે. 5/26/26, 11:01 AM Online Question Paper PDF Preview https://g06.tcsion.com/CAE/pdf-preview 23/23"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) યોગ આરામ (relaxation) અને તણાવ નિયંત્રણને પ્રોત્સાહન આપે છે.",
+     "subject": "PYQ"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "title": "Female Health Worker 2025-26 (GPSSB Advt 11/2025-26) — Official Answer Key",
+   "durationMinutes": 60,
+   "totalMarks": 100,
+   "negativeMarking": 0.25,
+   "questions": [
+    {
+     "question": "T, U, B, E અને S દરેક અલગ અલગ ઊંચાઈ ધરાવે છે. T એ B કરતા ઊંચો છે પરંતુ E કરતા નીચો છે. E એ S કરતા ઊંચો છે પરંતુ U કરતા નીચો છે. S એ B કરતા ઊંચો છે પરંતુ T કરતા નીચો છે. તો કેટલા લોકો T કરતા નીચા છે?",
+     "options": [
+      "એક",
+      "બે",
+      "ત્રણ",
+      "ચાર"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) બે",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક ચોક્કસ કોડ ભાષામાં, A ≠ B નો અર્થ થાય છે કે 'A એ B ના પિતા છે', A ^ B નો અર્થ થાય છે કે 'A એ B નો ભાઈ છે', A: B નો અર્થ થાય છે કે 'A એ B નો પુત્ર છે', A * B નો અર્થ થાય છે કે 'A એ B ની પત્નીી છે' ઉપરોક્તના આધારે, જો 'D * E : Q ≠ R ^ S' હોય, તો D નો S સાથે શું સંબંધ છે?",
+     "options": [
+      "પત્નીી",
+      "માતા",
+      "પિતાની બહેન",
+      "ભાઈની પત્નીી"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) ભાઈની પત્નીી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "વાઘેલા વંશે મુખ્યત્વે નીચે પૈકીની કઈ સદી દરમિયાન ગુજરાત પર શાસન કર્યું હતું?",
+     "options": [
+      "ઈસવીસનની 5મી સદી",
+      "ઈસવીસનની 7મી સદી",
+      "ઈસવીસનની 9મી સદી",
+      "ઈસવીસનની 13મી સદી"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) ઈસવીસનની 13મી સદી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કોણે પ્રાર્થના સમાજની સ્થાપના કરી હતી?",
+     "options": [
+      "આત્માારામ પાંડુરંગ (Atmaram Pandurang)",
+      "મૌલાના અબુલ કલામ આઝાદ",
+      "મુહમ્મદ ઈકબાલ (Muhammad Iqbal)",
+      "સુરેન્દ્રનાથ બેનર્જી"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) આત્માારામ પાંડુરંગ (Atmaram Pandurang)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતના મધ્યપ્રદેશમાં સ્થિત સાંચી સ્તૂપનો પાયો (Foundation) નાખવાનો શ્રેેય નીચેનામાંથી કયા શાસકને જાય છે?",
+     "options": [
+      "અશોક",
+      "ચંદ્રગુપ્ત મૌર્ય",
+      "બિંંદુસાર",
+      "હર્ષવર્ધન"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) અશોક",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતના ગુજરાત રાજ્યમાં નીચેનામાંથી કયું મંદિર બાર મુખ્ય જ્યોતિર્લિંગ મંદિરોમાંનું એક છે?",
+     "options": [
+      "દ્વારકાધીશ મંદિર",
+      "સોમનાથ મંદિર",
+      "પાલિતાણા મંદિર",
+      "અક્ષરધામ મંદિર"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સોમનાથ મંદિર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સેન્ટ્રલ હાઇલેન્ડ્સ (મધ્ય ઉચ્ચભૂમિ)માં મુખ્યત્વે નીચેનામાંથી કયા ઉચ્ચપ્રદેશનો સમાવેશ થાય છે?",
+     "options": [
+      "માળવાનો ઉચ્ચપ્રદેશ",
+      "તેલંગાણા ઉચ્ચપ્રદેશ",
+      "કર્ણાટક ઉચ્ચપ્રદેશ",
+      "કાર્બી ઉચ્ચપ્રદેશ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) માળવાનો ઉચ્ચપ્રદેશ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયો અખાત (Gulf) ગુજરાતના દરિયાકાંઠે સ્થિત છે?",
+     "options": [
+      "મન્નારનો અખાત",
+      "કચ્છનો અખાત",
+      "એડનનો અખાત (Gulf of Aden)",
+      "પર્ શિયનનો અખાત (Persian Gulf)"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) કચ્છનો અખાત",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતના નીચેનામાંથી કયા રાજ્યમાં પ્રધાનમંત્રી નરેન્દ્ર મોદી દ્વારા 38મા રાષ્ટ્રીીય રમતોનું ઔપચારિક ઉદ્ઘાાટન કરવામાં આવ્યું હતું?",
+     "options": [
+      "ઉત્તરાખંડ",
+      "હરિયાણા",
+      "ગુજરાત",
+      "મધ્ય પ્રદેશ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઉત્તરાખંડ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતના ઉપરાષ્ટ્રપતિ એ નીચેનામાંથી કયા ગૃહના હોદ્દાાની રૂએ ચેરમેન (Ex-officio Chairman) હોય છે?",
+     "options": [
+      "લોકસભા",
+      "રાજ્યસભા",
+      "વિધાનસભા",
+      "વિધાન પરિષદ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) રાજ્યસભા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "રાજ્ય નીતિના માર્ગદર્શક સિદ્ધાંતો (DPSP) મુખ્યત્વે એક ________ બનાવવાનું લક્ષ્ય રાખે છે.",
+     "options": [
+      "પોલીસ રાજ્ય (Police state)",
+      "કલ્યાણકારી રાજ્ય (Welfare state)",
+      "રમતગમત રાજ્ય (Sports state)",
+      "વેપારી રાજ્ય (Trading state)"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) કલ્યાણકારી રાજ્ય (Welfare state)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જ્યારે કેન્દ્ર અને રાજ્ય સરકારો પાસેથી કેટલીક સત્તાઓ પાછી ખેંચવામાં આવે છે અને સ્થાનિક સરકારને આપવામાં આવે છે, ત્યારે તેને નીચેમાંથી શું કહેવામાં આવે છે?",
+     "options": [
+      "કેન્દ્રીકરણ (Centralisation)",
+      "સંઘીય વ્યવસ્થા (Federalism)",
+      "વિકેન્દ્રીકરણ (Decentralisation)",
+      "લોકશાહી (Democracy)"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) વિકેન્દ્રીકરણ (Decentralisation)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં પંચાયતી રાજ પ્રણાલીનો સૌપ્રથમ ઉદ્ઘાાટન 1959 માં વડા પ્રધાન દ્વારા રાજસ્થાનના કયા જિલ્લામાં કરવામાં આવ્યો હતો?",
+     "options": [
+      "જોધપુર (Jodhpur)",
+      "ઉદયપુર",
+      "જયપુર",
+      "નાગૌર (Nagaur)"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) નાગૌર (Nagaur)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નવેમ્બર 2025 સુધીમાં, ગુજરાત સરકારની કઈ યોજના પશુધન ધરાવતા ખેડૂતોને 1 થી 20 દૂધાળાં પશુઓ સાથે ફાર્મ સ્થાપિત કરવામાં મદદ કરીને ડેરી ફાર્મિંગને પ્રોત્સાહન આપવા માટે વ્યાજની સબસિડી (Interest Subsidy) પૂરી પાડે છે?",
+     "options": [
+      "1 થી 20 દૂધાળાં પશુઓ સાથેના ફાર્મની સ્થાપના (Establishment of 1 to 20 Milch Animal Farm)",
+      "ગુજરાત દૂધાળાં પશુઓની નાણાકીય સહાય યોજના (Gujarat Milch Animal Finance Support Scheme)",
+      "સ્ટેટ કેટલ બ્રીડર્સ ઇન્ટરેસ્ટ બેનિફિટ પ્રોગ્રામ (State Cattle Breeders Interest Benefit Programme)",
+      "ગુજરાત લાઈવસ્ટોક ક્રેડિટ એસિસ્ટન્સ ઇનિશિએટિવ (Gujarat Livestock Credit Assistance Initiative)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) 1 થી 20 દૂધાળાં પશુઓ સાથેના ફાર્મની સ્થાપના (Establishment of 1 to 20 Milch Animal Farm)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નવેમ્બર 2025 સુધીમાં, ગુજરાત સરકારની કઈ યોજના આદિજાતિ જિલ્લાઓમાં ગર્ભવતી અને સ્તનપાન કરાવતી માતાઓને દૈનિક પૌષ્ટિક ભોજન, આયર્ન અને કેલ્શિયમ પૂરકો તથા માતા અને બાળકના સ્વાસ્થ્યને સુધારવા માટે આરોગ્ય શિક્ષણ પૂરું પાડે છે?",
+     "options": [
+      "પોષણ સુધા યોજના (Poshan Sudha Scheme)",
+      "પોષણ લક્ષ્મી યોજના (Poshan Laxmi Scheme)",
+      "અન્નપૂર્ણા યોજના (Annpurna Scheme)",
+      "પોષણ ભાગ્યલક્ષ્મી યોજના (Poshan Bhagyalaxmi Scheme)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) પોષણ સુધા યોજના (Poshan Sudha Scheme)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "પ્રથમ પંચવર્ષીય યોજનામાં, ભારત સરકાર તરફથી જે ક્ષેત્ર પર સૌથી વધુ ભાર મૂકવામાં આવ્યો હતો તે ક્ષેત્ર નીચેમાંથી કયું હતું?",
+     "options": [
+      "ખાણકામ અને ખનીજ",
+      "વીજળીનું ઉત્પાદન",
+      "ખેતી અને સિંંચાઈ",
+      "વિદેશી વેપારને પ્રોત્સાહન"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) ખેતી અને સિંંચાઈ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "વિરાટ કોહલીએ કયા દિગ્ગજ ક્રિકેટરના રેકોર્ડને વટાવી (Surpass) ને તેની રેકોર્ડબ્રેક 52મી ODI સદી હાંસલ કરી?",
+     "options": [
+      "રિકી પોન્ટિંંગ (Ricky Ponting)",
+      "કુમાર સંગકારા (Kumar Sangakkara)",
+      "બ્રાયન લારા (Brian Lara)",
+      "સચિન તેંડુલકર (Sachin Tendulkar)"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) સચિન તેંડુલકર (Sachin Tendulkar)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગુજરાત પ્રવાસન દ્વારા 22 સપ્ટેમ્બરથી 1 ઓક્ટોબર 2025 માટે જાહેર કરાયેલ વાઇબ્રન્ટ નવરાત્રિ ફેસ્ટિવલ 2025 કયા સ્થળે આયોજિત થવાનો હતો?",
+     "options": [
+      "ગુજરાત યુનિવર્સિટી ગ્રાઉન્ડ, અમદાવાદ",
+      "નવલખી મેદાન, વડોદરા",
+      "રેસ કોર્સ ગ્રાઉન્ડ, રાજકોટ",
+      "સાબરમતી રિવરફ્રન્ટ, અમદાવાદ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ગુજરાત યુનિવર્સિટી ગ્રાઉન્ડ, અમદાવાદ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કયો ભારતીય પુરસ્કાર ખાસ કરીને વ્યક્તિ ઓ અને સંસ્થાઓને પર્યાવરણીય સંરક્ષણમાં તેમના યોગદાન બદલ આપવામાં આવે છે?",
+     "options": [
+      "ઈન્દિરા ગાંધી પર્યાવરણ પુરસ્કાર",
+      "પદ્મશ્રીી (Padma Shri)",
+      "જનપદ શ્રીી (Janapada Shri)",
+      "દ્રોણાચાર્ય એવોર્ડ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઈન્દિરા ગાંધી પર્યાવરણ પુરસ્કાર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ઇ-ગવર્ન્સ સેવાનું ઉદાહરણ નીચે પૈકી કયું છે?",
+     "options": [
+      "ઓનલાઈન ખરીદી કરવી",
+      "ઓનલાઇન IT રિટર્ન્સ ફાઇલ કરવા",
+      "ફિલ્મો જોવી",
+      "ઓનલાઈન ગેમ્સ રમવી"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ઓનલાઇન IT રિટર્ન્સ ફાઇલ કરવા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કહેવતનો અર્થ આપો : પહેલું સુખ તે જાતે નર્યા",
+     "options": [
+      "તંદુરસ્તી તે પ્રથમ દુ:ખ",
+      "તંદુરસ્તી તે પ્રથમ સુખ",
+      "તંદુરસ્તી જાતે રાખવી પડે છે.",
+      "સુખી રહેવાથી તંદુરસ્તી વધે છે."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) તંદુરસ્તી તે પ્રથમ સુખ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કહેવતનો અર્થ આપો : ધીરજનાં ફળ મીઠાં",
+     "options": [
+      "ધૈર્ય રાખવાથી અનેક લાભ થાય છે.",
+      "ઝાડ પર પાકેલ ફળ વધારે મીઠું હોય છે.",
+      "વધારે પાકેલ ફળ બગડી જાય છે.",
+      "ધીરજ રાખવી નહીં."
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ધૈર્ય રાખવાથી અનેક લાભ થાય છે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સાચી જોડણી શોધો.",
+     "options": [
+      "ભાગોણ",
+      "ભાગોળ",
+      "ભાઘોળ",
+      "ભાઘોણ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ભાગોળ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "વિરુદ્ધાર્થી શબ્દ શોધો : સહેતુક",
+     "options": [
+      "સાધારણ",
+      "નિવારણ",
+      "નિર્હેતુક",
+      "નીર્હેતુક"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) નિર્હેતુક",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સમાસ ઓળખાવો : મૃગજળ",
+     "options": [
+      "દ્વિગુ",
+      "દ્વન્દ્વ",
+      "મધ્યમપદલોપી",
+      "ઉપપદ"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) મધ્યમપદલોપી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સમાનાર્થી શબ્દ શોધો : વર",
+     "options": [
+      "લગ્ન",
+      "મંડપ",
+      "કંથ",
+      "મોડું"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) કંથ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "અલંકાર ઓળખાવો : હવે નજરનો ભાર, જીવનનો થઈ બેઠો આધાર.",
+     "options": [
+      "ઉપમા",
+      "અનન્વય",
+      "અંત્યાનુપ્રાસ",
+      "રૂપક"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) અંત્યાનુપ્રાસ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "શુદ્ધ વિધાન શોધો.",
+     "options": [
+      "રસ્તે રખળવાનો અમને આનંદ છે.",
+      "રસ્તે રખડવાનો અમને આનદ છે.",
+      "રસ્તે રખડવાનો અમને આનંદ છું.",
+      "રસ્તે રખડવાનો અમને આનંદ છે."
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) રસ્તે રખડવાનો અમને આનંદ છે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "શુદ્ધ વિધાન શોધો.",
+     "options": [
+      "હે કુશળ ખલાસી તું નાવને બેકાળજીથી હંકારતો નહી.",
+      "હે કુશળ ખલાસી, તું નાવને બેકાળજીથી હંકારતો નહીં.",
+      "હે કુશળ ખલાસી, તું નાવને બેકાડજીથી હંકારતો નહી.",
+      "હે કુશળ ખલાસી, તુ નાવને બેકાળજીથી હંકારતો નહી."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) હે કુશળ ખલાસી, તું નાવને બેકાળજીથી હંકારતો નહીં.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "શુદ્ધ વિધાન શોધો.",
+     "options": [
+      "બંદૂકની ગોળી કઈ બાજુથી આવી હતી ?",
+      "બંદૂકની ગોળી કંઈ બાજુથી આવી હતી ?",
+      "બંદૂકની ગોળી કઈ બાજુથી આવી હતી.",
+      "બંદૂકની ગોળી કંઈ બાજુથી આવી હતી."
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) બંદૂકની ગોળી કઈ બાજુથી આવી હતી ?",
+     "subject": "PYQ"
+    },
+    {
+     "question": "શુદ્ધ વિધાન શોધો.",
+     "options": [
+      "શિલ્પા તારા, અક્ષર સુંદર છે.",
+      "શિલ્પા, તારા અક્ષર સુંદર છે.",
+      "શિલ્પા તારા અક્ષર, સુંદર છે.",
+      "શિલ્પા તારા સુંદર છે અક્ષર."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) શિલ્પા, તારા અક્ષર સુંદર છે.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચે આપેલ પંક્તિ નો અલંકાર ઓળખાવો. ડોલતો ડુંગર ઈ તો અમારો સસરો જો.",
+     "options": [
+      "ઉપમા અલંકાર",
+      "રૂપક અલંકાર",
+      "ઉત્પ્રેક્ષા અલંકાર",
+      "અનન્વય અલંકાર"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) રૂપક અલંકાર",
+     "subject": "PYQ"
+    },
+    {
+     "question": "શબ્દ સમૂહ માટે એક શબ્દ શોધો : રથ હાંકનાર",
+     "options": [
+      "બાહુક",
+      "સારથિ",
+      "સાથી",
+      "સથેવ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સારથિ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સંધિ છોડો : જગદ્ગુુરુ",
+     "options": [
+      "જગત + ગુરુ",
+      "જગત્ + ગુરુ",
+      "જગદ્ + ગુરુ",
+      "જગદ + ગુરુ"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) જગત્ + ગુરુ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "છંદ ઓળખાવો : લાંબા જોડે ટૂંકો જાય, મરે નહીં તો માંદો થાય",
+     "options": [
+      "મંદાક્રાંતા",
+      "ચોપાઈ",
+      "શિખરિણી",
+      "સ્રગ્ધરા"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ચોપાઈ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate option to fill in the blank. Select 'No article needed' if no article is required in the blank. It was ___ honour to meet her.",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "No article needed"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) an",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Complete the following sentence by using the correct option. He always goes to ________ theatre.",
+     "options": [
+      "a",
+      "the",
+      "an",
+      "for"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) the",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate option to fill in the blank. He whispered ___ so that no one else could hear him.",
+     "options": [
+      "softly",
+      "loudly",
+      "angrily",
+      "proudly"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) softly",
+     "subject": "PYQ"
+    },
+    {
+     "question": "A sentence divided into multiple segments is given below. The first segment is fixed, while the rest have been jumbled up. Rearrange the jumbled segments to form a coherent statement. Good manners are important / (P) to function as a civilised community / (Q) for maintaining harmony / (R) among people / (S) and respect",
+     "options": [
+      "QSRP",
+      "PQSR",
+      "RPQS",
+      "QRSP"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) QSRP",
+     "subject": "PYQ"
+    },
+    {
+     "question": "A sentence divided into multiple segments is given below. The first segment is fixed, while the rest have been jumbled up. Rearrange the jumbled segments to form a coherent statement. Technology has made communication easier (P) we can instantly connect (Q) with people across the globe (R) using smartphones and the internet, (S) in today’s modern world;",
+     "options": [
+      "SRPQ",
+      "QPRS",
+      "RPQS",
+      "QPSR"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) SRPQ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Out of the four alternatives, choose the one that can be used as a substitute for the bracketed word segment. The museum employed a/an (expert who studies ancient human history through artifacts) who helps uncover and preserve the past.",
+     "options": [
+      "Historian",
+      "Geologist",
+      "Biologist",
+      "Archaeologist"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) Archaeologist",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Out of the four alternatives, choose the one that can be used as a substitute for the bracketed word segment. The audience admired a (person who writes poems) for expressing feelings and ideas creatively through verse.",
+     "options": [
+      "Poet",
+      "Novelist",
+      "Writer",
+      "Lyricist"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) Poet",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate ANTONYM of the word in the brackets. Reena was once (lazy) and careless about her work, but now she has changed; she is no more idle or slow with her work nor sleepy at all and completes her tasks on time.",
+     "options": [
+      "Idle",
+      "Slow",
+      "Sleepy",
+      "Active"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) Active",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate ANTONYM of the word in the brackets to fill in the blank. Garima was ___________(optimistic) about her future, but after several failures, she became doubtful and negative.",
+     "options": [
+      "Cheerful",
+      "Positive",
+      "Hopeful",
+      "Pessimistic"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) Pessimistic",
+     "subject": "PYQ"
+    },
+    {
+     "question": "In the following question, a segment of a statement has been given in brackets. You are required to replace the segment with the correct idiom given in the options. Kanika was (very happy) when she heard that she topped her school exams.",
+     "options": [
+      "head over heels",
+      "in a pickle",
+      "over the moon",
+      "in hot water"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) over the moon",
+     "subject": "PYQ"
+    },
+    {
+     "question": "In the following question, a segment of a statement has been given in brackets. You are required to replace the segment with the correct idiom given in the options. By telling her friend everything, Reena (revealed the secret) without even realising it.",
+     "options": [
+      "hit the sack",
+      "spilled the beans",
+      "kicked the bucket",
+      "blew the whistle"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) spilled the beans",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate option that can rectify the given sentence. Tomorrow at 10 am, I will cooking my breakfast.",
+     "options": [
+      "will cook",
+      "will be cooking",
+      "will have cooked",
+      "cooking"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) will be cooking",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the option that expresses the given sentence in active voice. The work was done by them.",
+     "options": [
+      "They do the work.",
+      "They did the work.",
+      "They will do the work.",
+      "They are doing the work."
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) They did the work.",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the correct option to fill in the blank and complete the sentence in direct speech. Indirect: She told him to use his pen. Direct: She said to him, “__________.”",
+     "options": [
+      "Use your pen",
+      "You use your pen",
+      "You should use your pen",
+      "Use his pen"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) Use your pen",
+     "subject": "PYQ"
+    },
+    {
+     "question": "Select the most appropriate option to fill in the blank. She wore a beautiful ______ on her finger.",
+     "options": [
+      "ring",
+      "wring",
+      "rung",
+      "rink"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ring",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નવજાત શિશુનો શ્વસનમાર્ગ (Airway)ને સાફ કરવા માટે કયા ઉપકરણ/સાધનનો ઉપયોગ થાય છે?",
+     "options": [
+      "વેક્યુુમ પંપ (Vacuum pump)",
+      "સ્ટેથોસ્કોપ",
+      "બેગ અને માસ્ક",
+      "મ્યુકસ એક્સટ્રેેક્ટર (Mucus extractor)"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) મ્યુકસ એક્સટ્રેેક્ટર (Mucus extractor)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "બાળ કલ્યાણનો અર્થ મુખ્યત્વે શું છે?",
+     "options": [
+      "માત્ર બીમાર બાળકોની સંભાળ રાખવી",
+      "શાળાના બાળકોને ભોજન પૂરું પાડવું",
+      "તમામ બાળકોના સલામતી, આરોગ્ય અને સુખાકારીની ખાતરી કરવી",
+      "માત્ર શાળાઓમાં બાળકોની નોંધણી કરવી"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) તમામ બાળકોના સલામતી, આરોગ્ય અને સુખાકારીની ખાતરી કરવી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નવજાત શિશુમાં ખોપરીના આગળના ભાગમાં સ્થિત મોટા અને હીરાના આકારના કર્પરી કલા (fontanelle)ને શું કહેવામાં આવે છે?",
+     "options": [
+      "પશ્વ કર્પરી કલા (Posterior fontanelle)",
+      "કર્ણમૂલક કર્પરી કલા (Mastoid fontanelle)",
+      "અગ્ર કર્પરી કલા (Anterior fontanelle)",
+      "સ્ફેનોઇડલ કર્પરી કલા (Sphenoidal fontanelle)"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) અગ્ર કર્પરી કલા (Anterior fontanelle)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નવજાત શિશુના પુનશ્ચેતનક્રિયા (Resuscitation)માં પ્રથમ પગલું ક્યુંું છે?",
+     "options": [
+      "વાતમાર્ગક (Airway) સાફ કરીને બાળકને ઉત્તેજિત (Stimulate) કરવું",
+      "બાળકના હૃદયના ધબકારાનું તપાસ કરવું",
+      "છાતીનું સંકોચન (Chest Compressions) તરત જ શરૂ કરવું",
+      "માસ્ક દ્વારા ઓક્સિજન એડમિનિસ્ટર કરવું"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) વાતમાર્ગક (Airway) સાફ કરીને બાળકને ઉત્તેજિત (Stimulate) કરવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નવજાત શિશુમાં સર્ફેક્ટન્ટ (Surfactant)ની ઉણપને કારણે થતા સામાન્ય શ્વસન વિકારને ____________કહેવાય છે.",
+     "options": [
+      "રેસ્પિરેટરી ડિસ્ટ્રેેસ સિન્ડ્રોોમ (Respiratory distress syndrome)",
+      "મેકોનિયમ એસ્પિરેશન (Meconium aspiration)",
+      "ન્યુમોનિયા (Pneumonia)",
+      "બ્રોન્કિઓલાઇટિસ (Bronchiolitis)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) રેસ્પિરેટરી ડિસ્ટ્રેેસ સિન્ડ્રોોમ (Respiratory distress syndrome)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કઈ સંસ્થા દ્વારા IMNCI (ઈન્ટીગ્રેટેડ મેનેજમેન્ટ ઓફ નિયોનેટલ એન્ડ ચાઇલ્ડહૂડ ઇલનેસ) વ્યૂહરચના વિકસાવવામાં આવી હતી?",
+     "options": [
+      "WHO",
+      "NPAC અને PMSMA",
+      "કૌટુંબિક આરોગ્ય અને કલ્યાણ (Family health and welfare)",
+      "ભારત સરકાર (Government of India)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) WHO",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કઈ રસી જન્મ સમયે આપવી જોઈએ?",
+     "options": [
+      "BCG, OPV-0 અને હેપેટાઇટિસ B",
+      "OPV, DPT, અને ઓરી (Measles)",
+      "DPT, પેન્ટાવેલેન્ટ (Pentavalent) અને IPV",
+      "DPT, ઓરી (Measles) અને વિટામિન A"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) BCG, OPV-0 અને હેપેટાઇટિસ B",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કઈ યોજના ભારતમાં માતાઓ અને નવજાત શિશુઓ માટે મફત સારવાર, પરિવહન અને નિદાન પૂરું પાડે છે?",
+     "options": [
+      "પ્રધાનમંત્રી મિશન વંદના યોજના",
+      "રાષ્ટ્રીીય બાળ સ્વાસ્થ્ય કાર્યક્રમ",
+      "જનની શિશુ સુરક્ષા કાર્યક્રમ",
+      "આયુષ્માન ભારત હેલ્થ મિશન"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) જનની શિશુ સુરક્ષા કાર્યક્રમ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયું \"બાળ આરોગ્ય સંભાળની વર્તમાન વિભાવના (Current concept of child health care)\" નું શ્રેેષ્ઠ વર્ણન કરે છે?",
+     "options": [
+      "પરિવાર કેન્દ્રિ ત સંભાળ (Family centered care)",
+      "સામાન્યીકૃત સારવાર પ્રોટોકોલ",
+      "નવજાત શિશુની સંભાળ પૂરી પાડવી",
+      "પોષણ સંબંધી પુનર્વસન પ્રોટોકોલ (Nutritional rehabilitation protocol)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) પરિવાર કેન્દ્રિ ત સંભાળ (Family centered care)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "પોશ્ચરીયર ફોન્ટેનેલ (Posterior fontanelle) સામાન્ય રીતે________ માં બંધ થઈ જાય છે.",
+     "options": [
+      "6-8 અઠવાડિયા",
+      "4-6 અઠવાડિયા",
+      "8-10 અઠવાડિયા",
+      "10-12 અઠવાડિયા"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) 6-8 અઠવાડિયા",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગર્ભાવસ્થા (Pregnancy) દરમિયાન નીચેનામાંથી કઈ સૌથી સામાન્ય નાની બીમારી (Minor Ailment) છે?",
+     "options": [
+      "ઉબકા આવવા (Nausea) અને ઉલટી થવી",
+      "આંખે ધૂંધળું દેખાવું (Blurred vision)",
+      "નાકમાંથી લોહી નીકળવું (Nose bleeding)",
+      "આંગળીઓમાં સોજો (Swelling) થવો"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઉબકા આવવા (Nausea) અને ઉલટી થવી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જો માતાને શું હોય તો પ્રેગનેન્સીને ઉચ્ચ જોખમ માનવામાં આવે છે?",
+     "options": [
+      "BMI 18.5 થી 24.9 ની વચ્ચે હોય",
+      "મૃતશિશુજન્મ (stillbirth)નો અગાઉનો ઇતિહાસ હોય",
+      "નિયમિત જન્મપૂર્વની તપાસો (antenatal checkups) હોય",
+      "હિમોગ્લોબિનનું સ્તર 12 g/dl થી ઉપર હોય"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) મૃતશિશુજન્મ (stillbirth)નો અગાઉનો ઇતિહાસ હોય",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગર્ભાવસ્થા દરમિયાન વધુ બ્લડ સુગર (High Blood Sugar)ને ________ કહેવામાં આવે છે.",
+     "options": [
+      "જેસ્ટેશનલ હાયપરટેન્શન (Gestational hypertension)",
+      "હાયપરમેસિસ ગ્રેવિડેરમ (Hyperemesis gravidarum)",
+      "પ્લેસેન્ટા પ્રિવિયા (Placenta previa)",
+      "જેસ્ટેશનલ ડાયાબિટીસ (Gestational Diabetes)"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) જેસ્ટેશનલ ડાયાબિટીસ (Gestational Diabetes)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક જ સગર્ભતા (Single Pregnancy)માં ચાર બાળકો સાથે ગર્ભવતી સ્ત્રીને તબીબી ભાષામાં શું કહેવામાં આવે છે?",
+     "options": [
+      "ટ્વિન પ્રેગ્નેન્સી",
+      "ટ્રિપ્લેટ પ્રેગ્નેન્સી",
+      "ક્વોોડ્રાાપ્લેટ પ્રેગ્નેન્સી",
+      "ક્વિ ન્ટુપ્લેટ પ્રેગ્નેન્સી"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) ક્વોોડ્રાાપ્લેટ પ્રેગ્નેન્સી",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ડિલિવરીના પ્રકારોના સંબંધમાં VBAC નો અર્થ શું છે?",
+     "options": [
+      "વજાઇનલ બર્થ આફ્ટર સિઝેરિયન (Vaginal Birth After Cesarean)",
+      "વજાઇનલ બર્થ ઓલ્સો ક્રોસીંગ (Vaginal Birth Also Crossing)",
+      "વજાઇનલ બેબી એન્ડ કેર (Vaginal Baby And Care)",
+      "વજાઇનલ બ્રિ ચ અસિસ્ટેડ સિઝેરિયન (Vaginal Breech Assisted Cesarean)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) વજાઇનલ બર્થ આફ્ટર સિઝેરિયન (Vaginal Birth After Cesarean)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ફલનકાળ (Gestation)ના 36-38 અઠવાડિયામાં ગર્ભજળ (Amniotic Fluid)ની સામાન્ય માત્રા કેટલી હોય છે?",
+     "options": [
+      "800-1000 ml",
+      "1500-2000 ml",
+      "250-500 ml",
+      "1250-1500 ml"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) 800-1000 ml",
+     "subject": "PYQ"
+    },
+    {
+     "question": "શુક્રકોષ અને અંડકોષ યુગ્મિત થઈ એક કોષ બનાવે છે જેમાં એક જ કોષકેન્દ્ર (Nucleus) હોય છે. આ કોષને શું કહેવામાં આવે છે?",
+     "options": [
+      "ઝાયગોટ (Zygote)",
+      "મોરુલા (Morula)",
+      "ડેસિડુઆ (Decidua)",
+      "ટ્રોોફોબ્લાસ્ટ (Trophoblast)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઝાયગોટ (Zygote)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કઈ ગર્ભના સ્વાસ્થ્ય (Foetal Well-being)નું મૂલ્યાંકન કરવા માટેની બિન-આક્રમક (Non-Invasive) પદ્ધતિ છે?",
+     "options": [
+      "અલ્ટ્રાાસાઉન્ડ તપાસ (Ultrasound examination)",
+      "ગર્ભાવરણીય અંકુરનું સેમ્પલિંંગ (Chorionic villus sampling)",
+      "ગર્ભજળનિષ્કાસન (Amniocentesis)",
+      "કોર્ડોસેન્ટેસિસ (Cordocentesis)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) અલ્ટ્રાાસાઉન્ડ તપાસ (Ultrasound examination)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "અલ્પગર્ભજળતા (Oligohydramnios)નો અર્થ શું છે?",
+     "options": [
+      "ગર્ભજળ (Amniotic Fluid)ની માત્રામાં ઘટાડો",
+      "ગર્ભજળની માત્રામાં વધારો",
+      "ગર્ભજળની ગેરહાજરી",
+      "ગર્ભીય રક્ત (Foetal Blood)નું ગર્ભજલકોષ્ઠ (Amniotic cavity)માં લીકેજ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ગર્ભજળ (Amniotic Fluid)ની માત્રામાં ઘટાડો",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કઈ સ્થિતિ ફલન (Gestation)ના 20 અઠવાડિયા પછી પ્રોટીનમૂત્રમેહ (Proteinuria) સાથે બ્લડ પ્રેશરમાં વધારો દર્શાવે છે?",
+     "options": [
+      "પૂર્વસગર્ભવિષતા (Pre-eclampsia)",
+      "દીર્ઘકાલી અતિરુધિરદાબ (Chronic hypertension)",
+      "સગર્ભવિષતા (Eclampsia)",
+      "સગર્ભાવસ્થીય મધુપ્રમેહ (Gestational diabetes)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) પૂર્વસગર્ભવિષતા (Pre-eclampsia)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગર્ભજળ (Amniotic fluid)નું પ્રમાણ માપવા માટે કયા માપનો ઉપયોગ થાય છે?",
+     "options": [
+      "એમ્નિઓટિક ફ્લૂઈડ વોલ્યુમ",
+      "એમ્નિઓટિક ફ્લૂઈડ પોકેટ્સ",
+      "એમ્નિઓટિક ફ્લૂઈડ ઇંડેક્સ",
+      "એમ્નિઓટિક ફ્લૂઈડ પોકેટ લેન્થ"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) એમ્નિઓટિક ફ્લૂઈડ ઇંડેક્સ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "પ્રસૂતિશાસ્ત્ર અને સ્ત્રીરોગવિજ્ઞાાન (Obstetrics and Gynaecology)ના સંદર્ભમાં PROM નું સાચું પૂર્ણ સ્વરૂપ શું છે?",
+     "options": [
+      "પોસ્ટમેચ્યુર રપ્ચર ઓફ મ્યુકસ (Postmature Rupture of Mucus)",
+      "પ્રિમેચ્યુર રપ્ચર ઓફ મેમ્બ્રેન્સ (Premature Rupture of Membranes)",
+      "પ્રિ-લેબર રપ્ચર ઓફ મેમ્બ્રેન્સ (Pre-labor Rupture of Membranes)",
+      "પેન રપ્ચર ઓફ મેથડ્સ (Pan Rupture of Methods)"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) પ્રિમેચ્યુર રપ્ચર ઓફ મેમ્બ્રેન્સ (Premature Rupture of Membranes)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયું માસિક ચક્ર (Menstrual Cycle)ની શરૂઆતને ટ્રિગર કરે છે?",
+     "options": [
+      "અંડનું ફલિનીકરણ (Fertilization of the egg)",
+      "અંડનું ફલિનીકરણ ન થવું (Unfertilization of the egg)",
+      "ઊંઘની સમસ્યાઓ/વિકારો (Sleep disorders)",
+      "અયોગ્ય ખોરાક (Improper food)"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) અંડનું ફલિનીકરણ ન થવું (Unfertilization of the egg)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "સગર્ભતામાં ઉરદાહ (Heartburn) મુખ્યત્વે શાના કારણે થાય છે?",
+     "options": [
+      "અધ: અન્નનળી દ્વારરક્ષક (Lower Oesophageal Sphincter)ના શિથિલન (Relaxation)ને કારણે",
+      "લહરિગતિ (Peristalsis)ની હલનચલનમાં વધારાને કારણે",
+      "ખાવાની રુચિ (Sense of appetite)માં ઘટાડાને કારણે",
+      "આંતરડામાં એસિડના સ્ત્રાવ (Acid Secretion)માં થયેલ ઘટાડાને કારણે"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) અધ: અન્નનળી દ્વારરક્ષક (Lower Oesophageal Sphincter)ના શિથિલન (Relaxation)ને કારણે",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ફલનકાળ (Gestation)ના 24 અઠવાડિયામાં ફંડલ ઊંચાઈ (Fundal height) સામાન્ય રીતે કયા સ્તરે હોય છે?",
+     "options": [
+      "અમ્બિલિકસ (Umbilicus)",
+      "ઝીફિસ્ટર્નમ (Xiphisternum)",
+      "સિમ્ફિસિસ પ્યૂબિસ (Symphysis pubis)",
+      "કોસ્ટલ માર્જિન (Costal margin)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) અમ્બિલિકસ (Umbilicus)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જાહેર આરોગ્ય અને સમુદાય આરોગ્ય કાર્યક્રમો (WHO દ્વારા ઉપયોગમાં લેવાયેલ)ના સંદર્ભમાં WASH શબ્દનો સંક્ષેપ ____________ માટે વપરાય છે.",
+     "options": [
+      "વેસ્ટ, એર અને શેલ્ટર",
+      "વેસ્ટ, સેફ્ટિ અને હેલ્થ",
+      "વોટર, એગ્રિકલ્ચર અને શેલ્ટર",
+      "વોટર, સેનિટેશન અને હાયજીન"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) વોટર, સેનિટેશન અને હાયજીન",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જે દૂધ સ્તનપાનની શરૂઆતમાં આવે છે અને બાળકની તરસ છીપાવવા માટે મોટે ભાગે પાણીયુક્ત હોય છે તેને શું કહેવામાં આવે છે?",
+     "options": [
+      "ફોરમિલ્ક (Foremilk)",
+      "હિન્ડમિલ્ક (Hindmilk)",
+      "કોલોસ્ટ્રમ (Colostrum)",
+      "ટ્રાાન્ઝીશનલ મિલ્ક (Transitional milk)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ફોરમિલ્ક (Foremilk)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતીય આહારમાં કયું પોષક તત્ત્વ ઊર્જાનું મુખ્ય સ્ત્રોત છે?",
+     "options": [
+      "કાર્બોહાઈડ્રેેટ્સ",
+      "પ્રોટીન્સ",
+      "વિટામિન્સ",
+      "ખનિજો"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) કાર્બોહાઈડ્રેેટ્સ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ICMR–NIN મુજબ, \"માય પ્લેટ ફોર ધ ડે (My Plate for the Day)\" મોડેલ દૈનિક આહારને દર્શાવે છે, જે આશરે કેટલી ઊર્જા પૂરી પાડે છે?",
+     "options": [
+      "1000 kcal",
+      "2000 kcal",
+      "5000 kcal",
+      "10000 kcal"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) 2000 kcal",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કઈ સ્તનપાનને પ્રોત્સાહન આપવા માટે ANM ની મુખ્ય જવાબદારી છે?",
+     "options": [
+      "માતાઓને ઇન્જેક્શન્સ આપવા",
+      "સ્તનપાન અને વિશિષ્ટ આહાર (Exclusive feeding)પર માતાઓને કાઉન્સેલિ કરવું",
+      "માતાઓને માતાના દૂધની સાથે પાણી આપવાની સલાહ આપવી",
+      "એક મહિના પછી સ્તનપાનને ફોર્મ્યુલા દૂધ (Formula milk)થી બદલવું"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સ્તનપાન અને વિશિષ્ટ આહાર (Exclusive feeding)પર માતાઓને કાઉન્સેલિ કરવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "તીક્ષ્ણ અસમાન સાધન દ્વારા કરવામાં આવેલ ઘાવ (Cut)ને શું કહેવામાં આવે છે?",
+     "options": [
+      "ચીરાવાળો ઘાવ (Lacerated wound)",
+      "ચકામાં ઘાવ (Contused wound)",
+      "અંતશ્ચછેદી ઘાવ (Incised wound)",
+      "બંધ ઘાવ (Closed wound)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ચીરાવાળો ઘાવ (Lacerated wound)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ધનુર બીજાણુઓ (Clostridium tetani spores)ના પ્રવેશને રોકવા માટે એક દાઝેલા દર્દીને પ્રોફિલેક્સિસ (Prophylaxis) તરીકે નીચેનામાંથી કયું ઇન્જેક્શન આપવામાં આવે છે?",
+     "options": [
+      "એન્ટિ-રેબિઝ વેક્સિન",
+      "ટિટાનસ ટોક્સોઇડ ઈન્જેક્શન",
+      "વિટામિન B કોમ્પ્લેક્સ ઈન્જેક્શન",
+      "એન્ટીપાયરેટિક ઈન્જેક્શન"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) ટિટાનસ ટોક્સોઇડ ઈન્જેક્શન",
+     "subject": "PYQ"
+    },
+    {
+     "question": "આપેલ વિકલ્પોમાંથી કયું સ્વસ્થ જીવનશૈલી (Healthy lifestyle) માટેના સ્વાસ્થ્ય શિક્ષણનું એક ઘટક નથી?",
+     "options": [
+      "સંતુલિત (Balanced) અને પૌષ્ટિક આહારને પ્રોત્સાહન આપવું",
+      "નિયમિત યોગ કરવું",
+      "દરરોજ ધ્યાન (Meditation) કરવું",
+      "તમાકુ અને દારૂના ઉપયોગને સમર્થન આપવું"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) તમાકુ અને દારૂના ઉપયોગને સમર્થન આપવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ત્વચાના ક્યાંાં દૂષણનું કારણ ચેપગ્રસ્ત ટિક (Infected Tick)ની ચગદાયેલી (Crushed) પેશીઓ અથવા મળ બની શકે છે?",
+     "options": [
+      "ટિક ટાઈફસ (Tick typhus)",
+      "ક્યૂૂ-જ્વર (Q fever)",
+      "સાલ્મોનેલોસિસ (Salmonellosis)",
+      "ટેનિયાસિસ (Taeniasis)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ટિક ટાઈફસ (Tick typhus)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "પ્રાથમિક સારવાર આપતી વખતે, એક ANM એવા દર્દીની સારવાર કરે છે જેની ત્વચા પર ઝેરી પદાર્થ ઢોળાયો છે. તો નીચેનામાંથી કયું પહેલું અને સૌથી યોગ્ય પગલું હોવું જોઈએ?",
+     "options": [
+      "અસરગ્રસ્ત ભાગને કાપડથી ચુસ્ત રીતે ઢાંકી દેવું",
+      "તે ભાગને સેવલોન અને પોવિડોન-આયોડિન (બીટાડીન)થી 1 કલાક માટે ઘસવું",
+      "અસરગ્રસ્ત ત્વચાને વહેતા પાણી (Running water)થી તરત જ 15-20 મિનિટ માટે ધોવું",
+      "ઝેરને મંદ કરવા માટે મલ્ટીવિટામીન ઈન્જેક્શન અને મુખમાર્ગી તરલ પદાર્થો (Oral fluids) આપવા"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) અસરગ્રસ્ત ત્વચાને વહેતા પાણી (Running water)થી તરત જ 15-20 મિનિટ માટે ધોવું",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કઈ સ્ત્રીઓ માટે કાયમી કુટુંબ નિયોજન (Permanent family planning)ની એક પદ્ધતિ છે?",
+     "options": [
+      "અંડનલિકા-પૂર્ણછેદન (Tubectomy)",
+      "શુક્રનલિકા-પૂર્ણછેદન (Vasectomy)",
+      "સ્ત્રી નિરોધ (Female condom)",
+      "મુખમાર્ગી ગર્ભનિરોધક (Oral contraceptive)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) અંડનલિકા-પૂર્ણછેદન (Tubectomy)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયું વસ્તી નિયંત્રણનું એક પગલું નથી?",
+     "options": [
+      "કુટુંબ નિયોજન પદ્ધતિઓ (Family planning methods)",
+      "ગરીબીમાં ઘટાડો કરવો (Poverty reduction)",
+      "સ્ત્રી સાક્ષરતામાં વધારો કરવો",
+      "સુધારેલ તબીબી અને આરોગ્ય સુવિધાઓ"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) સુધારેલ તબીબી અને આરોગ્ય સુવિધાઓ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ગર્ભધારણ પછીની પદ્ધતિઓ માટે મિફેપ્રિસ્ટોન (Mifepristone) અને મિસોપ્રોસ્ટોલ (Misoprostol)ના ઉપયોગને ___________ તરીકે ઓળખવામાં આવે છે.",
+     "options": [
+      "મુખમાર્ગી ગર્ભપાતક પદ્ધતિ (Oral abortifacient method)",
+      "ઇન્ટ્રાાયુટરિન ડિવાઇસ પદ્ધતિ (Intrauterine device method)",
+      "વજાઈનલ રિંંગ પદ્ધતિ (Vaginal ring method)",
+      "ગ્રીવાના શ્લેેષ્મની પદ્ધતિ (Cervical mucus method)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) મુખમાર્ગી ગર્ભપાતક પદ્ધતિ (Oral abortifacient method)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "એક ચોક્કસ વય જૂથમાં એક વર્ષમાં 1000 પરિણીત સ્ત્રીઓમાં જીવંત જન્મોની સંખ્યાને કઈ રીતે ઓળખવામાં આવે છે?",
+     "options": [
+      "વયલક્ષી પ્રજનન દર (Age-specific fertility rate)",
+      "સામાન્ય પ્રજનન દર (General fertility rate)",
+      "કુલ પ્રજનન દર (Gross reproduction rate)",
+      "સમાનતાલક્ષી જન્મ દર (Parity-specific birth rate)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) વયલક્ષી પ્રજનન દર (Age-specific fertility rate)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કઈ પદ્ધતિમાં લોકોને સીધા પ્રશ્નોો પૂછીને માહિતી એકત્રિત કરવામાં આવે છે?",
+     "options": [
+      "ઇન્ટરવ્યૂ પદ્ધતિ (Interview method)",
+      "દસ્તાવેજની સમીક્ષા પદ્ધતિ (Document review method)",
+      "સહભાગી અવલોકન પદ્ધતિ (Participant observation method)",
+      "ડિકલેરેટિવ પદ્ધતિ (Declarative method)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) ઇન્ટરવ્યૂ પદ્ધતિ (Interview method)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "આયુષ્માન ભારત યોજના હેઠળ શાળાના શિક્ષકોને દર અઠવાડિયે એક કલાક માટે આરોગ્યના પ્રોત્સાહન અને રોગ નિવારણ પ્રવૃત્તિઓ હાથ ધરવા માટે કયો ટર્મ (Term) આપવામાં આવ્યો છે?",
+     "options": [
+      "શાળા આરોગ્ય નર્સીસ (School Health Nurses)",
+      "શાળા આરોગ્ય સ્વયંસેવકો (School Health Volunteers)",
+      "આરોગ્ય અને સુખાકારી રાજદૂતો (Health and Wellness Ambassadors)",
+      "આરોગ્ય શિક્ષણ સંયોજકો (Health Education Coordinators)"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) આરોગ્ય અને સુખાકારી રાજદૂતો (Health and Wellness Ambassadors)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "શાળા આરોગ્ય કાર્યક્રમ હેઠળ આરોગ્ય શિક્ષણમાં મુખ્યત્વે નીચેનામાંથી શેનો સમાવેશ થાય છે?",
+     "options": [
+      "વ્યક્તિ ગત સ્વચ્છતા (Personal hygiene)",
+      "આવકનું સૃજન (Income generation)",
+      "કુટુંબ વ્યવસ્થાપન",
+      "રેકોર્ડ જાળવણી"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) વ્યક્તિ ગત સ્વચ્છતા (Personal hygiene)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં કયા વર્ષે એક્સપાન્ડેડ પ્રોગ્રામ ઓન ઇમ્યુનાઇઝેશન (EPI) નું નામ બદલીને યુનિવર્સલ ઇમ્યુનાઇઝેશન પ્રોગ્રામ (UIP) કરવામાં આવ્યું?",
+     "options": [
+      "1970",
+      "1980",
+      "1985",
+      "1990"
+     ],
+     "correctIndex": 2,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (C) 1985",
+     "subject": "PYQ"
+    },
+    {
+     "question": "7 જાન્યુઆરી 2014 ના રોજ નીચેનામાંથી કયો કાર્યક્રમ કિશોરોના સર્વાંગી વિકાસને સુનિશ્ચિ ત કરવા માટે આરોગ્ય અને પરિવાર કલ્યાણ મંત્રાલય દ્વારા શરૂ કરવામાં આવ્યો હતો?",
+     "options": [
+      "રાષ્ટ્રીીય યુવા આરોગ્ય મિશન",
+      "બાળ સ્વાસ્થ્ય અભિયાન",
+      "કિશોર વિકાસ યોજના",
+      "રાષ્ટ્રીીય કિશોર સ્વાસ્થ્ય કાર્યક્રમ"
+     ],
+     "correctIndex": 3,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (D) રાષ્ટ્રીીય કિશોર સ્વાસ્થ્ય કાર્યક્રમ",
+     "subject": "PYQ"
+    },
+    {
+     "question": "ભારતમાં નીચેનામાંથી કઈ રસી યુનિવર્સલ ઇમ્યુનાઇઝેશન પ્રોગ્રામ (UIP) હેઠળ આપવામાં આવતી નથી?",
+     "options": [
+      "પીતજ્વર (Yellow fever)",
+      "BCG",
+      "OPV",
+      "હેપ B (Hep B)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) પીતજ્વર (Yellow fever)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "નીચેનામાંથી કયા સામાજિક-સ્તરનો કાર્યકર જનની સુરક્ષા યોજના હેઠળ લાભાર્થીઓને ઓળખવામાં એક મુખ્ય ભૂમિકા ભજવે છે?",
+     "options": [
+      "એક્રેડિટેડ સોશિયલ હેલ્થ એક્ટિવિસ્ટ (ASHA)",
+      "આંગણવાડી કાર્યકર્તા",
+      "આંગણવાડી વર્કર (AWW)",
+      "વિલેજ હેલ્થ નર્સ (VHN)"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) એક્રેડિટેડ સોશિયલ હેલ્થ એક્ટિવિસ્ટ (ASHA)",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કઈ રાષ્ટ્રીીય પહેલ હેઠળ જનની સુરક્ષા યોજના એક સુરક્ષિત માતૃત્વ હસ્તક્ષેપ (Motherhood Intervention) છે?",
+     "options": [
+      "રાષ્ટ્રીીય આરોગ્ય મિશન",
+      "રાષ્ટ્રીીય વસ્તી નીતિ",
+      "સંકલિત બાળ વિકાસ યોજના",
+      "રાષ્ટ્રીીય બાળ સ્વાસ્થ્ય કાર્યક્રમ"
+     ],
+     "correctIndex": 0,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (A) રાષ્ટ્રીીય આરોગ્ય મિશન",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જનની સુરક્ષા યોજના (JSY) કયા મુખ્ય ઉદ્દેેશ્ય સાથે શરૂ કરવામાં આવી હતી?",
+     "options": [
+      "બાળકોને પોષણયુક્ત પૂરકો (Nutrition supplements) પૂરા પાડવા",
+      "સંસ્થાકીય પ્રસૂતિને પ્રોત્સાહન આપીને માતા (Maternal) અને નવજાત શિશુના મૃત્યુદર (Neonatal Mortality)માં ઘટાડો કરવો",
+      "મહિલાઓના શિક્ષણ માટે નાણાકીય સહાય ઓફર કરવી",
+      "શિશુઓને મફત રસીકરણ પૂરું પાડવું"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સંસ્થાકીય પ્રસૂતિને પ્રોત્સાહન આપીને માતા (Maternal) અને નવજાત શિશુના મૃત્યુદર (Neonatal Mortality)માં ઘટાડો કરવો",
+     "subject": "PYQ"
+    },
+    {
+     "question": "કયા વર્ષમાં જનની સુરક્ષા યોજના (JSY) શરૂ કરવામાં આવી હતી?",
+     "options": [
+      "2000",
+      "2005",
+      "2010",
+      "2015"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) 2005",
+     "subject": "PYQ"
+    },
+    {
+     "question": "જનની સુરક્ષા યોજના (JSY) મુખ્યત્વે નીચેનામાંથી __________ ને પ્રોત્સાહન આપે છે.",
+     "options": [
+      "ઘરમાં પ્રસૂતિઓ (Home deliveries)",
+      "સંસ્થાકીય પ્રસૂતિઓ (Institutional deliveries)",
+      "મલ્ટીવિટામીન ગોળીઓ",
+      "ગર્ભપાત ગુજરાત પંચાયત સેવા પસંદગી મંડળ Ôલોક નં.ર, પાંચમો માળ, કમŏયોગી ભવન, સેકટર-૧૦/એ, ગાંધીનગર (Website:- https://gpssb.gujarat.gov.in) ėહેરાત äમાંક:-૧૧/૨૦૨૫-૨૬ િફમેલ હેØથ વકŏર (œદÚયાંગ ઉમેદવારોની ખાસ ભરતી ઝુંબેશ) સંવગŏની CBRT પÐધ￵તથી લેવાયેલ પરીŊાની ફાઇનલ આÑ સર કી (FAK) ò￹સિÐધ અંગેની ėહેરાત ગુજરાત પંચાયત સેવા પસંદગી મંડળ ĳારા ėહેરાત äમાંક:- ૧૧/૨૦૨૫-૨૬ િફમેલ હેØથ વકŏર સંવગŏની CBRT (Computer Based Response Test) પÐધ￵તથી MCQ(Multiple Choice Questions) òકારના હેતુલŊી òĽોવાળી કુલ – 100 òĽો અને કુલ – 100 ગુણ માટે ÝપધાŏÍમક પરીŊા તા.૦૬-૦૧- ૨૦૨૬ ના રોજ યોજવામાં આવેલ હતી. જેની òોિવઝનલ આÑ સર કી તા.૦૬/૦૧/૨૦૨૬ ના રોજ ò￹સÐધ કરવામાં આવેલ હતી અને ઉમેદવારો પાસેથી તા.૦૯/૦૧/૨૦૨૬ ૧૪:૦૦ કલાકથી તા.૧૪/૦૧/૨૦૨૬ના ૨૩:૫૫ કલાક દરÖયાન ઓનલાઇન વાંધા સુચનો રજુ કરવા જણાવવામાં આવેલ હતું. આ પરÍવે ઉમેદવારો ĳારા òોિવઝનલ આÑ સર કી સામે કોઇ પણ òĽ અંગે વાંધા સૂચનો રજુ કરવામાં આવેલ નથી પરંતુ મંડળ ĳારા SUO MOTO િવષય િનÜણાંત પાસે ચકાસણી કરાવતા 1 òĽના જવાબમાં એક કરતા વધુ જવાબ સાચા ઠરેલ છે, જેની િવગત નીચે મુજબ છે. Sr.No. Question ID Remarks 1 4410091487914 Multiple Correct Answer Option ID - 4410095877772 Option ID – 4410095877773 ઉપરો¾ત બાબતો અÑ વયે સદર સંવગŏની ÝપધાŏÍમક પરીŊામાં ઉમેદવારોને કુલ – 100 òĽો માટે કુલ – 100 માકŏસ મુજબ ò￵ત òĽના સાચા જવાબ માટે +1.0 માકŏસ ગણવામાં આવશે અને òÍયેક ખોટા જવાબ માટે -0.25 માકŏસ કાપવામાં આવશે, જેની સંબંિધત ઉમેદવારોએ નĈધ લેવા િવનંતી. Ýથળ: ગાંધીનગર સ￹ચવ તારીખ: ૧૦/૦૨/૨૦૨૬ ગુજરાત પંચાયત સેવા પસંદગી મંડળ ગાંધીનગર"
+     ],
+     "correctIndex": 1,
+     "explanation": "સત્તાવાર answer key મુજબ સાચો જવાબ: (B) સંસ્થાકીય પ્રસૂતિઓ (Institutional deliveries)",
+     "subject": "PYQ"
+    }
+   ]
+  }
+ ]
+}

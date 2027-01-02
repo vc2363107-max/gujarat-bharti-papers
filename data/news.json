@@ -1,4 +1,41 @@
 {
-  "updatedAt": "2027-01-02T08:24:34.232Z",
-  "items": []
+  "updatedAt": "2027-01-02T08:25:00.000Z",
+  "items": [
+    {
+      "id": "ojas-gpssb-21-202627",
+      "title": "GPSSB : Advt. No. 21/2026-27 Research Assistant (Class-III) (on contract basis)",
+      "category": "last-date",
+      "exam": null,
+      "board": "OJAS / GPSSB",
+      "postedDate": "2026-12-25",
+      "lastDate": "2027-01-08",
+      "examDate": null,
+      "description": "OJAS par haal arji chalu chhe (ongoing recruitment - form bharai rahya chhe). Arji ni chhelli tarikh: 2027-01-08",
+      "officialUrl": "https://gpssb.gujarat.gov.in/latestupdates/20261225120421.pdf"
+    },
+    {
+      "id": "ojas-notice-20270101",
+      "title": "OJAS Notice Board: Arji ma ferfar karva, arji cancel karva, arji print karva ane arji sudharva babat suchnao",
+      "category": "new-bharti",
+      "exam": null,
+      "board": "OJAS",
+      "postedDate": "2027-01-01",
+      "lastDate": null,
+      "examDate": null,
+      "description": "OJAS Notice Board par mukeli sattavar suchna (1/1/2027). Vigat mate official OJAS website juo.",
+      "officialUrl": "https://ojas.gujarat.gov.in/"
+    },
+    {
+      "id": "ojas-notice-20261231",
+      "title": "OJAS Notice Board: Arji ma ferfar / sudhara ange ni suchnao",
+      "category": "new-bharti",
+      "exam": null,
+      "board": "OJAS",
+      "postedDate": "2026-12-31",
+      "lastDate": null,
+      "examDate": null,
+      "description": "OJAS Notice Board par mukeli sattavar suchna (31/12/2026). Vigat mate official OJAS website juo.",
+      "officialUrl": "https://ojas.gujarat.gov.in/"
+    }
+  ]
 }

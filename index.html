@@ -1717,6 +1717,7 @@ html[data-theme="dark"] .header-badges .lang-toggle-btn,html[data-theme="dark"] 
 .gb-icon.gb-slate{background:linear-gradient(145deg,#1e293b,#475569 55%,#94a3b8)}
 .gb-dot{display:inline-block;width:.62em;height:.62em;border-radius:50%;vertical-align:.08em;margin:0 .18em;box-shadow:inset 0 1px 2px rgba(255,255,255,.7),0 1px 3px rgba(0,0,0,.3)}
 .quick-tile .qi .gb-icon{width:1.55em;height:1.55em;border-radius:.38em}
+.qa-photo{width:84px;height:84px;object-fit:cover;object-position:top;border-radius:14px;display:block;margin:0 auto 10px;box-shadow:0 6px 16px rgba(15,42,95,.25)}
 </style>
 </head>
 <body>
@@ -4716,7 +4717,7 @@ ${renderAdSlot('infeed', 'ad-infeed', 'Home In-Feed • Responsive')}
 
 
       const heroSlides=[
-        {gu:'ગુજરાતની તમામ સરકારી ભરતી માટે એક જ પ્લેટફોર્મ !',en:'One platform for all Gujarat government bharti !',brush:t('સ્માર્ટ તૈયારી કરો — સરકારી નોકરીનું સપનું સાકાર કરો !','Prepare smart — make your government job dream come true !'),cta:t('Free Mock Test આપો','Give Free Mock Test'),view:'mock',img:'hero-student.jpg',alt:t('પુસ્તકો સાથે thumbs-up આપતો વિદ્યાર્થી','Student holding books and giving a thumbs-up')},
+        {gu:'ગુજરાતની તમામ સરકારી ભરતી માટે એક જ પ્લેટફોર્મ !',en:'One platform for all Gujarat government bharti !',brush:t('સ્માર્ટ તૈયારી કરો — સરકારી નોકરીનું સપનું સાકાર કરો !','Prepare smart — make your government job dream come true !'),cta:t('Free Mock Test આપો','Give Free Mock Test'),view:'mock',img:'hero-boy.jpg',alt:t('પુસ્તકો સાથે thumbs-up આપતો વિદ્યાર્થી','Student holding books and giving a thumbs-up')},
         {gu:'રોજ સવાર-સાંજ પૂર્ણ લંબાઈના ફ્રી પેપર !',en:'Full-length free papers every morning and evening !',brush:t('ટાઈમર સાથે પેપર આપો — તમારું પરિણામ તરત જ જાણો !','Give the paper with a timer — know your result instantly !'),cta:t('આજના પેપર જુઓ','See Today Papers'),view:'exams',img:'hero-student-2.jpg',alt:t('પુસ્તક સાથે આંગળી ઊંચી કરતો વિદ્યાર્થી','Student holding a book and pointing up')},
         {gu:'જૂના પેપર અને રોજના કરંટ અફેર્સ એક જ જગ્યાએ !',en:'Previous year papers and daily current affairs in one place !',brush:t('આજની મહેનત, કાલની સફળતા — હવે તમારી વારી આવી ગઈ !','Today\'s hard work, tomorrow\'s success — now it is your turn !'),cta:t('જૂના પેપર જુઓ','See Old Papers'),view:'pyq',img:'hero-student-3.jpg',alt:t('નોટ્સ સાથે ઊભો વિદ્યાર્થી','Student standing with study notes')}
       ];
@@ -4773,13 +4774,13 @@ ${renderAdSlot('header', 'ad-banner-top', 'Home Header • 728×90 / 320×50 Res
           <section class="quick-card" aria-label="Quick Access">
             <div class="quick-head"><h2>⭐ ${t('ઝડપી એક્સેસ','Quick Access')}</h2><button type="button" class="footer-link-btn" style="color:#2563eb" data-action="home-view" data-view="exams">${t('બધા સેવાઓ જુઓ','View all')} →</button></div>
             <div class="quick-grid">
-              ${[['👮','Police Bharti','constable'],['🏛️','Talati Bharti','talati'],['🏛️','GPSC Class 1-2','gpsc'],['👥','GSSSB CCE','cce']].map(([i,l,id])=>`<button type="button" class="quick-tile" data-action="quick-exam" data-exam="${id}"><span class="qi">${i}</span>${l}</button>`).join('')}
+              ${[['qa-police.jpg','Police Bharti','constable'],['qa-talati.jpg','Talati Bharti','talati'],['qa-gpsc.jpg','GPSC Class 1-2','gpsc'],['qa-gsssb.jpg','GSSSB CCE','cce']].map(([i,l,id])=>`<button type="button" class="quick-tile" data-action="quick-exam" data-exam="${id}"><img class="qa-photo" src="${i}" alt="${l}" loading="lazy">${l}</button>`).join('')}
               <button type="button" class="quick-tile" data-action="home-view" data-view="jobs"><span class="qi">📄</span>Latest Job Updates</button>
               <button type="button" class="quick-tile" data-action="home-view" data-view="mock"><span class="qi">📝</span>Free Mock Test</button>
               <button type="button" class="quick-tile" data-action="home-view" data-view="pyq"><span class="qi">📖</span>Previous Year Papers</button>
               <button type="button" class="quick-tile" data-action="home-view" data-view="ca"><span class="qi">📰</span>Daily Current Affairs</button>
-              <button type="button" class="quick-tile" data-action="home-view" data-view="study"><span class="qi">📚</span>Study Material</button>
-              <button type="button" class="quick-tile" data-action="home-view" data-view="results"><span class="qi">🏆</span>Latest Results</button>
+              <button type="button" class="quick-tile" data-action="home-view" data-view="study"><img class="qa-photo" src="qa-study.jpg" alt="Study Material" loading="lazy">Study Material</button>
+              <button type="button" class="quick-tile" data-action="home-view" data-view="results"><img class="qa-photo" src="qa-results.jpg" alt="Latest Results" loading="lazy">Latest Results</button>
             </div>
           </section>
           <div class="home-panels">

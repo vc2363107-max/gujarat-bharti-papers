@@ -1,0 +1,16 @@
+{
+  "name": "ગુજરાત ભરતી પેપર | Gujarat Bharti Paper",
+  "short_name": "GBP પેપર",
+  "description": "ગુજરાત સરકારની તમામ ભરતી પરીક્ષાઓના મફત દૈનિક પૂર્ણ પેપર, ક્વિઝ અને નોટ્સ.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1e3a8a",
+  "lang": "gu",
+  "icons": [
+    { "src": "favicon.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

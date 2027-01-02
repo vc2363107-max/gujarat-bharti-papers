@@ -1541,6 +1541,49 @@
     .rozgaar-item { font-size: 0.83rem; color: #1e293b; padding: 5px 0; border-top: 1px dashed #cbd5e1; }
     .rozgaar-item:first-of-type { border-top: none; }
 
+
+    /* === FEEDBACK & PRIVACY/TERMS STYLES === */
+    .feedback-hero-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 12px; border-radius: 999px; border: 1px solid #bbf7d0;
+      background: #f0fdf4; color: #166534; font-size: 0.78rem; font-weight: 800;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .feedback-hero-btn:hover { background: #dcfce7; }
+    .feedback-cta-bar {
+      background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 14px;
+      padding: 14px 18px; margin: 16px 0; display: flex; flex-wrap: wrap;
+      align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .feedback-form-group { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+    .feedback-form-group label { font-size: 0.82rem; font-weight: 800; color: #1e293b; }
+    .feedback-input, .feedback-select, .feedback-textarea {
+      width: 100%; box-sizing: border-box; padding: 9px 11px; border-radius: 10px;
+      border: 1px solid #cbd5e1; font-size: 0.88rem; font-family: inherit; color: #0f172a; background: #fff;
+    }
+    .feedback-textarea { min-height: 96px; resize: vertical; }
+    .feedback-warn-box {
+      background: #fef2f2; border: 1px solid #fecaca; color: #991b1b;
+      border-radius: 10px; padding: 8px 11px; font-size: 0.78rem; font-weight: 700; margin-bottom: 10px;
+    }
+    .feedback-status-ok {
+      background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46;
+      border-radius: 12px; padding: 14px; text-align: center; font-weight: 800; font-size: 0.92rem;
+    }
+    .feedback-status-err {
+      background: #fffbeb; border: 1px solid #fcd34d; color: #92400e;
+      border-radius: 10px; padding: 10px 12px; font-size: 0.82rem; font-weight: 700; margin-bottom: 10px;
+    }
+    .privacy-scroll-body {
+      max-height: 62vh; overflow-y: auto; padding-right: 6px;
+      font-size: 0.85rem; color: #334155; line-height: 1.55;
+    }
+    .privacy-scroll-body h4 {
+      margin: 12px 0 4px 0; font-size: 0.9rem; font-weight: 900; color: #1e3a8a;
+    }
+    .privacy-scroll-body ul { margin: 4px 0 8px 0; padding-left: 18px; }
+    .privacy-scroll-body a { color: #1d4ed8; font-weight: 700; }
+
   </style>
 </head>
 <body>
@@ -3725,6 +3768,10 @@
       pwaPromptEvent: null,
       pwaInstalled: false,
       megaActive: false,
+      feedbackSending: false,
+      feedbackDone: false,
+      feedbackError: '',
+      feedbackLastDraft: null,
       answerKeyExamId: null,
       answerKeyShift: 'morning',
       answerKeyConfirmed: false,
@@ -4576,6 +4623,9 @@ ${renderAdSlot('header', 'ad-banner-top', 'Home Header • 728×90 / 320×50 Res
               <button type="button" id="pwa-install-btn" class="pwa-install-btn" data-action="pwa-install">
                 📲 ${state.pwaInstalled ? t('App Install થયેલ છે', 'App Installed') : t('App Install કરો', 'Install App')}
               </button>
+              <button type="button" id="feedback-hero-btn" class="feedback-hero-btn" data-action="open-feedback">
+                💬 ${t('Feedback આપો', 'Give Feedback')}
+              </button>
             </div>
           </section>
 
@@ -4734,6 +4784,14 @@ ${renderAdSlot('sidebar', 'ad-sidebar-box', 'Home Sidebar • 300×250 Responsiv
                   `;
                 }).join('') + `</div>`;
             })()}
+          </section>
+
+          <section id="feedback-home-cta" class="feedback-cta-bar" aria-label="Feedback">
+            <div>
+              <div style="font-weight:900; font-size:0.98rem; color:#0f172a;">💬 ${t("તમારો અભિપ્રાય / Feedback આપો", "Share Your Feedback / Report an Issue")}</div>
+              <div style="font-size:0.82rem; color:#475569;">${t("કોઈ પ્રશ્નમાં ભૂલ, નવી ભરતીનું સૂચન કે વેબસાઈટ માટે ફીડબેક અહીં મોકલો (Login જરૂરી નથી).", "Suggest improvements, report a question error, or request a paper (no login required).")}</div>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" data-action="open-feedback">💬 ${t("Feedback આપો / Feedback aapo", "Give Feedback")}</button>
           </section>
 
           <section id="about-section" class="about-card" aria-labelledby="about-heading">
@@ -5041,10 +5099,11 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
           <div class="footer-inner">
             <div style="font-weight:800; color:#ffffff;">ગુજરાત ભરતી પેપર • Gujarat Bharti Paper</div>
             <div class="footer-links">
-              <button type="button" class="footer-link-btn" data-action="scroll-about">અમારા વિશે (About)</button>
-              <button type="button" class="footer-link-btn" data-action="modal" data-modal="privacy">ગોપનીયતા નીતિ (Privacy Policy)</button>
-              <button type="button" class="footer-link-btn" data-action="modal" data-modal="disclaimer">અસ્વીકરણ (Disclaimer)</button>
-              <button type="button" class="footer-link-btn" data-action="modal" data-modal="contact">સંપર્ક (Contact)</button>
+              <button type="button" class="footer-link-btn" data-action="scroll-about">${t('અમારા વિશે (About)', 'About')}</button>
+              <button type="button" class="footer-link-btn" data-action="modal" data-modal="privacy">${t('ગોપનીયતા નીતિ (Privacy Policy)', 'Privacy Policy')}</button>
+              <button type="button" class="footer-link-btn" data-action="modal" data-modal="disclaimer">${t('શરતો / અસ્વીકરણ (Terms / Disclaimer)', 'Terms / Disclaimer')}</button>
+              <button type="button" class="footer-link-btn" data-action="modal" data-modal="contact">${t('સંપર્ક (Contact)', 'Contact')}</button>
+              <button type="button" class="footer-link-btn" data-action="open-feedback">💬 ${t('Feedback આપો (Feedback)', 'Feedback')}</button>
             </div>
             <div class="footer-note">
               ⚠️ <strong>Disclaimer / અસ્વીકરણ:</strong> આ વેબસાઈટ માત્ર પ્રેક્ટિસ અને અભ્યાસ (practice/education only) માટે છે — કોઈપણ સરકારી સંસ્થા કે ભરતી બોર્ડ સાથે જોડાયેલ નથી (not affiliated with any government body/board). પરીક્ષાની પેટર્ન, અભ્યાસક્રમ અને તારીખો હંમેશા સત્તાવાર જાહેરાત (official notifications) પરથી ચકાસવી.
@@ -5065,6 +5124,9 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
       if (state.modal === 'perf') return renderPerformanceModal();
       if (state.modal === 'rozgaar') return renderRozgaarModal();
       if (state.modal === 'pwa-help') return renderPwaHelpModal();
+      if (state.modal === 'feedback') return renderFeedbackModal();
+      if (state.modal === 'privacy') return renderPrivacyPolicyModal();
+      if (state.modal === 'disclaimer') return renderTermsDisclaimerModal();
 
       if (state.modal === 'submit') {
         const answered = Object.values(state.answers).filter(v => v && v !== 'E').length;
@@ -5370,7 +5432,7 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
         },
         contact: {
           title: 'સંપર્ક (Contact Us)',
-          body: 'કોઈ પ્રશ્નમાં સુધારો સૂચવવા અથવા નવી ભરતીનું પેપર ઉમેરવા માટે તમે અહીં તમારું સત્તાવાર ઈમેઈલ (દા.ત. contact@yourdomain.in) ઉમેરી શકો છો.'
+          body: 'કોઈ પ્રશ્નમાં સુધારો સૂચવવા, ડેટા ડિલીટ વિનંતી કરવા અથવા નવી ભરતીનું પેપર ઉમેરવા માટે સંપર્ક ઈમેઈલ: [YOUR-EMAIL@example.com — Vipul to update] — અથવા હોમપેજ/ફૂટરમાં આપેલા "💬 Feedback આપો" ફોર્મનો ઉપયોગ કરો.'
         }
       };
       const info = infoPages[state.modal];
@@ -5588,6 +5650,10 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
         case 'print-notes': printSelectedStudyNotes(); break;
         case 'start-mega': startSundayMegaTest(); break;
         case 'pwa-install': triggerPwaInstall(); break;
+        case 'open-feedback': openFeedbackModal(); break;
+        case 'submit-feedback': submitFeedbackForm(); break;
+        case 'feedback-mailto': openFeedbackMailto(); break;
+        case 'feedback-copy': copyFeedbackDraftText(); break;
         case 'close-modal':
         case 'close-modal-bg': state.modal = null; render(); break;
       }
@@ -6585,6 +6651,360 @@ ${renderAdSlot('result', '', 'Result Page Bottom • Responsive')}
             </p>
             <div class="modal-actions">
               <button type="button" class="btn btn-primary" data-action="close-modal">${t('સમજાઈ ગયું', 'Got it')}</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+
+    // =========================================================================
+    // FEEDBACK FORM + UPDATED PRIVACY POLICY & TERMS/DISCLAIMER
+    // =========================================================================
+    // CONFIG (Vipul / Muse): Replace the placeholder below with your real monitored contact email before AdSense review.
+    const FEEDBACK_EMAIL = '[YOUR-EMAIL@example.com — Vipul to update]';
+
+    function openFeedbackModal() {
+      try {
+        state.feedbackSending = false;
+        state.feedbackDone = false;
+        state.feedbackError = '';
+        state.modal = 'feedback';
+        render();
+      } catch (_) {}
+    }
+
+    function readFeedbackFormValues() {
+      const nameEl = document.getElementById('feedback-name');
+      const examEl = document.getElementById('feedback-exam');
+      const msgEl = document.getElementById('feedback-message');
+      const contactEl = document.getElementById('feedback-contact');
+      return {
+        name: nameEl ? nameEl.value.trim().slice(0, 100) : '',
+        exam: examEl ? examEl.value.trim().slice(0, 80) : 'General / Other',
+        message: msgEl ? msgEl.value.trim().slice(0, 2000) : '',
+        contact: contactEl ? contactEl.value.trim().slice(0, 120) : ''
+      };
+    }
+
+    function buildFeedbackMailtoUrl(draft) {
+      const d = draft || readFeedbackFormValues();
+      const subj = 'Gujarat Bharti Paper Feedback — ' + (d.exam || 'General');
+      const bodyLines = [
+        'Name: ' + (d.name || 'Guest'),
+        'Exam: ' + (d.exam || 'General / Other'),
+        'Contact (Optional): ' + (d.contact || 'Not provided'),
+        'Page: ' + window.location.href,
+        '',
+        'Message:',
+        d.message || '(Write your feedback here)'
+      ];
+      const rawTo = (typeof FEEDBACK_EMAIL === 'string') ? FEEDBACK_EMAIL.trim() : '';
+      const to = (rawTo && !rawTo.includes('YOUR-EMAIL@example.com')) ? rawTo : '';
+      return 'mailto:' + encodeURIComponent(to) + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(bodyLines.join('\n'));
+    }
+
+    function openFeedbackMailto() {
+      try {
+        const draft = readFeedbackFormValues();
+        const url = buildFeedbackMailtoUrl(draft.message ? draft : (state.feedbackLastDraft || draft));
+        window.location.href = url;
+      } catch (_) {}
+    }
+
+    function copyFeedbackDraftText() {
+      try {
+        const d = readFeedbackFormValues();
+        const src = d.message ? d : (state.feedbackLastDraft || d);
+        const text = `Feedback (${src.exam || 'General'})\nName: ${src.name || 'Guest'}\nContact: ${src.contact || '-'}\nMessage: ${src.message || ''}`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast(t('ફીડબેક મેસેજ કોપી થયો.', 'Feedback message copied.'), 'ok')).catch(() => copyTextFallbackFeedback(text));
+        } else {
+          copyTextFallbackFeedback(text);
+        }
+      } catch (_) {}
+    }
+
+    function copyTextFallbackFeedback(text) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(t('ફીડબેક મેસેજ કોપી થયો.', 'Feedback message copied.'), 'ok');
+      } catch (_) {}
+    }
+
+    async function submitFeedbackForm() {
+      try {
+        if (state.feedbackSending) return;
+        const draft = readFeedbackFormValues();
+        state.feedbackLastDraft = draft;
+        if (!draft.message) {
+          state.feedbackError = t('કૃપા કરીને તમારો મેસેજ / ફીડબેક લખો (Message જરૂરી છે).', 'Please enter your feedback message (required).');
+          render();
+          return;
+        }
+        if (draft.message.length > 2000) {
+          state.feedbackError = t('મેસેજ 2000 અક્ષરોથી ઓછો હોવો જોઈએ.', 'Message must be 2000 characters or fewer.');
+          render();
+          return;
+        }
+        state.feedbackSending = true;
+        state.feedbackError = '';
+        render();
+
+        let savedOk = false;
+        if (fb && fb.ready && fb.db && fb.mods && fb.mods.fsMod && fb.mods.fsMod.addDoc) {
+          try {
+            const { collection, addDoc, serverTimestamp } = fb.mods.fsMod;
+            const payload = {
+              name: draft.name || null,
+              exam: draft.exam || 'General / Other',
+              message: draft.message,
+              contact: draft.contact || null,
+              uid: state.user ? state.user.uid : null,
+              isGuest: !state.user,
+              page: window.location.href,
+              userAgent: navigator.userAgent || '',
+              createdAt: serverTimestamp()
+            };
+            const timeoutPromise = new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 8000));
+            await Promise.race([addDoc(collection(fb.db, 'feedback'), payload), timeoutPromise]);
+            savedOk = true;
+          } catch (_) {
+            savedOk = false;
+          }
+        }
+
+        state.feedbackSending = false;
+        if (savedOk) {
+          state.feedbackDone = true;
+          state.feedbackError = '';
+        } else {
+          state.feedbackDone = false;
+          state.feedbackError = t(
+            'હાલ ઓનલાઈન સર્વર પર ફીડબેક સેવ થઈ શક્યું નથી (ઓફલાઈન અથવા નિયમ મર્યાદા). કૃપા કરીને નીચે "Email થી મોકલો" અથવા "મેસેજ કોપી કરો" નો ઉપયોગ કરો — તમારો મેસેજ સુરક્ષિત છે.',
+            'Could not save online right now (offline or database rule). Please use "Send via Email" or "Copy Message" below — your message is preserved.'
+          );
+        }
+        render();
+      } catch (_) {
+        state.feedbackSending = false;
+        state.feedbackError = t('ફીડબેક મોકલવામાં મુશ્કેલી આવી. કૃપા કરીને Email થી મોકલો વાપરો.', 'Error sending feedback. Please use Send via Email.');
+        render();
+      }
+    }
+
+    function renderFeedbackModal() {
+      try {
+        const draft = state.feedbackLastDraft || {
+          name: (state.user && state.user.displayName) ? state.user.displayName : '',
+          exam: 'General / Other',
+          message: '',
+          contact: ''
+        };
+        const examOptions = [
+          'General / Other (સામાન્ય / અન્ય)',
+          'Police Constable (પોલીસ કોન્સ્ટેબલ)',
+          'PSI (પોલીસ સબ ઇન્સ્પેક્ટર)',
+          'GSSSB CCE (ક્લાર્ક / જુનિયર ક્લાર્ક)',
+          'Talati Cum Mantri (તલાટી કમ મંત્રી)',
+          'GPSC Class 1-2 Prelims',
+          'GSSSB Head Clerk / Senior Clerk',
+          'TET / TAT',
+          'Forest Guard (વનરક્ષક)',
+          'Gram Sevak (ગ્રામ સેવક)',
+          'MPHW / FHW',
+          'Junior Clerk (GPSSB)',
+          'High Court / GSRTC / Vidyut / Other'
+        ];
+
+        return `
+          <div class="modal-backdrop" data-action="close-modal-bg">
+            <div id="feedback-modal" class="modal-box" style="max-width:540px; max-height:88vh; overflow-y:auto;">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:8px;">
+                <h3 style="margin:0;">💬 ${t('Feedback આપો / Feedback aapo', 'Send Feedback')}</h3>
+                <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">✕ ${t('બંધ કરો', 'Close')}</button>
+              </div>
+              ${state.feedbackDone ? `
+                <div class="feedback-status-ok">
+                  🙏 આભાર! તમારો feedback મળી ગયો છે.<br/>
+                  <span style="font-size:0.84rem; font-weight:700;">Thank you for your feedback.</span>
+                </div>
+                <div class="modal-actions" style="margin-top:14px;">
+                  <button type="button" class="btn btn-primary" data-action="close-modal">${t('હોમ પર પાછા જાઓ', 'Back to Home')}</button>
+                </div>
+              ` : `
+                <div class="feedback-warn-box">
+                  🔒 Password / OTP / બેંક કે Aadhaar વિગતો ક્યારેય ન લખો • Never share password, OTP, payment details, or Aadhaar.
+                </div>
+                ${state.feedbackError ? `
+                  <div class="feedback-status-err">
+                    ⚠️ ${escapeHtml(state.feedbackError)}
+                    <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;">
+                      <button type="button" class="btn btn-primary btn-sm" data-action="feedback-mailto">✉️ ${t('Email થી મોકલો', 'Send via Email')}</button>
+                      <button type="button" class="btn btn-outline btn-sm" data-action="feedback-copy">📋 ${t('મેસેજ કોપી કરો', 'Copy Message')}</button>
+                    </div>
+                  </div>
+                ` : ''}
+                <div class="feedback-form-group">
+                  <label for="feedback-name">${t('નામ (વૈકલ્પિક / Optional)', 'Name (Optional)')}</label>
+                  <input id="feedback-name" class="feedback-input" type="text" maxlength="100" placeholder="${t('તમારું નામ લખો (જરૂરી નથી)', 'Your name (optional)')}" value="${escapeHtml(draft.name || '')}" />
+                </div>
+                <div class="feedback-form-group">
+                  <label for="feedback-exam">${t('પરીક્ષા (વૈકલ્પિક / Optional)', 'Exam (Optional)')}</label>
+                  <select id="feedback-exam" class="feedback-select">
+                    ${examOptions.map(opt => `<option value="${escapeHtml(opt)}" ${draft.exam === opt ? 'selected' : ''}>${escapeHtml(opt)}</option>`).join('')}
+                  </select>
+                </div>
+                <div class="feedback-form-group">
+                  <label for="feedback-message">${t('તમારો મેસેજ / સૂચન (જરૂરી / Required *)', 'Your Message / Suggestion (Required *)')}</label>
+                  <textarea id="feedback-message" class="feedback-textarea" maxlength="2000" placeholder="${t('કોઈ પ્રશ્નમાં ભૂલ, નવી સુવિધા કે સૂચન અહીં લખો (મહત્તમ 2000 અક્ષર)...', 'Write your feedback, bug report, or suggestion (max 2000 chars)...')}">${escapeHtml(draft.message || '')}</textarea>
+                </div>
+                <div class="feedback-form-group">
+                  <label for="feedback-contact">${t('સંપર્ક ઈમેઈલ / ફોન (વૈકલ્પિક — માત્ર જવાબ જોઈતો હોય તો જ)', 'Contact Email / Phone (Optional — only if you want a reply)')}</label>
+                  <input id="feedback-contact" class="feedback-input" type="text" maxlength="120" placeholder="${t('વૈકલ્પિક (Optional)', 'Optional')}" value="${escapeHtml(draft.contact || '')}" />
+                </div>
+                <div class="modal-actions" style="justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                  <button type="button" class="btn btn-outline btn-sm" data-action="feedback-mailto">✉️ ${t('Email થી મોકલો', 'Send via Email')}</button>
+                  <button type="button" class="btn btn-primary" data-action="submit-feedback" ${state.feedbackSending ? 'disabled' : ''}>
+                    ${state.feedbackSending ? t('⏳ મોકલી રહ્યા છીએ...', '⏳ Sending...') : t('📨 Feedback મોકલો', '📨 Submit Feedback')}
+                  </button>
+                </div>
+              `}
+            </div>
+          </div>
+        `;
+      } catch (_) { return ''; }
+    }
+
+    function renderPrivacyPolicyModal() {
+      return `
+        <div class="modal-backdrop" data-action="close-modal-bg">
+          <div id="privacy-modal" class="modal-box" style="max-width:720px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:6px;">
+              <h3 style="margin:0;">🔒 ${t('ગોપનીયતા નીતિ (Privacy Policy)', 'Privacy Policy / ગોપનીયતા નીતિ')}</h3>
+              <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">✕ ${t('બંધ કરો', 'Close')}</button>
+            </div>
+            <div style="font-size:0.77rem; color:#64748b; font-weight:700; margin-bottom:8px;">
+              Last Updated: 2 January 2027 • Website: https://gujaratbhartipaper.in (ગુજરાત ભરતી પેપર / Gujarat Bharti Paper)
+            </div>
+            <div class="privacy-scroll-body">
+              <h4>1. પરિચય અને અમારી ઓળખ (Introduction &amp; Who We Are)</h4>
+              <p><strong>ગુજરાત ભરતી પેપર (Gujarat Bharti Paper — gujaratbhartipaper.in)</strong> એ ગુજરાતની સરકારી ભરતી પરીક્ષાઓની તૈયારી કરતા વિદ્યાર્થીઓ માટેનું મફત પ્રેક્ટિસ અને શૈક્ષણિક (free practice &amp; education) પ્લેટફોર્મ છે. <strong>આ કોઈ સત્તાવાર સરકારી વેબસાઈટ નથી અને કોઈપણ સરકારી સંસ્થા, વિભાગ કે ભરતી બોર્ડ (GPRB, GPSC, GSSSB, GPSSB, SEB, OJAS વગેરે) સાથે જોડાયેલ નથી</strong> (NOT affiliated with any government body, recruitment board, or government department).</p>
+
+              <h4>2. અમે કઈ માહિતી એકત્રિત કરીએ છીએ (What Data We Collect)</h4>
+              <ul>
+                <li><strong>(a) Google Sign-In (વૈકલ્પિક / Optional):</strong> જો તમે Google થી Login કરો છો, તો Google દ્વારા આપવામાં આવેલ તમારું <strong>નામ (Name), ઈમેઈલ (Email Address) અને પ્રોફાઇલ ફોટો (Profile Photo)</strong> જ મેળવવામાં આવે છે. <strong>Guest Mode</strong> માટે કોઈ એકાઉન્ટ જરૂરી નથી. અમે ક્યારેય પાસવર્ડ, OTP, બેંક/UPI/કાર્ડ વિગતો કે આધાર નંબર માંગતા કે સંગ્રહતા નથી.</li>
+                <li><strong>(b) પરિણામો અને પ્રયાસ (Results &amp; Attempts):</strong> Logged-in યુઝર્સના મોક પેપર સ્કોર અને પ્રયાસનો ઇતિહાસ Firebase Firestore (<code>users/{uid}/attempts</code>) માં સાચવવામાં આવે છે.</li>
+                <li><strong>(c) Feedback સબમિશન:</strong> જો તમે Feedback ફોર્મ ભરો છો, તો તમે આપેલ નામ (વૈકલ્પિક), પરીક્ષા, મેસેજ અને વૈકલ્પિક સંપર્ક માહિતી Firestore <code>feedback</code> કલેક્શનમાં સચવાય છે.</li>
+                <li><strong>(d) ડિવાઇસ ડેટા (localStorage):</strong> તમારા પેપર સ્કોર, બુકમાર્ક/ખોટા પ્રશ્નો, ભાષા પસંદગી, નોટિફિકેશન પસંદગી, Daily-10 / Sunday Mega Test પ્રગતિ અને ડિવાઇસ Quiz લીડરબોર્ડ ફક્ત તમારા પોતાના ડિવાઇસના <code>localStorage</code> માં સચવાય છે.</li>
+                <li><strong>(e) તકનીકી માહિતી (Technical Data):</strong> સાઈટ સુરક્ષા, એનાલિટિક્સ અને જાહેરાત સેવા માટે હોસ્ટિંગ અને થર્ડ-પાર્ટી સેવાઓ (Cloudflare, Google) દ્વારા IP એડ્રેસ, બ્રાઉઝર/ડિવાઇસ પ્રકાર અને મુલાકાત લીધેલા પેજ જેવી તકનીકી માહિતી આપમેળે પ્રોસેસ થઈ શકે છે.</li>
+              </ul>
+
+              <h4>3. માહિતીનો ઉપયોગ કેવી રીતે થાય છે (How We Use Data)</h4>
+              <p>અમે આ માહિતીનો ઉપયોગ મફત મોક પેપર, ક્વિઝ અને પરિણામ બતાવવા, તમારી પ્રગતિ (Performance Graph અને My Results) સાચવવા, સામગ્રી સુધારવા, તમારા Feedback નો જવાબ આપવા, સાઈટને સ્પામ/દુરુપયોગથી સુરક્ષિત રાખવા અને (જ્યારે સક્રિય હોય ત્યારે) જાહેરાતો બતાવવા માટે કરીએ છીએ. <strong>અમે તમારો વ્યક્તિગત ડેટા ક્યારેય વેચતા નથી (We do NOT sell personal data).</strong></p>
+
+              <h4>4. કૂકીઝ અને Google AdSense જાહેરાત નીતિ (Cookies &amp; Google AdSense Advertising Disclosure)</h4>
+              <p><strong>AdSense Disclosure:</strong> This website may use <strong>Google AdSense</strong> to display advertisements. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website and/or other websites. Google's use of advertising cookies enables Google and its partners to serve ads to users based on their visit to this site and/or other sites on the Internet.</p>
+              <p>Users may opt out of personalized advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings (https://adssettings.google.com)</a>. Alternatively, users may opt out of some third-party vendors' uses of cookies for personalized advertising by visiting <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">www.aboutads.info (YourAdChoices)</a>. To learn more about how Google handles data, please visit <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.</p>
+              <ul>
+                <li><strong>કૂકીઝના પ્રકાર:</strong> (1) આવશ્યક સ્ટોરેજ / <code>localStorage</code> (તમારા રિઝલ્ટ, ભાષા અને સેટિંગ્સ માટે) અને (2) જાહેરાત કૂકીઝ (જ્યારે AdSense જાહેરાતો ચાલુ કરવામાં આવે).</li>
+                <li><strong>કૂકીઝ બંધ કરવાની રીત:</strong> તમે તમારા બ્રાઉઝરના સેટિંગ્સમાંથી કૂકીઝ બંધ અથવા ડિલીટ કરી શકો છો; સાઈટ ચાલુ રહેશે પરંતુ કેટલીક સુવિધાઓ (જેમ કે Login અથવા સેવ કરેલ પસંદગી) મર્યાદિત થઈ શકે છે.</li>
+                <li><strong>હાલની સ્થિતિ (Honest Current Status):</strong> હાલમાં વેબસાઈટ પર ફક્ત જાહેરાત પ્લેસહોલ્ડર છે (<code>AD_CONFIG.provider = 'none'</code>); AdSense મંજૂરી બાદ જાહેરાતો સક્રિય કરવામાં આવશે. પરીક્ષા/પેપર, ક્વિઝ, Daily 10, Chapter Test, Sunday Mega Test, Login અને Feedback મોડલ દરમિયાન <strong>શૂન્ય (0) જાહેરાત</strong> બતાવવામાં આવે છે.</li>
+              </ul>
+
+              <h4>5. થર્ડ-પાર્ટી સેવાઓ (Third-Party Services)</h4>
+              <p>વેબસાઈટ ચલાવવા માટે નીચેની થર્ડ-પાર્ટી સેવાઓ ડેટા પ્રોસેસ કરી શકે છે, અને દરેક પર તેમની પોતાની ગોપનીયતા નીતિ લાગુ પડે છે:</p>
+              <ul>
+                <li><strong>Google (Sign-In, Firebase / Firestore, AdSense):</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+                <li><strong>Cloudflare (Hosting, CDN &amp; Security):</strong> <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a></li>
+                <li><strong>GitHub (Code &amp; Public Data Hosting):</strong> <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a></li>
+              </ul>
+
+              <h4>6. ડેટા શેરિંગ (Data Sharing)</h4>
+              <p>અમે યુઝર્સનો વ્યક્તિગત ડેટા કોઈને વેચતા કે ભાડે આપતા નથી (no selling or renting of personal data). ડેટા માત્ર ઉપર જણાવેલ ટેકનિકલ સેવા પ્રદાતાઓ સાથે સાઈટ ચલાવવા માટે, અથવા કાયદાકીય રીતે ફરજિયાત હોય ત્યારે જ શેર થઈ શકે છે.</p>
+
+              <h4>7. બાળકોની ગોપનીયતા (Children's Privacy)</h4>
+              <p>આ વેબસાઈટ સ્પર્ધાત્મક ભરતી પરીક્ષાઓની તૈયારી કરતા વિદ્યાર્થીઓ માટે છે અને 13 વર્ષથી ઓછી ઉંમરના બાળકો માટે નથી. અમે જાણીજોઈને 13 વર્ષથી નાના બાળકોની વ્યક્તિગત માહિતી એકત્રિત કરતા નથી. જો કોઈ માતા-પિતા અથવા વાલીને લાગે કે બાળકે માહિતી આપી છે, તો કૃપા કરીને તરત જ અમારો સંપર્ક કરો જેથી અમે તે ડેટા ડિલીટ કરી શકીએ.</p>
+
+              <h4>8. ડેટા સુરક્ષા (Data Security)</h4>
+              <p>અમે HTTPS, Google Sign-In અને Firebase સુરક્ષા જેવા યોગ્ય પગલાં વાપરીએ છીએ; તેમ છતાં ઇન્ટરનેટ પર કોઈપણ પદ્ધતિ 100% સુરક્ષિત હોવાની ખાતરી આપી શકાતી નથી. અમારા નામે કોઈ વ્યક્તિ ક્યારેય પાસવર્ડ કે OTP માંગે તો ક્યારેય શેર કરશો નહીં.</p>
+
+              <h4>9. તમારા અધિકારો અને વિકલ્પો (User Rights &amp; Controls)</h4>
+              <ul>
+                <li>તમારા એકાઉન્ટ, પરિણામો અથવા Feedback ડેટાની માહિતી, સુધારા કે ડિલીટ વિનંતી માટે નીચેના સંપર્ક ઈમેઈલ અથવા Feedback ફોર્મ દ્વારા સંપર્ક કરો — અમે વાજબી સમયમાં પ્રતિસાદ આપીશું.</li>
+                <li>Personalized ads બંધ કરવા <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a> વાપરો.</li>
+                <li>બ્રાઉઝર સેટિંગ્સમાંથી Notifications બંધ કરી શકો છો અને <code>localStorage</code> / Cookies ગમે ત્યારે ક્લિયર કરી શકો છો.</li>
+                <li>Google Account Permissions માંથી આ સાઈટનું Google Login કનેક્શન ગમે ત્યારે દૂર કરી શકો છો.</li>
+              </ul>
+
+              <h4>10. ડેટા જાળવણી (Data Retention)</h4>
+              <p>તમારા Firestore પરિણામો અને Feedback ડેટા ત્યાં સુધી સાચવવામાં આવે છે જ્યાં સુધી સેવા/એકાઉન્ટ સક્રિય રહે અથવા તમે ડિલીટ કરવાની વિનંતી ન કરો. તમારા ડિવાઇસનો <code>localStorage</code> અને PWA કેશ ડેટા તમે બ્રાઉઝરમાંથી ક્લિયર ન કરો ત્યાં સુધી રહે છે.</p>
+
+              <h4>11. બાહ્ય સત્તાવાર લિંક્સ (External &amp; Official Links)</h4>
+              <p>ભરતી સમાચાર અને અપડેટ્સમાં આપેલી સત્તાવાર બોર્ડની વેબસાઈટ (OJAS, GPSC, GSSSB વગેરે) ની લિંક્સ માત્ર વિદ્યાર્થીઓની સુવિધા માટે છે; તે બાહ્ય વેબસાઈટ્સની ગોપનીયતા નીતિઓ અને સામગ્રી માટે અમે જવાબદાર નથી.</p>
+
+              <h4>12. નીતિમાં ફેરફાર (Changes to This Policy)</h4>
+              <p>આ ગોપનીયતા નીતિ સમયાંતરે અપડેટ થઈ શકે છે. કોઈપણ ફેરફાર આ જ પેજ પર નવી <strong>Last Updated</strong> તારીખ સાથે પ્રકાશિત કરવામાં આવશે.</p>
+
+              <h4>13. સંપર્ક (Contact Us)</h4>
+              <p>આ Privacy Policy અથવા તમારા ડેટા અંગે કોઈપણ પ્રશ્ન કે ડિલીટ વિનંતી માટે સંપર્ક કરો:<br/>
+              <strong>Contact Email:</strong> [YOUR-EMAIL@example.com — Vipul to update]<br/>
+              અથવા હોમપેજ/ફૂટરમાં આપેલા <strong>💬 Feedback આપો</strong> ફોર્મનો ઉપયોગ કરો.</p>
+            </div>
+            <div class="modal-actions" style="margin-top:10px;">
+              <button type="button" class="btn btn-primary" data-action="close-modal">${t('સમજાઈ ગયું', 'Understood')}</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTermsDisclaimerModal() {
+      return `
+        <div class="modal-backdrop" data-action="close-modal-bg">
+          <div id="terms-modal" class="modal-box" style="max-width:680px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:6px;">
+              <h3 style="margin:0;">⚖️ ${t('શરતો અને અસ્વીકરણ (Terms of Use & Disclaimer)', 'Terms of Use & Disclaimer')}</h3>
+              <button type="button" class="btn btn-outline btn-sm" data-action="close-modal">✕ ${t('બંધ કરો', 'Close')}</button>
+            </div>
+            <div style="font-size:0.76rem; color:#64748b; font-weight:700; margin-bottom:8px;">
+              Last Updated: 2 January 2027 • Website: gujaratbhartipaper.in
+            </div>
+            <div class="privacy-scroll-body">
+              <h4>1. બિન-સરકારી પ્લેટફોર્મ (Not Affiliated with Any Government Body)</h4>
+              <p><strong>Gujarat Bharti Paper (gujaratbhartipaper.in)</strong> કોઈપણ સરકારી સંસ્થા, મંત્રાલય કે ભરતી બોર્ડ (GPRB, GSSSB, GPSSB, GPSC, SEB, OJAS, Gujarat High Court, GSRTC વગેરે) સાથે જોડાયેલ નથી. આ વેબસાઈટ ફક્ત <strong>પ્રેક્ટિસ અને શૈક્ષણિક હેતુ (practice &amp; education only)</strong> માટે છે.</p>
+
+              <h4>2. સત્તાવાર જાહેરાતથી ચકાસણી (Verify from Official Notifications)</h4>
+              <p>પરીક્ષાની તારીખો, અંતિમ તારીખ (Last Date), કોલ લેટર, અભ્યાસક્રમ (Syllabus), નેગેટિવ માર્કિંગ નિયમો, આન્સર કી અને અંતિમ પરિણામ માટે વિદ્યાર્થીઓએ હંમેશા સંબંધિત બોર્ડની સત્તાવાર વેબસાઈટ અને જાહેરાત ચકાસવી ફરજિયાત છે.</p>
+
+              <h4>3. અંદાજિત આંકડા અને AI સામગ્રી (Estimates &amp; AI Content)</h4>
+              <ul>
+                <li><strong>Estimated Cut-Off, Percentile અને Sunday Mega Test Rank Band</strong> ફક્ત સ્વ-મૂલ્યાંકન માટેના અંદાજ છે — તે સત્તાવાર કટ-ઓફ કે રિયલ-ટાઈમ ઓલ-ગુજરાત રેન્ક નથી.</li>
+                <li><strong>Daily Gujarat Current Affairs</strong> AI દ્વારા તૈયાર કરવામાં આવે છે — કોઈપણ હકીકત કે આંકડો સત્તાવાર સ્ત્રોતથી ચકાસવો.</li>
+                <li><strong>Study Material / Short Notes</strong> ફક્ત રિવિઝન માટેની પ્રેક્ટિસ નોટ્સ છે.</li>
+              </ul>
+
+              <h4>4. પરિણામની કોઈ ગેરંટી નહીં (No Guarantee of Selection)</h4>
+              <p>અહીંના મોક પેપર કે પ્રેક્ટિસ ટેસ્ટ આપવાથી કોઈપણ સરકારી પરીક્ષામાં પાસ થવાની કે પસંદગી થવાની કોઈ ગેરંટી આપવામાં આવતી નથી.</p>
+
+              <h4>5. કૉપિરાઇટ અને યોગ્ય ઉપયોગ (Copyright &amp; Fair Use)</h4>
+              <p>© 2027 Gujarat Bharti Paper (gujaratbhartipaper.in). વેબસાઈટની સામગ્રી, પ્રશ્નોનું સંકલન, ડિઝાઇન અને લોગો માત્ર વ્યક્તિગત અભ્યાસ માટે છે; પૂર્વ લેખિત પરવાનગી વિના કોપી, પુનઃપ્રકાશન કે વ્યવસાયિક ઉપયોગ (commercial use) પ્રતિબંધિત છે.</p>
+
+              <h4>6. બાહ્ય લિંક્સ (External Official Links)</h4>
+              <p>ભરતી સમાચારમાં આપવામાં આવતી સત્તાવાર વેબસાઈટની લિંક્સ (જેમ કે OJAS / GPSC / GSSSB) માત્ર સુવિધા માટે છે; તે બાહ્ય સાઈટની ઉપલબ્ધતા કે સામગ્રી માટે અમે જવાબદાર નથી.</p>
+
+              <h4>7. સંપર્ક (Contact)</h4>
+              <p>કોઈપણ પ્રશ્ન, સુધારા કે કૉપિરાઇટ સંપર્ક માટે ઈમેઈલ: <strong>[YOUR-EMAIL@example.com — Vipul to update]</strong> અથવા <strong>💬 Feedback આપો</strong> ફોર્મ વાપરો.</p>
+            </div>
+            <div class="modal-actions" style="margin-top:10px;">
+              <button type="button" class="btn btn-primary" data-action="close-modal">${t('સમજાઈ ગયું', 'Understood')}</button>
             </div>
           </div>
         </div>
